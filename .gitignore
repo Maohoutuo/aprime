@@ -1,4 +1,4 @@
-# 只跟踪 aprime 及其两个依赖包。
+# 只跟踪 aprime 及其两个依赖包，外加交付目录 A_prime_followup。
 #
 # `aprime` 在 import 期就依赖同级的 `mapus` 与 `agentsense`
 # （aprime/aprime/candidates.py 直接 import 三者的模块），
@@ -8,6 +8,12 @@
 !/aprime/
 !/mapus/
 !/agentsense/
+# 交付目录：论文源（LaTeX）、实验驱动脚本与结果。
+# 之前整体排除，导致论文改动与扫描脚本无版本控制，无法存档。
+!/A_prime_followup/
+# 但生成的提交稿不入库（可由 LaTeX / rebuild_submission.py 重建）
+A_prime_followup/paper/submission.pdf
+A_prime_followup/paper/submission.docx
 
 # ── 凭据：任何情况下都不得提交 ──────────────────────────
 .env
