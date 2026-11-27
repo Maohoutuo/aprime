@@ -1,0 +1,522 @@
+{
+  "rows": [
+    {
+      "instance": 0,
+      "theta": 0.0,
+      "kappa": 0.5,
+      "tier": 1.2,
+      "budget": 56.4,
+      "need": 47.0,
+      "spec_feasible": true,
+      "qg_relaxed": 0,
+      "n_eligible": 77,
+      "A_prime": {
+        "coverage": 44,
+        "gap": 0.1,
+        "seconds": 0.0005898000672459602
+      },
+      "GQC": {
+        "coverage": 44,
+        "gap": 0.1,
+        "floor_ok": true,
+        "kappa_eff": 0.5,
+        "seconds": 0.004018599865958095
+      },
+      "QG": {
+        "coverage": 44,
+        "gap": 0.1,
+        "floor_ok": true,
+        "relaxed": 0,
+        "seconds": 0.008368299808353186
+      },
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.0,
+      "kappa": 1.0,
+      "tier": 1.2,
+      "budget": 56.4,
+      "need": 47.0,
+      "spec_feasible": true,
+      "qg_relaxed": 0,
+      "n_eligible": 77,
+      "A_prime": {
+        "coverage": 44,
+        "gap": 0.1,
+        "seconds": 0.0003983001224696636
+      },
+      "GQC": {
+        "coverage": 44,
+        "gap": 0.0167,
+        "floor_ok": true,
+        "kappa_eff": 1.0,
+        "seconds": 0.0028759001288563013
+      },
+      "QG": {
+        "coverage": 44,
+        "gap": 0.016666666666666663,
+        "floor_ok": true,
+        "relaxed": 0,
+        "seconds": 0.012966700131073594
+      },
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.9,
+      "kappa": 0.5,
+      "tier": 1.2,
+      "budget": 22.8,
+      "need": 19.0,
+      "spec_feasible": false,
+      "qg_relaxed": 0,
+      "n_eligible": 12,
+      "A_prime": {
+        "coverage": 17,
+        "gap": 0.0,
+        "seconds": 3.4999800845980644e-05
+      },
+      "GQC": {
+        "coverage": 17,
+        "gap": 0.0,
+        "floor_ok": true,
+        "kappa_eff": 0.5,
+        "seconds": 0.00013899989426136017
+      },
+      "QG": {
+        "coverage": 0,
+        "gap": 0.0,
+        "floor_ok": false,
+        "relaxed": 0,
+        "seconds": 0.00018440000712871552
+      },
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.9,
+      "kappa": 1.0,
+      "tier": 1.2,
+      "budget": 22.8,
+      "need": 19.0,
+      "spec_feasible": false,
+      "qg_relaxed": 0,
+      "n_eligible": 12,
+      "A_prime": {
+        "coverage": 17,
+        "gap": 0.0,
+        "seconds": 2.8199981898069382e-05
+      },
+      "GQC": {
+        "coverage": 17,
+        "gap": 0.0,
+        "floor_ok": true,
+        "kappa_eff": 1.0,
+        "seconds": 0.00012139999307692051
+      },
+      "QG": {
+        "coverage": 0,
+        "gap": 0.0,
+        "floor_ok": false,
+        "relaxed": 0,
+        "seconds": 0.00016799988225102425
+      },
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.0,
+      "kappa": 0.5,
+      "tier": 1.2,
+      "budget": 50.4,
+      "need": 42.0,
+      "spec_feasible": true,
+      "qg_relaxed": 0,
+      "n_eligible": 70,
+      "A_prime": {
+        "coverage": 39,
+        "gap": 0.14619883040935677,
+        "seconds": 0.000286600086838007
+      },
+      "GQC": {
+        "coverage": 39,
+        "gap": 0.1462,
+        "floor_ok": true,
+        "kappa_eff": 0.5,
+        "seconds": 0.001571199856698513
+      },
+      "QG": {
+        "coverage": 39,
+        "gap": 0.14619883040935677,
+        "floor_ok": true,
+        "relaxed": 0,
+        "seconds": 0.005563500104472041
+      },
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.0,
+      "kappa": 1.0,
+      "tier": 1.2,
+      "budget": 50.4,
+      "need": 42.0,
+      "spec_feasible": true,
+      "qg_relaxed": 0,
+      "n_eligible": 70,
+      "A_prime": {
+        "coverage": 39,
+        "gap": 0.14619883040935677,
+        "seconds": 0.0002812999300658703
+      },
+      "GQC": {
+        "coverage": 36,
+        "gap": 0.0684,
+        "floor_ok": true,
+        "kappa_eff": 1.0,
+        "seconds": 0.0021707001142203808
+      },
+      "QG": {
+        "coverage": 35,
+        "gap": 0.03947368421052633,
+        "floor_ok": false,
+        "relaxed": 0,
+        "seconds": 0.010190400062128901
+      },
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.9,
+      "kappa": 0.5,
+      "tier": 1.2,
+      "budget": 9.6,
+      "need": 8.0,
+      "spec_feasible": false,
+      "qg_relaxed": 0,
+      "n_eligible": 4,
+      "A_prime": {
+        "coverage": 8,
+        "gap": 0.0,
+        "seconds": 2.359994687139988e-05
+      },
+      "GQC": {
+        "coverage": 8,
+        "gap": 0.0,
+        "floor_ok": true,
+        "kappa_eff": 0.5,
+        "seconds": 9.370013140141964e-05
+      },
+      "QG": {
+        "coverage": 0,
+        "gap": 0.0,
+        "floor_ok": false,
+        "relaxed": 0,
+        "seconds": 0.00017489981837570667
+      },
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.9,
+      "kappa": 1.0,
+      "tier": 1.2,
+      "budget": 9.6,
+      "need": 8.0,
+      "spec_feasible": false,
+      "qg_relaxed": 0,
+      "n_eligible": 4,
+      "A_prime": {
+        "coverage": 8,
+        "gap": 0.0,
+        "seconds": 2.059992402791977e-05
+      },
+      "GQC": {
+        "coverage": 8,
+        "gap": 0.0,
+        "floor_ok": true,
+        "kappa_eff": 1.0,
+        "seconds": 8.100015111267567e-05
+      },
+      "QG": {
+        "coverage": 0,
+        "gap": 0.0,
+        "floor_ok": false,
+        "relaxed": 0,
+        "seconds": 0.00010810000821948051
+      },
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    }
+  ],
+  "summary": [
+    {
+      "theta": 0.0,
+      "kappa": 0.5,
+      "n": 2,
+      "feasible_rate": 1.0,
+      "coverage_A": 41.5,
+      "coverage_GQC": 41.5,
+      "coverage_QG": 41.5,
+      "gap_A": 0.12309941520467839,
+      "gap_GQC": 0.1231,
+      "gap_QG": 0.12309941520467839,
+      "floor_ok_GQC": 1.0,
+      "floor_ok_QG": 1.0,
+      "relaxed_QG": 0.0
+    },
+    {
+      "theta": 0.0,
+      "kappa": 1.0,
+      "n": 2,
+      "feasible_rate": 1.0,
+      "coverage_A": 41.5,
+      "coverage_GQC": 40.0,
+      "coverage_QG": 39.5,
+      "gap_A": 0.12309941520467839,
+      "gap_GQC": 0.042550000000000004,
+      "gap_QG": 0.028070175438596495,
+      "floor_ok_GQC": 1.0,
+      "floor_ok_QG": 0.5,
+      "relaxed_QG": 0.0
+    },
+    {
+      "theta": 0.9,
+      "kappa": 0.5,
+      "n": 2,
+      "feasible_rate": 0.0,
+      "coverage_A": 12.5,
+      "coverage_GQC": 12.5,
+      "coverage_QG": 0.0,
+      "gap_A": 0.0,
+      "gap_GQC": 0.0,
+      "gap_QG": 0.0,
+      "floor_ok_GQC": 1.0,
+      "floor_ok_QG": 0.0,
+      "relaxed_QG": 0.0
+    },
+    {
+      "theta": 0.9,
+      "kappa": 1.0,
+      "n": 2,
+      "feasible_rate": 0.0,
+      "coverage_A": 12.5,
+      "coverage_GQC": 12.5,
+      "coverage_QG": 0.0,
+      "gap_A": 0.0,
+      "gap_GQC": 0.0,
+      "gap_QG": 0.0,
+      "floor_ok_GQC": 1.0,
+      "floor_ok_QG": 0.0,
+      "relaxed_QG": 0.0
+    }
+  ]
+}

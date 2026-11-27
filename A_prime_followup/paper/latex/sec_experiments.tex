@@ -1,0 +1,391 @@
+\section{实验}
+\label{sec:experiments}
+
+\subsection{实验设置}
+
+\textbf{数据源}。参与者来自 T-Drive\cite{tdrive} 真实轨迹（\texttt{source=tdrive}），城市属性来自 OpenStreetMap\cite{osm}（\texttt{urban=osm}），偏好向量为合成。三层来源在结果文件的 \texttt{provenance} 块中明确记录。跨数据集验证另用 GeoLife 1.3 与 Porto Taxi（CC BY 4.0，当前为仅含起终点与时间戳的 OD 版本）两份公开真实数据，口径与标注见"局限性与数据可得性"。
+
+\textbf{方法对照}。
+\begin{itemize}
+  \item \textbf{\Aprime{}}：无配额贪心（效率上界，公平无保证）。
+  \item \textbf{GQC}：比例下界软配额（$\kappa$ 控制松紧，预算不足时自动降 $\kappa_{\mathrm{eff}}$）。
+  \item \textbf{QG（两阶段贪心）}：把 $\kappa$ 人数份额作硬下界，阶段 I 命题~\ref{prop:partition} 预留，阶段 II 密度贪婪 + 下界补齐检查（命题~\ref{prop:twostage}）。
+  \item \textbf{exact}：小实例上的暴力枚举/MILP 上界。
+\end{itemize}
+
+\textbf{指标}。覆盖率、名额偏差（名额份额与人数份额的 L1 距离，越小越公平）、可行率、\texttt{floor\_ok}、配额可行率、耗时。
+
+\subsection{可行性诊断验证（任务二）}
+
+\texttt{results/feasibility\_diagnostics.{json,md}}，共 302 个小实例（手工构造 8 + 随机 300，跳过 6 个规格非法实例），其中可行 154、快速筛查判不可行 144、需精确搜索才判不可行 4。
+
+\begin{center}
+\begin{tabular}{lp{7cm}c}
+\toprule
+检查项 & 结果 \\
+\midrule
+枚举 oracle 对照（可行性 + 三种单维度最小松弛） & 不一致 0 \\
+MILP 后端对照同一 oracle & 不一致 0 \\
+松弛证书复核（按建议改动后必可行） & 失败 0 \\
+较大实例 48 个（8/12/20/30 人） & 结论不一致/筛查误判/证书失败 0，平均耗时 0.010 s \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+手工冲突实例（选）：缺人组（阈值降幅 $0.3$、下界削减 1）、超预算组（预算增量 $2.0$）、阈值过严组（阈值降幅 $0.1$）、组合冲突组（预算增量 $1.0$）、重叠分组组合冲突（预算增量 $1.0$、下界削减 1）。每例均给出三种单维度最小松弛建议，且按建议改动后确实可行。
+
+\subsection{GQC 四象限与配额压缩}
+
+\texttt{results/gqc\_diagnosis.{json,md}}，200 个合成实例（5–12 人，`steps`/`count` 口径，$\theta\in\{0,0.2,0.4,0.6\}$）。表见 §4.7 四象限统计与 $\kappa_{\mathrm{eff}}$ 桶。
+
+\textbf{真实数据复核}（\texttt{results/real\_tdrive\_feasibility.{json,md}}）：10 实例 $\times$ 4 $\theta$ = 40 格，全可行，GQC 四象限 ok=40，算法失败 0；$\kappa$ 被预算压缩 28/40，$\kappa=0$ 为 0。真实数据未出现算法失败，印证上述结论。
+
+\subsection{多资源预算耦合}
+
+\texttt{results/coupled\_budget.{json,md}}，90 个实例（6–12 人，$\theta\in\{0,0.3\}$，区域数 2/3/4，容量按需求 0.7/1.0/1.4 缩放）：
+
+\begin{center}
+\begin{tabular}{ccccc}
+\toprule
+区域数 & 实例 & 精确可行 & 单预算判定可行 & 单预算误判为可行 \\
+\midrule
+2 & 30 & 14 & 16 & 2 \\
+3 & 30 & 17 & 20 & 3 \\
+4 & 30 & 15 & 20 & 5 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+单预算近似共误判 $10/90$（11.1%）：总量上“买得起”，但某个区域超支。说明一旦预算按区域/资源拆分，闭式筛查必然失效，必须走 MILP/精确搜索，且不可行性必须给出“哪个资源超支多少”的证书。
+
+\subsection{Pareto 主图：公平—覆盖—可行率}
+
+\texttt{results/pareto\_quota\_tdrive.{json,md,png}}，10 真实 T-Drive 实例 $\times$ $\theta\in\{0,0.3,0.6,0.9\}\times\kappa\in\{0.5,0.75,1.0\}\times$ 预算档位 $\{1.0,1.5\}$。
+
+\begin{center}
+\begin{tabular}{cccccccccc}
+\toprule
+$\theta$ & $\kappa$ & 配额可行率 & 覆盖 \Aprime{} & 覆盖 GQC & 覆盖 QG & 偏差 \Aprime{} & 偏差 GQC & 偏差 QG & QG 原规格兑现率 \\
+\midrule
+0.00 & 0.50 & 1.00 & 43.10 & 41.35 & 41.35 & 0.093 & 0.111 & 0.111 & 1.00 \\
+0.00 & 1.00 & 1.00 & 43.10 & 39.90 & 39.90 & 0.093 & 0.055 & 0.055 & 1.00 \\
+0.30 & 1.00 & 1.00 & 40.65 & 37.60 & 37.60 & 0.094 & 0.051 & 0.051 & 1.00 \\
+0.60 & 1.00 & 0.40 & 33.65 & 33.30 & 33.30 & 0.034 & 0.012 & 0.012 & 0.40 \\
+0.90 & 1.00 & 0.00 & 14.10 & 14.10 & 14.10 & 0.000 & 0.000 & 0.000 & 0.00 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+三条主张：
+\begin{enumerate}
+  \item QG 在\textbf{配额本身可行}的实例上零 floor 违约（172/240 个可行格子全部兑现，硬下界无一条被破坏），与 GQC 的软配额形成对比。\emph{注意区分口径}：配额不可行的格子里，QG 先报告“原规格不可行”，再做最小削减后求解——表中“原规格兑现率”一列正是为此而设，它等于配额可行率，说明 QG 从不把削减后的宽松下界冒充原承诺。
+  \item $\kappa=1$ 硬比例配额在真实 T-Drive 上大量不可行：$\theta=0.6$ 时只 40\% 可行，$\theta=0.9$ 时 0\% 可行。
+  \item 松 $\kappa$ 的舍入效应：$\theta=0,\kappa=0.5$ 时 GQC 偏差 0.111 \textbf{高于} \Aprime{} 的 0.093——比例下界的取整会把公平搞反，属于定义层现象。覆盖代价则很小：QG/\Aprime{} 覆盖比最低 0.806、均值 0.978。
+\end{enumerate}
+
+图 \ref{fig:pareto} 给出偏差—覆盖 Pareto 散点（三 $\theta$ 档，三方法）。\Aprime{} 落在“高覆盖、高偏差”一端；QG 与 GQC 沿前沿向“低偏差”移动，且 QG 无 floor 违约。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{../../results/pareto_quota_tdrive.png}
+\caption{真实 T-Drive 上的公平—覆盖 Pareto 主图。横轴：名额偏差（L1，越小越公平）；纵轴：覆盖率。}
+\label{fig:pareto}
+\end{figure}
+
+\subsection{预算感知配额 $\kappa_{\mathrm{eff}}$（命题~\ref{prop:kappa}）}
+
+\texttt{results/prop45\_verify.{json,md}}，真实 T-Drive 80 格（10 实例 $\times$ 4 $\theta \times$ 2 预算档位）：$\max\_\text{feasible\_kappa}$ 的闭式判定与 MILP 0 不一致。小实例验证（40 例）：两阶段贪心完备性违反 0；QG/精确解覆盖比最小 0.89、平均 0.98。
+
+\subsection{大规模可行性诊断（P5）}
+
+用 \texttt{make\_dense\_instance} 把\textbf{真实} T-Drive 参与者放大到 60/120/240/480 人（32$\times$32 网格，预算档位 = 相对满足 $\kappa=1$ 下界最低成本的比例 $\in\{0.5,0.8,1.0,1.3\}$，$\theta\in\{0.3,0.6,0.9\}$）。结果见 \texttt{results/real\_scale\_feasibility.{json,md}}：
+
+\begin{center}
+\begin{tabular}{ccccccccc}
+\toprule
+参与者 & 档位 & 可行率 & $\kappa_{\mathrm{eff}}$ 均值 & $\kappa_{\mathrm{eff}}$ 范围 & GQC floor\_ok & GQC $\kappa_{\mathrm{eff}}$ 均值 & 诊断均值(s) & 诊断最大(s) \\
+\midrule
+60 & 0.5 & 0.00 & 0.514 & [0.500, 0.583] & 1.00 & 0.525 & 0.0002 & 0.0002 \\
+60 & 1.0 & 1.00 & 1.000 & [1.000, 1.000] & 1.00 & 1.000 & 0.131 & 0.764 \\
+120 & 0.5 & 0.00 & 0.569 & [0.500, 0.667] & 1.00 & 0.575 & 0.0003 & 0.0005 \\
+240 & 0.8 & 0.00 & 0.806 & [0.750, 0.833] & 1.00 & 0.817 & 0.0006 & 0.0007 \\
+240 & 1.0 & 1.00 & 1.000 & [1.000, 1.000] & 1.00 & 1.000 & 0.032 & 0.055 \\
+480 & 0.5 & 0.00 & 0.542 & [0.500, 0.667] & 1.00 & 0.567 & 0.0014 & 0.0018 \\
+480 & 1.0 & 1.00 & 1.000 & [1.000, 1.000] & 1.00 & 1.000 & 0.119 & 0.216 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+关键结论：
+\begin{enumerate}
+  \item \textbf{可行率由预算档位决定、与规模弱相关}：tier $<1$ 时 $\kappa=1$ 硬配额不可行（可行率 0），tier $\ge1$ 时可行率 1；规模 60 到 480 不改变边界。
+  \item \textbf{$\kappa_{\mathrm{eff}}$ 随预算档位近线性}（0.5$\to$0.54、0.8$\to$0.82、1.0$\to$1.0），随规模略升，验证命题~\ref{prop:kappa} 在真实大规模上的精确性与单调性。
+  \item \textbf{GQC floor\_ok 恒为 1.0，但 gqc\_kappa\_eff 被压到 tier 附近}：\texttt{floor\_ok=True} 是“$\kappa$ 被压到 $\kappa_{\mathrm{eff}}$”后的空真/真可行，不是算法兑现 $\kappa=1$ 承诺——再次印证“定义层不可行 $\ne$ 算法失败”。
+  \item \textbf{大规模诊断仍毫秒级}：480 人单格诊断均值 0.12 s、最大 0.22 s，全部走 MILP 后端，命题~\ref{prop:partition} 闭式 + MILP 证书在数百人规模可落地。
+\end{enumerate}
+
+\subsection{跨数据集验证：GeoLife 与 Porto}
+
+为排除结论依赖单一数据集，除 T-Drive 外再用两份公开真实轨迹：
+
+\begin{itemize}
+  \item \textbf{GeoLife 1.3}：归一化后与 T-Drive 相同的四列格式 \texttt{tid,ts,lon,lat}（见 \texttt{mapus/data/instances.py} 的 \texttt{GEOLIFE\_PATH}），按「用户$\times$日」切 \texttt{tid} 以避免跨天塌陷；
+  \item \textbf{Porto Taxi}（CC BY 4.0，Figshare 镜像）：当前为 \textbf{OD-only} 版本，每条行程只有源点与目标点、无中间 GPS 点，故行程时长由起终点距离估计（\texttt{duration=estimated\_from\_distance}），须标注 \texttt{porto(real, OD-only)}，不得写成轨迹级实测复现。
+\end{itemize}
+
+复用 P5 管线跑 60/120/240/480 人规模（预算档位 $\{0.5,0.8,1.0,1.3\}$，$\theta\in\{0.3,0.6,0.9\}$）。代表性对照如下：
+
+\begin{center}
+\begin{tabular}{ccccccc}
+\toprule
+规模 & 档位 & T-Drive $\kappa_{\mathrm{eff}}$ & GeoLife $\kappa_{\mathrm{eff}}$ & Porto $\kappa_{\mathrm{eff}}$ & T-Drive 可行率 & Porto 可行率 \\
+\midrule
+60 & 0.5 & 0.514 & 0.556 & 0.542 & 0.00 & 0.00 \\
+480 & 0.5 & 0.542 & 0.556 & — & 0.00 & — \\
+60 & 1.0 & 1.000 & 1.000 & 1.000 & 1.00 & 1.00 \\
+480 & 1.0 & 1.000 & 1.000 & — & 1.00 & — \\
+240 & 1.0 & — & — & 1.000 & — & 1.00 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+三源结论一致：$\kappa_{\mathrm{eff}}$ 随预算档位近线性（0.5$\to$0.54/0.56/0.54、1.0$\to$1.0），随规模变化很小（Porto 60$\to$240 人差 $<0.02$）；档位 $<1$ 时 $\kappa=1$ 硬配额不可行（可行率 0），档位 $\ge1$ 时可行率 1。说明命题 4/5 的结论不依赖单一数据集。Porto 的参与者池随规模从 104.8 增至 454.7 合法人。
+
+\paragraph{耗时口径需收紧。}Porto 72 格中 71 格诊断 $\le0.014$~s，但有 1 格（60 人、$\theta=0.3$、档位 1.0）出现 $4.75$~s 的 MILP 离群。因此本文不宣称「全部毫秒级」，而是报告「$71/72$ 格 $\le0.014$~s，单格最大 $4.75$~s」——诊断耗时是分布而非常数，离群值必须与比例一起报。
+
+\subsection{方法基线对照（P108/P109）}
+
+\texttt{results/baselines\_compare.\{json,md\}}：30 实例 $\times$ $\theta\in\{0,0.3,0.6\}$ 共 90 配对格子，对照 9 种方法，报告均值/样本标准差/中位数/95\% 自助 CI，及与 \Aprime{} 的配对 Wilcoxon + Cohen's $d_z$ + Cliff's $\delta$ 与 Holm 校正。
+
+\begin{center}
+\begin{tabular}{lrrrcr}
+\toprule
+方法 & 覆盖均值 & 相对 exact & 与 \Aprime{} 均值差 & Holm 显著 & Cliff's $\delta$ \\
+\midrule
+\Aprime{} & 34.86 & 0.969 & — & — & — \\
+greedy\_noLS & 33.90 & 0.943 & $-0.96$ & 是 & $-0.269$ \\
+coverage\_greedy & 33.72 & 0.937 & $-1.13$ & 是 & $-0.277$ \\
+cost\_greedy & 30.19 & 0.840 & $-4.67$ & 是 & $-0.806$ \\
+random & 31.34 & 0.873 & $-3.51$ & 是 & $-0.763$ \\
+iterative & 33.93 & 0.944 & $-0.92$ & 是 & $-0.262$ \\
+SA & 34.56 & 0.960 & $-0.30$ & 是 & $-0.076$ \\
+GQC & 32.28 & 0.898 & $-2.58$ & 是 & $-0.567$ \\
+exact & 36.03 & 1.000 & $+1.18$ & 是 & $0.346$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+要点：\Aprime{}/exact $=0.969$（与历史 0.945 同量级，带 CI 与配对检验）；去局部搜索掉 0.96、纯覆盖贪心掉 1.13；成本贪心/随机显著最差（large 效应）。
+
+\subsection{公平口径对照（P111/P112/P113/P117）}
+
+\texttt{results/fairness\_baselines.\{json,md\}}：40 实例 $\times$ $\varphi\in\{0,0.95\}$ $\times$ 3 $\theta$ 共 240 格，指标只在合法池内计算。
+
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule
+规则 & 覆盖 & gqc\_gap$\downarrow$ & cfi\_gap$\downarrow$ & exclusion\_gap$\downarrow$ & jain\_feasible$\uparrow$ \\
+\midrule
+none（\Aprime{}） & 41.81 & 0.076 & 0.090 & 0.101 & 0.722 \\
+person\_share（GQC） & 37.44 & 0.060 & 0.083 & 0.082 & 0.587 \\
+capability\_share（CFI） & 31.06 & 0.110 & 0.059 & 0.230 & 0.436 \\
+least\_selected & 41.17 & 0.101 & 0.085 & 0.274 & 0.679 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+person\_share vs capability\_share：\texttt{exclusion\_gap} 均值差 $-0.148$（$p=7.6\times10^{-18}$, $\delta=-0.392$ medium）——能力份额规范把低能力组结构性挤出（0.230 vs 0.082）；\texttt{gqc\_gap} 差 $-0.050$、\texttt{cfi\_gap} 差 $+0.023$（均 medium 显著）。两个公平观互相冲突，\texttt{exclusion\_gap} 才是该看的公平方向。分组诊断：平均能力并列率 0.871、平均非空组数 2.93，逐组明细见 json；在 $\varphi\in\{0,0.95\}$ 下稳定。
+
+\subsection{公平结论的稳健性：分组口径 $\times$ 群体比例 $\times$ 异质度}
+
+上面的公平对照只在 \texttt{scheme=value}、一种分档比例、一种异质度下计算。为检验结论是否会随分档方式翻转，\texttt{results/fairness\_sensitivity\_tdrive.\{json,md\}} 在下列网格上重算：分组口径 $\in$ \{value, quantile, quantile\_tied, adaptive\}；quantile 系的分位切点 $\in\{(0.2,0.8),(0.3,0.7),(0.4,0.6)\}$；$\varphi\in\{0,0.95\}$；$\theta\in\{0,0.3\}$。共 256 格。
+
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+分组口径 & 切点 & 主张成立率 & exclusion\_gap（人数 / 能力） \\
+\midrule
+value & — & 0.781 & 0.100 / 0.290 \\
+quantile & 0.2--0.8 & 0.531 & 0.098 / 0.172 \\
+quantile & 0.3--0.7 & 0.562 & 0.116 / 0.224 \\
+quantile & 0.4--0.6 & 0.781 & 0.069 / 0.336 \\
+quantile\_tied & 0.2--0.8 & 0.750 & 0.094 / 0.281 \\
+quantile\_tied & 0.3--0.7 & 0.875 & 0.075 / 0.342 \\
+quantile\_tied & 0.4--0.6 & 0.906 & 0.086 / 0.380 \\
+adaptive & — & 0.781 & 0.100 / 0.290 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{enumerate}
+  \item \textbf{该主张不是普适规律}：全部 256 格中「能力份额的 exclusion\_gap 更高」只在 \textbf{0.746} 的格子里成立，最弱的分档（quantile, 0.2--0.8）仅 \textbf{0.531}、最强（quantile\_tied, 0.4--0.6）达 \textbf{0.906}。因此论文只能给出\textbf{条件性}陈述：在按名次分档且同能力不拆组、两端厚或中间厚的配置下该挤出效应稳定出现，而在均衡名次分档下约半数格子不成立。
+  \item \textbf{均值方向仍然一致}：尽管成立率不足 1.0，exclusion\_gap 的均值仍是人数份额 \textbf{0.092} 对能力份额 \textbf{0.290}，即平均而言能力份额规范确实更严重地挤出低能力者。
+  \item \textbf{人数份额在三个指标上同时占优}：覆盖 \textbf{42.918} vs \textbf{36.562}、gqc\_gap \textbf{0.062} vs \textbf{0.134}、exclusion\_gap \textbf{0.092} vs \textbf{0.290}。这比原先只报两项指标更有力——能力份额规范并未在任何一项上换来优势。
+  \item \textbf{异质度与阈值的作用}：$\varphi=0.95$ 时成立率 \textbf{0.875}，$\varphi=0$ 时仅 \textbf{0.617}；$\theta=0$ 时 \textbf{0.820}，$\theta=0.3$ 时 \textbf{0.672}。即挤出效应在\textbf{群体本身更异质、阈值更松}时更明显。
+  \item \textbf{adaptive 在本设置下未触发切换}：其数值与 value 逐位相同，说明 \texttt{\_tie\_dominated} 判据在 \texttt{tdrive\_small}、$\theta\le0.3$ 下始终为假。因此 adaptive 在该网格上不提供独立证据，不能当作第四种口径计入稳健性。
+\end{enumerate}
+
+\subsection{$\kappa\times$slack Pareto（P115）}
+
+\texttt{results/pareto\_kappa\_slack.\{json,md,png\}}：20 实例 $\times$ 3 $\theta$ $\times$ 4 $\kappa$ $\times$ 3 slack $=720$ 格。代表（$\theta=0$）：
+
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+$\kappa$ & slack & 覆盖 & gqc\_gap & exclusion\_gap & $\kappa_{\mathrm{eff}}$ \\
+\midrule
+1.00 & 0 & 33.55 & 0.054 & $-0.057$ & 0.902 \\
+1.00 & 1 & 34.75 & 0.098 & 0.058 & 0.995 \\
+1.00 & 2 & 35.25 & 0.102 & 0.017 & 1.000 \\
+0.50 & 0 & 35.60 & 0.113 & 0.008 & 0.500 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+$\kappa=1$, slack$=0$ 时预算只买到 $\kappa_{\mathrm{eff}}=0.902$（严格承诺买不起）；slack 每加 1 抬到 0.995、1.000，覆盖 33.55$\to$35.25——最小松弛换覆盖的定量版。
+
+\subsection{预算 $B$ 扫描：可行率相变与预算无关的不可行}
+
+\texttt{results/budget\_sweep\_tdrive.\{json,md\}}：10 实例 $\times$ 3 $\theta$ $\times$ 7 预算倍率 $=210$ 格。倍率以「恰好满足 $\kappa=1$ 下界所需最低成本」为 1.0。代表行：
+
+\begin{center}
+\begin{tabular}{cccccccc}
+\toprule
+$\theta$ & 倍率 & 平均预算 & $\kappa=1$ 可行率 & $\kappa_{\mathrm{eff}}$ & 覆盖 \Aprime{} & 覆盖 QG & QG 可用率 \\
+\midrule
+0.0 & 0.4 & 17.8 & 0.00 & 0.442 & 15.90 & — & 0.00 \\
+0.0 & 1.0 & 44.6 & 1.00 & 1.000 & 38.40 & 35.20 & 1.00 \\
+0.0 & 2.0 & 89.2 & 1.00 & 1.000 & 50.40 & 44.60 & 1.00 \\
+0.6 & 1.0 & 46.1 & 0.40 & 0.917 & 33.70 & 36.50 & 0.40 \\
+0.6 & 2.0 & 92.2 & 0.40 & 0.917 & 34.30 & 38.75 & 0.40 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+三条结果：
+\begin{enumerate}
+  \item $\theta=0,0.3$ 时可行率在倍率 $1.0$ 处由 $0$ 相变到 $1.00$，$\kappa_{\mathrm{eff}}$ 与倍率近线性（0.442/0.617/0.775$\to$1.000）——与命题~\ref{prop:kappa} 一致；
+  \item 覆盖在 $1.6$ 倍后饱和（$\theta=0$：48.80$\to$50.40；$\theta=0.3$：43.50$\to$43.90），说明瓶颈已从预算转回候选质量；
+  \item \textbf{预算无关的不可行}：$\theta=0.6$ 时把预算放大到 $2.0$ 倍，可行率仍停在 $0.40$、$\kappa_{\mathrm{eff}}$ 停在 $0.917$。这类不可行由合法池凑不齐各组下界造成，\emph{加多少预算都救不回来}——只能靠降 $\theta$ 或降配额。
+\end{enumerate}
+
+口径说明：表中「覆盖 QG」只在 QG 可用的格子上平均，与之配对的「覆盖 \Aprime{}（配对）」同口径；直接用全部格子的 \Aprime{} 均值去比仅可用格子的 QG 均值会造成不对等比较。
+
+\subsection{三种恢复策略的代价（加预算 / 降阈值 / 削配额）}
+
+\texttt{results/recovery\_strategies\_tdrive.\{json,md\}}：10 实例 $\times$ $\theta\in\{0.6,0.9\}$ $\times$ 3 预算倍率 $=60$ 格，其中可行 7、不可行 53。对每个不可行格求三组\textbf{单维度}最小松弛，并在改后规格上复核可行性：
+
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+恢复策略 & 可用率 & 平均松弛量 & 恢复后覆盖（硬下界方案） \\
+\midrule
+加预算 & 0.151 & $+71.4\%$ 预算 & 34.50 \\
+降阈值 & 0.000 & — & — \\
+削配额 & 1.000 & $-6.64$ 个名额 & 17.17 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+核心是\textbf{可用性与代价的不对称}：削配额几乎总能恢复（$1.000$），但平均要削 6.64 个名额、恢复后覆盖只剩 17.17；加预算仅 $15.1\%$ 的格子可用，但一旦可用、平均需 $+71.4\%$ 预算即可保住 34.50 的覆盖（约为前者两倍）。降阈值单独使用完全无效——冲突原因统计为 \texttt{group\_headcount} 78 次、\texttt{total\_headcount} 45 次、\texttt{budget} 仅 8 次，即绝大多数不可行是\textbf{人数不足}而非预算不足，故放宽满意度阈值并不能补上人头。所有判定均经 \texttt{diagnose} 复核（预算 8、配额 53 格确认可行）。
+
+限定说明：本表只覆盖\textbf{单维度}松弛；「同时调两维」不在范围内，故 $0.000$ 只表示\emph{单独}降阈值不够，不等价于「降阈值无用」。
+
+\subsection{群体数轴：分组档数 2 / 3 / 4}
+
+公平结论还依赖"把能力分成几档"这一建模选择。此前所有实验固定为 3 档（tight/two/ample）；本节把档数改为 2、3、4 逐格重算，共 $8$ 实例 $\times$ $\theta\in\{0,0.3\}$ $\times$ $\varphi\in\{0,0.95\}$ $\times$ 2 种分组口径 $\times$ 3 种档数 $=192$ 格（\texttt{results/group\_count\_sensitivity\_tdrive.\{json,md\}}）。
+
+由于 \texttt{scheme=value} 由 $|F_u|$ 的取值天然决定档位、只支持 3 档，本节只用按排名切分的 \texttt{quantile} 与 \texttt{quantile\_tied}；传入不匹配的档数会显式报错而不是静默退化。
+
+\begin{center}
+\begin{tabular}{rrc c c c c}
+\toprule
+群体数 & 格数 & 覆盖不劣 & \texttt{gqc\_gap} 不劣 & 双重占优 & 平均非空组数 \\
+\midrule
+2 & 64 & 0.594 & 0.891 & 0.484 & 2.00 \\
+3 & 64 & 0.750 & 0.781 & 0.531 & 2.94 \\
+4 & 64 & 0.672 & 0.828 & 0.500 & 3.72 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+三条结果：
+
+\begin{enumerate}
+  \item \textbf{结论不随群体数收敛}：把"人数份额在覆盖与 \texttt{gqc\_gap} 上同时不劣于能力份额"作为可操作主结论，其成立率在 2/3/4 档分别为 $0.484/0.531/0.500$——始终在五成附近徘徊，**并不随分档变细而提高**。因此"按人数份额分名额更优"不能写成与档数无关的结论，只能给出带分档条件的陈述。
+  \item \textbf{更细的分档会出现空组}：4 档时 \texttt{quantile\_tied} 的平均非空组数只有 $3.44$（\texttt{quantile} 为 $4.00$），说明某些格子能力无分化、部分档位为空。空档上 \texttt{gqc\_gap} 不可判读，必须逐格标注而不能计入有效结果——这正是"同能力不拆组"换来的可解释性代价。
+  \item \textbf{名额偏差维度更稳}：\texttt{gqc\_gap} 不劣的成立率在 2/3/4 档为 $0.891/0.781/0.828$，明显高于覆盖维度（$0.594/0.750/0.672$）。即人数份额规范在"名额分配"上确实更贴近人数份额，但在"覆盖"上并不稳定占优——两个维度不能混为一谈。
+\end{enumerate}
+
+口径说明：本节不把 \texttt{exclusion\_gap} 当作群体数敏感性指标。它的定义是\textbf{按能力中位数二分}后低/高半区的被排除率之差，与 \texttt{n\_groups} 无关；档数只通过"配额如何改变选择"间接影响其数值。表中仅把它列为参照（成立率 $0.797/0.719/0.812$），不能读成"档数影响公平"。
+
+\subsection{候选池大小 $\times$ 网格规模（P106/P107）}
+
+\texttt{results/k\_grid\_sweep.\{json,md\}}：$k\in\{6,12,24\}$ $\times$ 网格 small/medium/large $\times$ 3 $\theta$，每格 6 实例（关闭局部搜索以保证大网格可重复）。
+
+\begin{center}
+\begin{tabular}{lrrrrrr}
+\toprule
+网格 & $k$ & 平均合法人 & \Aprime{} 覆盖 & \Aprime{}/exact & 总耗时(s) & 诊断耗时(s) \\
+\midrule
+small & 6 & 68.2 & 35.00 & 0.925 & 0.146 & 0.00012 \\
+small & 12 & 71.7 & 35.50 & 0.927 & 0.139 & 0.00012 \\
+medium & 12 & 210.0 & 59.00 & 0.983 & 0.431 & 0.00020 \\
+large & 12 & 328.5 & 99.33 & 0.990 & 1.336 & 0.00030 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+覆盖率随 $k$ 在 $6\to12\to24$ 几乎饱和（35.0$\to$35.5$\to$35.3），支持固定 $k=12$；网格放大每档合法人数与覆盖近线性增长，\Aprime{}/exact 0.92$\to$0.99；诊断耗时始终 $\le0.4$ ms，与规模几乎无关。
+
+\subsection{LLM 候选生成器：三模型对比}
+
+\texttt{results/llm\_three\_model\_nopad/llm\_three\_model\_nopad\_analysis.\{json,md\}}：3 个模型（DeepSeek-V4-Flash、DeepSeek-V3.2、Qwen/Qwen3.8-27B，经 SiliconFlow 的 OpenAI 兼容接口）$\times$ 规模 small/medium $\times$ $\theta\in\{0,0.15,0.3,0.45,0.6\}$ $\times$ 10 种子 $\times$ 20 参与者，共 30 格，偏好为合成实例，$k=4$。
+
+\textbf{关闭 fallback 补齐。} 默认路径在 LLM 选不足 $k$ 条时按满意度降序补齐；补齐路线容易顺带把 OPT 路线塞进候选池，会把“启发式的功劳”计入模型，使模型间比较失真。本小节因此关闭补齐（\texttt{--no-pad}），只评模型自选集合，并同步披露“选不满率”与平均返回条数：V4-Flash 38.78\%（返回 2.954 条）、V3.2 36.05\%（2.671 条）、Qwen 25.92\%（2.965 条）。三者均普遍无法稳定填满 $k=4$，故命中率必须与返回条数并列报告。
+
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule
+模型 & cell 数 & 命中率均值 & 跨 cell 标准差 & 近似比均值 & 平均返回条数 \\
+\midrule
+DeepSeek-V4-Flash & 10 & 0.8220 & 0.1130 & 0.9627 & 2.954 \\
+DeepSeek-V3.2 & 10 & 0.7677 & 0.1164 & 0.9562 & 2.671 \\
+Qwen/Qwen3.8-27B & 10 & 0.7984 & 0.0722 & 0.9609 & 2.965 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{统计口径（按种子聚类 $+$ Holm $+$ TOST）。} 同一随机种子下的 10 个 scale$\times\theta$ 格先取均值，再以种子（$n=10$）为独立聚类单位，避免把同种子的重复观测当成独立证据（伪重复会压低 $p$ 值）；置信区间按种子重采样做 bootstrap；三组预先指定的对比用 Holm--Bonferroni 校正；为主张“无差异”另做 TOST 等价检验（等价边界 $\pm0.05$）。
+
+\begin{center}
+\begin{tabular}{lrrrrrl}
+\toprule
+对比 & 均值差 & 95\% CI（bootstrap） & 聚类 $t$ 的 $p$ & Holm $p$ & TOST $p$ & 判定 \\
+\midrule
+V4-Flash $-$ V3.2 & $+0.0582$ & $[+0.029,+0.087]$ & 0.0005 & 0.0016 & 0.706 & 显著更优 \\
+V4-Flash $-$ Qwen & $+0.0072$ & $[-0.025,+0.038]$ & 0.663 & 0.663 & 0.007 & $\pm5\%$ 内等价 \\
+V3.2 $-$ Qwen & $-0.0578$ & $[-0.098,-0.018]$ & 0.0097 & 0.0194 & 0.644 & 显著更差 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{结论：V4-Flash $\approx$ Qwen $>$ V3.2。} V4-Flash 与 Qwen 在 $\pm5$ 个百分点内统计等价（TOST $p=0.007$），两者均显著优于 V3.2（Holm $p\le0.019$）；三者近似比都在 0.96 附近、差异可忽略。可见候选生成器的模型选择对命中率有可检测但幅度有限（约 5 个百分点）的影响。
+
+\textbf{须披露的边界。} 其一，偏好向量恒为合成（无真实偏好调查），结论只限定于合成偏好 DGP，不能外推为真实人群。其二，补齐会显著抬高命中率却不反映模型能力，故本小节口径为 no-pad；若改用补齐，模型间排序会被启发式污染。其三，重试路径在本次真实负载下已被实际触发（\texttt{failure\_rate}$>0$ 的格 15/30，解析层重试累计 9570 次），说明重试逻辑并非只有单元测试覆盖。
+
+\subsection{数据可得性声明}
+
+\begin{center}
+\begin{tabular}{lp{5.5cm}p{5cm}}
+\toprule
+层 & 来源 & 本文取值 \\
+\midrule
+参与者 & T-Drive 真实出行段（主）；GeoLife 1.3、Porto Taxi（跨数据集） & 可真实（\texttt{source=tdrive} / \texttt{geolife} / \texttt{porto}），也可合成（默认） \\
+城市属性 & OSM 实测用地 + 合成犯罪层 & \texttt{urban=osm} 时用地真实、犯罪仍合成 \\
+偏好向量 & 无任何真实来源 & 恒为合成 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\texttt{aprime.provenance} 模块强制：要求真实数据的实验拿到合成实例直接抛错；结果文件必须带 \texttt{provenance} 块。合成数据不得流进需要真实数据的实验。

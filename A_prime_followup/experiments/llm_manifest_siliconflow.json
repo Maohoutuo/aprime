@@ -1,0 +1,76 @@
+﻿{
+  "experiment": "E4.2 / E4.3 候选生成器质量 → 近似比",
+  "frozen_at": "2026-06-16",
+  "provenance_note": "本文件锁定一次可复现的 LLM 配置。修改任何字段都必须同步更新 model card 并在论文中改口径说明。",
+
+  "provider": "siliconflow",
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "base_url": "https://api.siliconflow.cn/v1",
+  "api_key_env": "SILICONFLOW_API_KEY",
+  "api_key_present": true,
+
+  "generation": {
+    "temperature": 0.0,
+    "max_tokens": 256,
+    "thinking": false,
+    "thinking_warning": "开启后 completion token 可达非推理的 100 倍以上，成本差两个数量级",
+    "prompt_style": "coverage",
+    "prompt_style_note": "coverage=覆盖最大化优先，与命中率指标一致；diverse 为早期版本，指标不一致，仅作对照"
+  },
+
+  "caching": {
+    "enabled": true,
+    "dir": "results/llm_cache",
+    "key_scheme": "sha256(model + prompt_version + wid + 菜单签名)",
+    "note": "同一配置重跑不产生新调用；--no-cache 会重复烧 token，仅在怀疑缓存污染时使用"
+  },
+
+  "instance": {
+    "dataset": "tdrive",
+    "scale": "small",
+    "source": "synthetic",
+    "source_note": "冒烟测试用默认 synthetic（无需真实轨迹文件）；正式实验若用 --source tdrive，必须同时给 --min-cand 6 以滤掉候选池过稀的参与者",
+    "n_workers": 20,
+    "k_full": 8,
+    "k": 4,
+    "budget_steps": 40.0,
+    "theta": 0.3,
+    "seeds": 1,
+    "min_cand": null
+  },
+
+  "observed_run": {
+    "purpose": "连通性冒烟测试",
+    "llm_calls": 20,
+    "failures": 0,
+    "cache_hits": 0,
+    "prompt_plus_completion_tokens": 7521,
+    "wall_clock_seconds": 34.6,
+    "padding_events": 5,
+    "padding_total": 20,
+    "hit_rate": 0.833,
+    "approx_ratio": 0.95,
+    "opt_full_coverage": 40,
+    "workers_selected_by_opt": 6,
+    "candidates_per_worker": "5–8",
+    "results": [
+      "aprime/results/llm_smoke/llm_candidates_tdrive_small_n1_llmdeepseek-ai-DeepSeek-V4-Flash_coverage.json",
+      "aprime/results/llm_smoke/llm_candidates_tdrive_small_n1_llmdeepseek-ai-DeepSeek-V4-Flash_coverage.md"
+    ]
+  },
+
+  "cost": {
+    "unit_price_input_cny_per_mtok": 1.0,
+    "unit_price_output_cny_per_mtok": 2.0,
+    "unit_price_note": "硅基流动 DeepSeek-V4-Flash 参考价，实际以账单为准",
+    "smoke_test_estimate_cny": 0.01,
+    "full_single_model_estimate_cny": "3-5",
+    "three_model_estimate_cny": "10-15",
+    "budget_cap_cny": 50
+  },
+
+  "reproduce": {
+    "command": "py -3.14 aprime\\experiments\\run_llm_candidates.py --mode llm --provider siliconflow --env-file D:\\composition\\agentsense\\.env --dataset tdrive --scale small --n-workers 20 --theta 0.3 --seeds 1 --out-dir aprime\\results\\llm_smoke",
+    "script": "A_prime_followup/experiments/llm_repro.bat"
+  }
+}

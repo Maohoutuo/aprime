@@ -1,0 +1,1923 @@
+{
+  "summary": {
+    "n": 40,
+    "status": {
+      "feasible": 40
+    },
+    "reasons": {},
+    "floor_quadrants": {
+      "ok": 39,
+      "floor_ok_missing": 1
+    },
+    "kappa_relaxed": 1,
+    "kappa_zero": 1,
+    "source": "porto",
+    "urban": "osm"
+  },
+  "rows": [
+    {
+      "instance": 0,
+      "theta": 0.0,
+      "budget_kind": "steps",
+      "n_candidates": 41,
+      "n_eligible": 40,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 3,
+        "two": 6,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 15,
+      "gqc_gap": 0.05,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.3,
+      "budget_kind": "steps",
+      "n_candidates": 41,
+      "n_eligible": 29,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 4,
+        "two": 5,
+        "ample": 2
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 14,
+      "gqc_gap": 0.0357,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.6,
+      "budget_kind": "steps",
+      "n_candidates": 41,
+      "n_eligible": 18,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 3,
+        "two": 3,
+        "ample": 2
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 12,
+      "gqc_gap": 0.0,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.9,
+      "budget_kind": "steps",
+      "n_candidates": 41,
+      "n_eligible": 7,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 7,
+      "gqc_gap": 0.0,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.0,
+      "budget_kind": "steps",
+      "n_candidates": 47,
+      "n_eligible": 41,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 3,
+        "two": 4,
+        "ample": 4
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 17,
+      "gqc_gap": 0.0214,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.3,
+      "budget_kind": "steps",
+      "n_candidates": 47,
+      "n_eligible": 33,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 3,
+        "two": 3,
+        "ample": 4
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 15,
+      "gqc_gap": 0.0699,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.6,
+      "budget_kind": "steps",
+      "n_candidates": 47,
+      "n_eligible": 19,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 3,
+        "two": 2,
+        "ample": 3
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 12,
+      "gqc_gap": 0.0,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.9,
+      "budget_kind": "steps",
+      "n_candidates": 47,
+      "n_eligible": 2,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "two": 1
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 4,
+      "gqc_gap": 0.0,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.0,
+      "budget_kind": "steps",
+      "n_candidates": 38,
+      "n_eligible": 35,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 4,
+        "two": 6,
+        "ample": 2
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 17,
+      "gqc_gap": 0.0,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.3,
+      "budget_kind": "steps",
+      "n_candidates": 38,
+      "n_eligible": 32,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 3,
+        "two": 6,
+        "ample": 2
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 19,
+      "gqc_gap": 0.0455,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.6,
+      "budget_kind": "steps",
+      "n_candidates": 38,
+      "n_eligible": 16,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 2,
+        "two": 5,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 12,
+      "gqc_gap": 0.0,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.9,
+      "budget_kind": "steps",
+      "n_candidates": 38,
+      "n_eligible": 3,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 1,
+        "two": 1
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 4,
+      "gqc_gap": 0.0,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.0,
+      "budget_kind": "steps",
+      "n_candidates": 41,
+      "n_eligible": 41,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 2,
+        "two": 7,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 17,
+      "gqc_gap": 0.1,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.3,
+      "budget_kind": "steps",
+      "n_candidates": 41,
+      "n_eligible": 35,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 2,
+        "two": 7,
+        "ample": 2
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 15,
+      "gqc_gap": 0.0735,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.6,
+      "budget_kind": "steps",
+      "n_candidates": 41,
+      "n_eligible": 20,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 4,
+        "two": 6,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 12,
+      "gqc_gap": 0.0,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.9,
+      "budget_kind": "steps",
+      "n_candidates": 41,
+      "n_eligible": 3,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 1,
+        "two": 1
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 5,
+      "gqc_gap": 0.0,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.0,
+      "budget_kind": "steps",
+      "n_candidates": 42,
+      "n_eligible": 36,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 2,
+        "two": 6,
+        "ample": 3
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 13,
+      "gqc_gap": 0.0392,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.3,
+      "budget_kind": "steps",
+      "n_candidates": 42,
+      "n_eligible": 28,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 1,
+        "two": 6,
+        "ample": 3
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 13,
+      "gqc_gap": 0.0705,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.6,
+      "budget_kind": "steps",
+      "n_candidates": 42,
+      "n_eligible": 22,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 4,
+        "two": 3,
+        "ample": 4
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 13,
+      "gqc_gap": 0.0,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.9,
+      "budget_kind": "steps",
+      "n_candidates": 42,
+      "n_eligible": 4,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 5,
+      "gqc_gap": 0.0,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.0,
+      "budget_kind": "steps",
+      "n_candidates": 41,
+      "n_eligible": 34,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 4,
+        "two": 6,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 15,
+      "gqc_gap": 0.0556,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.3,
+      "budget_kind": "steps",
+      "n_candidates": 41,
+      "n_eligible": 30,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 3,
+        "two": 7,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 13,
+      "gqc_gap": 0.0417,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.6,
+      "budget_kind": "steps",
+      "n_candidates": 41,
+      "n_eligible": 15,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 3,
+        "two": 6
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 9,
+      "gqc_gap": 0.0,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.9,
+      "budget_kind": "steps",
+      "n_candidates": 41,
+      "n_eligible": 5,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 3,
+        "two": 1
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 6,
+      "gqc_gap": 0.0,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.0,
+      "budget_kind": "steps",
+      "n_candidates": 33,
+      "n_eligible": 33,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 5,
+        "two": 5,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 14,
+      "gqc_gap": 0.0667,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.3,
+      "budget_kind": "steps",
+      "n_candidates": 33,
+      "n_eligible": 23,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 4,
+        "two": 5,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 14,
+      "gqc_gap": 0.0449,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.6,
+      "budget_kind": "steps",
+      "n_candidates": 33,
+      "n_eligible": 13,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 4,
+        "two": 3,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 13,
+      "gqc_gap": 0.0,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.9,
+      "budget_kind": "steps",
+      "n_candidates": 33,
+      "n_eligible": 0,
+      "gqc_k0": null,
+      "kappa_eff": null,
+      "floor": null,
+      "floor_ok": null,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 0,
+      "gqc_gap": null,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.0,
+      "budget_kind": "steps",
+      "n_candidates": 41,
+      "n_eligible": 37,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 3,
+        "two": 6,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 18,
+      "gqc_gap": 0.0658,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.3,
+      "budget_kind": "steps",
+      "n_candidates": 41,
+      "n_eligible": 26,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 3,
+        "two": 6,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 17,
+      "gqc_gap": 0.0577,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.6,
+      "budget_kind": "steps",
+      "n_candidates": 41,
+      "n_eligible": 11,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 4,
+        "two": 2,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 10,
+      "gqc_gap": 0.0,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.9,
+      "budget_kind": "steps",
+      "n_candidates": 41,
+      "n_eligible": 2,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "two": 1
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 3,
+      "gqc_gap": 0.0,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 8,
+      "theta": 0.0,
+      "budget_kind": "steps",
+      "n_candidates": 50,
+      "n_eligible": 48,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 1,
+        "two": 5,
+        "ample": 5
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 19,
+      "gqc_gap": 0.0335,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 8,
+      "theta": 0.3,
+      "budget_kind": "steps",
+      "n_candidates": 50,
+      "n_eligible": 28,
+      "gqc_k0": 12,
+      "kappa_eff": 0.95,
+      "floor": {
+        "tight": 1,
+        "two": 5,
+        "ample": 3
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 18,
+      "gqc_gap": 0.0667,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 8,
+      "theta": 0.6,
+      "budget_kind": "steps",
+      "n_candidates": 50,
+      "n_eligible": 17,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 3,
+        "two": 2,
+        "ample": 3
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 15,
+      "gqc_gap": 0.0,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 8,
+      "theta": 0.9,
+      "budget_kind": "steps",
+      "n_candidates": 50,
+      "n_eligible": 2,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 2
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 6,
+      "gqc_gap": 0.0,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 9,
+      "theta": 0.0,
+      "budget_kind": "steps",
+      "n_candidates": 47,
+      "n_eligible": 44,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 3,
+        "two": 5,
+        "ample": 3
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 20,
+      "gqc_gap": 0.0273,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 9,
+      "theta": 0.3,
+      "budget_kind": "steps",
+      "n_candidates": 47,
+      "n_eligible": 32,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 3,
+        "two": 6,
+        "ample": 2
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 16,
+      "gqc_gap": 0.0455,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 9,
+      "theta": 0.6,
+      "budget_kind": "steps",
+      "n_candidates": 47,
+      "n_eligible": 23,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 4,
+        "two": 6,
+        "ample": 2
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 11,
+      "gqc_gap": 0.0,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "instance": 9,
+      "theta": 0.9,
+      "budget_kind": "steps",
+      "n_candidates": 47,
+      "n_eligible": 8,
+      "gqc_k0": 12,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 2,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "gqc_quota_feasible": true,
+      "diag_status": "feasible",
+      "diag_reasons": [],
+      "relaxations": null,
+      "coverage": 10,
+      "gqc_gap": 0.0,
+      "provenance": {
+        "label": "porto(real, OD-only)",
+        "workers": {
+          "kind": "unknown",
+          "label": "porto(real, OD-only)"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 2,
+          "cells_per_step_source": "porto_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "porto",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    }
+  ]
+}

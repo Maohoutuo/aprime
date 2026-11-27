@@ -1,0 +1,65 @@
+% !TEX program = xelatex
+% 编译：xelatex main.tex （两遍，处理交叉引用）
+% 需安装 TeX Live / MiKTeX（含 ctex 宏包）；Windows 下 ctex 默认用 SimSun/SimHei。
+\documentclass[11pt,a4paper,UTF8]{ctexart}
+
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{caption}
+\newcommand{\Aprime}{\ensuremath{\mathrm{A}^{\prime}}}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue, urlcolor=blue, citecolor=blue}
+
+\newtheorem{proposition}{命题}
+\newtheorem{theorem}{定理}
+\theoremstyle{definition}
+\newtheorem{remark}{注}
+
+\title{可行性优先的群体公平个性化任务选择：\\
+理论边界、预算感知配额与真实数据验证}
+\author{（作者信息占位）}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+面向群体公平的空间众包个性化任务选择，在可行性层面存在一个被忽视的二分：同一个“公平配额没满足”的指标，既可能来自“配额本身在该预算下买不起”（定义层不可行），也可能来自“问题可解但方法没做到”（算法层失败）。二者混报会系统性低估方法在真正可解实例上的表现。本文先建立可行性理论：证明当群体构成\textbf{划分}时可行性可在 $O(n\log n)$ 内闭式判定并自带见证解（命题~\ref{prop:partition}）；证明群体\textbf{重叠}时必要条件不再充分（命题~\ref{prop:overlap}）且判定是 NP-hard（命题~\ref{prop:nphard}）；给出满足下界的\textbf{两阶段贪心}完备性（命题~\ref{prop:twostage}）与\textbf{预算感知配额} $\kappa_{\mathrm{eff}}$ 的精确计算（命题~\ref{prop:kappa}）。在此基础上，把“公平配额—覆盖—可行率”的取舍做在真实 T-Drive 数据上：硬比例配额在 $\theta=0.9$ 时几乎不可行，松配额反而因取整把公平搞反；两阶段贪心在可行实例上硬下界违约率为 $0$、覆盖接近软配额方法。分区预算实验进一步表明把多资源预算折成单一总量会把 $11.1\%$ 的不可行实例误判为可行，故诊断必须以 MILP 为后端并输出可复核的不可行证书。我们将真实 T-Drive 参与者放大到 $480$ 人，诊断仍在毫秒级。
+
+\vspace{0.6em}
+\noindent\textbf{关键词：} 群体公平；个性化任务选择；可行性诊断；预算感知配额；空间众包
+\end{abstract}
+
+\input{sec_intro}
+\input{sec_feasibility}
+\input{sec_experiments}
+
+\section{局限性与数据可得性}
+\label{sec:limits}
+
+\textbf{数据三层来源须分开表述。} 参与者为 T-Drive\cite{tdrive} 真实出行段（可设为真实或合成）；城市属性在 \texttt{urban=osm} 时土地利用真实\cite{osm}、犯罪层仍为合成；偏好向量恒为合成（无公开偏好调查数据，不编造）。结果的 \texttt{provenance} 块逐例记录这三层，避免把合成数据冒充真实数据。真实数据规模目前到 $480$ 名参与者（$32\times32$ 网格），未做 $10^3$ 量级的可行率声明。
+
+\textbf{Grab-Posisi 的替代与如实标注。} Grab-Posisi 官方轨迹与其 13 项道路/POI 属性表均未公开发布，本文不复现它。跨数据集验证改用两份公开真实数据：GeoLife 1.3（稠密 GPS 轨迹）与 Porto Taxi（442 辆出租车、1,710,671 条行程、CC BY 4.0）。须注意 Porto 当前取得的是\textbf{仅含起终点与时间戳}的 OD 版本，\emph{不含}完整 15 秒 POLYLINE 与 \texttt{CALL\_TYPE} 渠道字段，故它只支撑 OD 分布、参与者规模与空间覆盖层的一致性验证，论文标为 \texttt{porto(real, OD-only)}；城市属性层按同构定义在 OSM/Overture 上重建，脚本可复现。叫车渠道语义（接单/拒单/渠道 A/B/C）无公开同构数据，相关分析仅作机制层报告，不作外部效度声明。
+
+\textbf{命题~\ref{prop:twostage}的覆盖保证须分预算口径。} 当预留损耗 $\Delta=0$ 时，增量阶段的界取决于预算口径：\emph{基数}口径下可行域是划分拟阵的截断，纯增益贪心保证 $1/2$ 的增量保留（**不是**均匀拟阵的 $1-1/e$）；\emph{步数}口径下是背包，简单密度贪心**无常数保证**（附录构造性反例比值可任意趋 $0$），要 $(1-1/e)$ 须改用 Sviridenko 型枚举贪心。本文实现为简单密度贪心，故步数口径只报告经验比值（QG/精确解覆盖比最小 $0.89$），作为经验而非定理陈述。
+
+\textbf{重叠结构仍需 MILP。} 命题~\ref{prop:partition}的闭式判定不能推广到重叠分组（命题~\ref{prop:nphard}），此时诊断以后端 MILP 为主，并以逐资源/逐维度证书区分“定义层不可行”与“算法失败”。
+
+\begin{thebibliography}{9}
+\bibitem{tdrive} Yuan J., Zheng Y., Zhang C., Xie W., Xie X., Sun G., Huang Y. T-Drive: Driving Directions Based on Taxi Trajectories. In \emph{Proceedings of the 18th SIGSPATIAL International Conference on Advances in Geographic Information Systems (ACM SIGSPATIAL GIS '10)}, pp. 99--108, 2010. DOI: \href{https://doi.org/10.1145/1869790.1869807}{10.1145/1869790.1869807}.
+\bibitem{osm} OpenStreetMap contributors. OpenStreetMap data. \url{https://www.openstreetmap.org}, accessed 2026-11-25.
+\bibitem{nemhauser} Nemhauser G. L., Wolsey L. A., Fisher M. L. An Analysis of Approximations for Maximizing Submodular Set Functions---I. \emph{Mathematical Programming}, 14(1):265--294, 1978. DOI: \href{https://doi.org/10.1007/BF01588971}{10.1007/BF01588971}.
+\bibitem{sviridenko} Sviridenko M. A Note on Maximizing a Submodular Set Function Subject to a Knapsack Constraint. \emph{Operations Research Letters}, 32(1):41--43, 2004. DOI: \href{https://doi.org/10.1016/S0167-6377(03)00062-2}{10.1016/S0167-6377(03)00062-2}.
+\bibitem{celis} Celis L. E., Straszak D., Vishnoi N. K. Ranking with Fairness Constraints. In \emph{45th International Colloquium on Automata, Languages, and Programming (ICALP 2018)}, LIPIcs Vol.~107, Article~28, pp.~28:1--28:15, 2018. DOI: \href{https://doi.org/10.4230/LIPIcs.ICALP.2018.28}{10.4230/LIPIcs.ICALP.2018.28}.
+\bibitem{calinescu} Calinescu G., Chekuri C., P\'al M., Vondr\'ak J. Maximizing a Monotone Submodular Function Subject to a Matroid Constraint. \emph{SIAM Journal on Computing}, 40(6):1740--1766, 2011. DOI: \href{https://doi.org/10.1137/080733991}{10.1137/080733991}.
+\end{thebibliography}
+
+\appendix
+\input{appendix}
+
+\end{document}

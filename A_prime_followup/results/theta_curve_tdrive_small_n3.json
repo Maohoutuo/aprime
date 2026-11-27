@@ -1,0 +1,114 @@
+{
+  "setting": "tdrive_small",
+  "n": 3,
+  "k": 12,
+  "budget_kind": "steps",
+  "data_source": "tdrive(real)",
+  "seed": 0,
+  "rows": [
+    {
+      "theta": 0.0,
+      "coverage_aprime": 35.3333,
+      "coverage_exact": 38,
+      "coverage_random": 30.6667,
+      "coverage_iter": 35.3333,
+      "coverage_sa": 35.3333,
+      "coverage_capacity": 27.3333,
+      "coverage_unconstrained": 38,
+      "n_selected": 9,
+      "pss_mean": 0.5007,
+      "pss_min": 0.1216,
+      "capacity_theta_violations": 0.3333,
+      "eligible_workers": 19.3333,
+      "alpha": 0.643,
+      "apx_bound": 0.1961,
+      "overlap_floor": 0.0818,
+      "rho_p95": 0.3111,
+      "alpha_min": 0.0153,
+      "m_eff": 71.6667,
+      "apx_bound_min": 0.0,
+      "elapsed": 14.1,
+      "ratio": 0.9298
+    },
+    {
+      "theta": 0.5,
+      "coverage_aprime": 32,
+      "coverage_exact": 34.3333,
+      "coverage_random": 31.3333,
+      "coverage_iter": 31.6667,
+      "coverage_sa": 32.6667,
+      "coverage_capacity": 27.3333,
+      "coverage_unconstrained": 38,
+      "n_selected": 8.3333,
+      "pss_mean": 0.6978,
+      "pss_min": 0.5364,
+      "capacity_theta_violations": 2.3333,
+      "eligible_workers": 12.6667,
+      "alpha": 0.5739,
+      "apx_bound": 0.1438,
+      "overlap_floor": 0.0937,
+      "rho_p95": 0.3444,
+      "alpha_min": 0.0267,
+      "m_eff": 41.6667,
+      "apx_bound_min": 0.0,
+      "elapsed": 15.6,
+      "ratio": 0.932
+    },
+    {
+      "theta": 0.9,
+      "coverage_aprime": 13,
+      "coverage_exact": 13,
+      "coverage_random": 13,
+      "coverage_iter": 12.6667,
+      "coverage_sa": 13,
+      "coverage_capacity": 27.3333,
+      "coverage_unconstrained": 38,
+      "n_selected": 2.6667,
+      "pss_mean": 0.9489,
+      "pss_min": 0.9115,
+      "capacity_theta_violations": 4.6667,
+      "eligible_workers": 2.6667,
+      "alpha": 0.7222,
+      "apx_bound": 0.2683,
+      "overlap_floor": 0.2128,
+      "rho_p95": 0.5556,
+      "alpha_min": 0.1805,
+      "m_eff": 8.0,
+      "apx_bound_min": 0.0054,
+      "elapsed": 17.1,
+      "ratio": 1.0
+    }
+  ],
+  "provenance": {
+    "label": "tdrive",
+    "workers": {
+      "kind": "real",
+      "label": "tdrive"
+    },
+    "urban": {
+      "kind": "real",
+      "label": "osm(landuse=实测, crime=synthetic)"
+    },
+    "profiles": {
+      "kind": "synthetic",
+      "label": "synthetic(no public survey source exists)"
+    },
+    "forced": false,
+    "notes": {
+      "slot_minutes": 15,
+      "horizon_minutes": 120,
+      "cells_per_step": 3,
+      "cells_per_step_source": "tdrive_measured",
+      "urban_note": "landuse=osm(实测), crime=synthetic",
+      "dataset": "tdrive",
+      "scale": "small"
+    },
+    "models": {
+      "theta_mode": "absolute",
+      "candidate_pool": "classical planner (lam sweep + random)"
+    },
+    "assumed": {
+      "profiles": "synthetic preference vectors (no public survey source)"
+    }
+  }
+}

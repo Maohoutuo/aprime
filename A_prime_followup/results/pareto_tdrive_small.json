@@ -1,0 +1,1176 @@
+{
+  "rows": [
+    {
+      "label": "A_prime",
+      "theta": 0.0,
+      "budget_kind": "steps",
+      "budget": 40.0,
+      "coverage": 36,
+      "coverage_st": 40,
+      "n_selected": 8,
+      "cost": 40.0,
+      "budget_used": 1.0,
+      "pss_mean": 0.5748,
+      "pss_min": 0.1009,
+      "feasible": true,
+      "n_eligible_workers": 20,
+      "n_workers": 20,
+      "workers": [
+        "t000",
+        "t002",
+        "t015",
+        "t017",
+        "t006",
+        "t010",
+        "t016",
+        "t012"
+      ],
+      "instance": 0,
+      "opt_coverage": 37,
+      "ratio": 0.972972972972973,
+      "source": "tdrive",
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "label": "A_prime",
+      "theta": 0.3,
+      "budget_kind": "steps",
+      "budget": 40.0,
+      "coverage": 33,
+      "coverage_st": 39,
+      "n_selected": 8,
+      "cost": 39.0,
+      "budget_used": 0.975,
+      "pss_mean": 0.6056,
+      "pss_min": 0.3004,
+      "feasible": true,
+      "n_eligible_workers": 16,
+      "n_workers": 20,
+      "workers": [
+        "t001",
+        "t003",
+        "t009",
+        "t018",
+        "t012",
+        "t005",
+        "t006",
+        "t015"
+      ],
+      "instance": 0,
+      "opt_coverage": 36,
+      "ratio": 0.9166666666666666,
+      "source": "tdrive",
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "label": "A_prime",
+      "theta": 0.0,
+      "budget_kind": "steps",
+      "budget": 40.0,
+      "coverage": 35,
+      "coverage_st": 40,
+      "n_selected": 8,
+      "cost": 40.0,
+      "budget_used": 1.0,
+      "pss_mean": 0.5755,
+      "pss_min": 0.36,
+      "feasible": true,
+      "n_eligible_workers": 18,
+      "n_workers": 20,
+      "workers": [
+        "t003",
+        "t013",
+        "t001",
+        "t016",
+        "t020",
+        "t017",
+        "t008",
+        "t005"
+      ],
+      "instance": 1,
+      "opt_coverage": 36,
+      "ratio": 0.9722222222222222,
+      "source": "tdrive",
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "label": "A_prime",
+      "theta": 0.3,
+      "budget_kind": "steps",
+      "budget": 40.0,
+      "coverage": 35,
+      "coverage_st": 40,
+      "n_selected": 8,
+      "cost": 40.0,
+      "budget_used": 1.0,
+      "pss_mean": 0.5755,
+      "pss_min": 0.36,
+      "feasible": true,
+      "n_eligible_workers": 14,
+      "n_workers": 20,
+      "workers": [
+        "t003",
+        "t013",
+        "t001",
+        "t016",
+        "t020",
+        "t017",
+        "t008",
+        "t005"
+      ],
+      "instance": 1,
+      "opt_coverage": 35,
+      "ratio": 1.0,
+      "source": "tdrive",
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "label": "A_prime",
+      "theta": 0.0,
+      "budget_kind": "steps",
+      "budget": 40.0,
+      "coverage": 37,
+      "coverage_st": 39,
+      "n_selected": 10,
+      "cost": 39.0,
+      "budget_used": 0.975,
+      "pss_mean": 0.4707,
+      "pss_min": 0.1097,
+      "feasible": true,
+      "n_eligible_workers": 19,
+      "n_workers": 20,
+      "workers": [
+        "t001",
+        "t003",
+        "t006",
+        "t007",
+        "t008",
+        "t015",
+        "t016",
+        "t018",
+        "t011",
+        "t010"
+      ],
+      "instance": 2,
+      "opt_coverage": 38,
+      "ratio": 0.9736842105263158,
+      "source": "tdrive",
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "label": "A_prime",
+      "theta": 0.3,
+      "budget_kind": "steps",
+      "budget": 40.0,
+      "coverage": 35,
+      "coverage_st": 38,
+      "n_selected": 10,
+      "cost": 39.0,
+      "budget_used": 0.975,
+      "pss_mean": 0.5939,
+      "pss_min": 0.3708,
+      "feasible": true,
+      "n_eligible_workers": 17,
+      "n_workers": 20,
+      "workers": [
+        "t001",
+        "t002",
+        "t007",
+        "t008",
+        "t019",
+        "t013",
+        "t020",
+        "t005",
+        "t016",
+        "t018"
+      ],
+      "instance": 2,
+      "opt_coverage": 36,
+      "ratio": 0.9722222222222222,
+      "source": "tdrive",
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "label": "A_prime",
+      "theta": 0.0,
+      "budget_kind": "steps",
+      "budget": 40.0,
+      "coverage": 37,
+      "coverage_st": 38,
+      "n_selected": 9,
+      "cost": 39.0,
+      "budget_used": 0.975,
+      "pss_mean": 0.6634,
+      "pss_min": 0.2075,
+      "feasible": true,
+      "n_eligible_workers": 20,
+      "n_workers": 20,
+      "workers": [
+        "t000",
+        "t003",
+        "t004",
+        "t008",
+        "t010",
+        "t012",
+        "t018",
+        "t014",
+        "t015"
+      ],
+      "instance": 3,
+      "opt_coverage": 39,
+      "ratio": 0.9487179487179487,
+      "source": "tdrive",
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "label": "A_prime",
+      "theta": 0.3,
+      "budget_kind": "steps",
+      "budget": 40.0,
+      "coverage": 37,
+      "coverage_st": 38,
+      "n_selected": 9,
+      "cost": 39.0,
+      "budget_used": 0.975,
+      "pss_mean": 0.6744,
+      "pss_min": 0.3069,
+      "feasible": true,
+      "n_eligible_workers": 19,
+      "n_workers": 20,
+      "workers": [
+        "t000",
+        "t003",
+        "t004",
+        "t008",
+        "t010",
+        "t012",
+        "t018",
+        "t014",
+        "t015"
+      ],
+      "instance": 3,
+      "opt_coverage": 38,
+      "ratio": 0.9736842105263158,
+      "source": "tdrive",
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "label": "A_prime",
+      "theta": 0.0,
+      "budget_kind": "steps",
+      "budget": 40.0,
+      "coverage": 35,
+      "coverage_st": 39,
+      "n_selected": 9,
+      "cost": 39.0,
+      "budget_used": 0.975,
+      "pss_mean": 0.585,
+      "pss_min": 0.0109,
+      "feasible": true,
+      "n_eligible_workers": 20,
+      "n_workers": 20,
+      "workers": [
+        "t004",
+        "t006",
+        "t009",
+        "t005",
+        "t018",
+        "t007",
+        "t019",
+        "t015",
+        "t003"
+      ],
+      "instance": 4,
+      "opt_coverage": 36,
+      "ratio": 0.9722222222222222,
+      "source": "tdrive",
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "label": "A_prime",
+      "theta": 0.3,
+      "budget_kind": "steps",
+      "budget": 40.0,
+      "coverage": 34,
+      "coverage_st": 39,
+      "n_selected": 8,
+      "cost": 40.0,
+      "budget_used": 1.0,
+      "pss_mean": 0.6701,
+      "pss_min": 0.331,
+      "feasible": true,
+      "n_eligible_workers": 15,
+      "n_workers": 20,
+      "workers": [
+        "t004",
+        "t009",
+        "t018",
+        "t019",
+        "t006",
+        "t003",
+        "t013",
+        "t016"
+      ],
+      "instance": 4,
+      "opt_coverage": 35,
+      "ratio": 0.9714285714285714,
+      "source": "tdrive",
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "label": "A_prime",
+      "theta": 0.0,
+      "budget_kind": "steps",
+      "budget": 40.0,
+      "coverage": 36,
+      "coverage_st": 40,
+      "n_selected": 9,
+      "cost": 40.0,
+      "budget_used": 1.0,
+      "pss_mean": 0.6524,
+      "pss_min": 0.2931,
+      "feasible": true,
+      "n_eligible_workers": 19,
+      "n_workers": 20,
+      "workers": [
+        "t001",
+        "t002",
+        "t003",
+        "t005",
+        "t006",
+        "t010",
+        "t009",
+        "t011",
+        "t004"
+      ],
+      "instance": 5,
+      "opt_coverage": 39,
+      "ratio": 0.9230769230769231,
+      "source": "tdrive",
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "label": "A_prime",
+      "theta": 0.3,
+      "budget_kind": "steps",
+      "budget": 40.0,
+      "coverage": 36,
+      "coverage_st": 40,
+      "n_selected": 9,
+      "cost": 40.0,
+      "budget_used": 1.0,
+      "pss_mean": 0.687,
+      "pss_min": 0.3369,
+      "feasible": true,
+      "n_eligible_workers": 15,
+      "n_workers": 20,
+      "workers": [
+        "t001",
+        "t002",
+        "t003",
+        "t005",
+        "t006",
+        "t010",
+        "t012",
+        "t011",
+        "t004"
+      ],
+      "instance": 5,
+      "opt_coverage": 37,
+      "ratio": 0.972972972972973,
+      "source": "tdrive",
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "label": "A_prime",
+      "theta": 0.0,
+      "budget_kind": "steps",
+      "budget": 40.0,
+      "coverage": 37,
+      "coverage_st": 39,
+      "n_selected": 10,
+      "cost": 39.0,
+      "budget_used": 0.975,
+      "pss_mean": 0.4292,
+      "pss_min": 0.0419,
+      "feasible": true,
+      "n_eligible_workers": 19,
+      "n_workers": 19,
+      "workers": [
+        "t000",
+        "t002",
+        "t003",
+        "t004",
+        "t018",
+        "t016",
+        "t007",
+        "t013",
+        "t010",
+        "t006"
+      ],
+      "instance": 6,
+      "opt_coverage": 39,
+      "ratio": 0.9487179487179487,
+      "source": "tdrive",
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "label": "A_prime",
+      "theta": 0.3,
+      "budget_kind": "steps",
+      "budget": 40.0,
+      "coverage": 36,
+      "coverage_st": 40,
+      "n_selected": 8,
+      "cost": 40.0,
+      "budget_used": 1.0,
+      "pss_mean": 0.5347,
+      "pss_min": 0.3085,
+      "feasible": true,
+      "n_eligible_workers": 15,
+      "n_workers": 19,
+      "workers": [
+        "t002",
+        "t010",
+        "t018",
+        "t017",
+        "t003",
+        "t008",
+        "t001",
+        "t014"
+      ],
+      "instance": 6,
+      "opt_coverage": 37,
+      "ratio": 0.972972972972973,
+      "source": "tdrive",
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "label": "A_prime",
+      "theta": 0.0,
+      "budget_kind": "steps",
+      "budget": 40.0,
+      "coverage": 38,
+      "coverage_st": 39,
+      "n_selected": 7,
+      "cost": 39.0,
+      "budget_used": 0.975,
+      "pss_mean": 0.4796,
+      "pss_min": 0.0304,
+      "feasible": true,
+      "n_eligible_workers": 19,
+      "n_workers": 20,
+      "workers": [
+        "t000",
+        "t011",
+        "t012",
+        "t015",
+        "t013",
+        "t004",
+        "t010"
+      ],
+      "instance": 7,
+      "opt_coverage": 38,
+      "ratio": 1.0,
+      "source": "tdrive",
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "label": "A_prime",
+      "theta": 0.3,
+      "budget_kind": "steps",
+      "budget": 40.0,
+      "coverage": 36,
+      "coverage_st": 40,
+      "n_selected": 8,
+      "cost": 40.0,
+      "budget_used": 1.0,
+      "pss_mean": 0.6044,
+      "pss_min": 0.3365,
+      "feasible": true,
+      "n_eligible_workers": 18,
+      "n_workers": 20,
+      "workers": [
+        "t000",
+        "t001",
+        "t011",
+        "t013",
+        "t015",
+        "t002",
+        "t005",
+        "t017"
+      ],
+      "instance": 7,
+      "opt_coverage": 37,
+      "ratio": 0.972972972972973,
+      "source": "tdrive",
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "label": "A_prime",
+      "theta": 0.0,
+      "budget_kind": "steps",
+      "budget": 40.0,
+      "coverage": 36,
+      "coverage_st": 39,
+      "n_selected": 9,
+      "cost": 40.0,
+      "budget_used": 1.0,
+      "pss_mean": 0.5806,
+      "pss_min": 0.2469,
+      "feasible": true,
+      "n_eligible_workers": 20,
+      "n_workers": 20,
+      "workers": [
+        "t000",
+        "t006",
+        "t019",
+        "t005",
+        "t018",
+        "t010",
+        "t021",
+        "t013",
+        "t008"
+      ],
+      "instance": 8,
+      "opt_coverage": 38,
+      "ratio": 0.9473684210526315,
+      "source": "tdrive",
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "label": "A_prime",
+      "theta": 0.3,
+      "budget_kind": "steps",
+      "budget": 40.0,
+      "coverage": 35,
+      "coverage_st": 40,
+      "n_selected": 9,
+      "cost": 40.0,
+      "budget_used": 1.0,
+      "pss_mean": 0.6661,
+      "pss_min": 0.38,
+      "feasible": true,
+      "n_eligible_workers": 15,
+      "n_workers": 20,
+      "workers": [
+        "t000",
+        "t012",
+        "t016",
+        "t018",
+        "t020",
+        "t005",
+        "t021",
+        "t010",
+        "t007"
+      ],
+      "instance": 8,
+      "opt_coverage": 35,
+      "ratio": 1.0,
+      "source": "tdrive",
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "label": "A_prime",
+      "theta": 0.0,
+      "budget_kind": "steps",
+      "budget": 40.0,
+      "coverage": 37,
+      "coverage_st": 40,
+      "n_selected": 9,
+      "cost": 40.0,
+      "budget_used": 1.0,
+      "pss_mean": 0.6483,
+      "pss_min": 0.1174,
+      "feasible": true,
+      "n_eligible_workers": 20,
+      "n_workers": 20,
+      "workers": [
+        "t013",
+        "t019",
+        "t007",
+        "t014",
+        "t001",
+        "t008",
+        "t005",
+        "t010",
+        "t000"
+      ],
+      "instance": 9,
+      "opt_coverage": 38,
+      "ratio": 0.9736842105263158,
+      "source": "tdrive",
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    },
+    {
+      "label": "A_prime",
+      "theta": 0.3,
+      "budget_kind": "steps",
+      "budget": 40.0,
+      "coverage": 35,
+      "coverage_st": 40,
+      "n_selected": 9,
+      "cost": 40.0,
+      "budget_used": 1.0,
+      "pss_mean": 0.7456,
+      "pss_min": 0.3148,
+      "feasible": true,
+      "n_eligible_workers": 16,
+      "n_workers": 20,
+      "workers": [
+        "t003",
+        "t005",
+        "t007",
+        "t016",
+        "t014",
+        "t017",
+        "t010",
+        "t004",
+        "t001"
+      ],
+      "instance": 9,
+      "opt_coverage": 36,
+      "ratio": 0.9722222222222222,
+      "source": "tdrive",
+      "provenance": {
+        "label": "tdrive",
+        "workers": {
+          "kind": "real",
+          "label": "tdrive"
+        },
+        "urban": {
+          "kind": "real",
+          "label": "osm(landuse=实测, crime=synthetic)"
+        },
+        "profiles": {
+          "kind": "synthetic",
+          "label": "synthetic(no public survey source exists)"
+        },
+        "forced": false,
+        "notes": {
+          "slot_minutes": 15,
+          "horizon_minutes": 120,
+          "cells_per_step": 3,
+          "cells_per_step_source": "tdrive_measured",
+          "urban_note": "landuse=osm(实测), crime=synthetic",
+          "dataset": "tdrive",
+          "scale": "small"
+        },
+        "models": {},
+        "assumed": {}
+      }
+    }
+  ],
+  "summary": [
+    {
+      "theta": 0.0,
+      "feasibility_rate": 1.0,
+      "coverage_mean": 36.4,
+      "coverage_ratio_mean": 0.9632667080035502,
+      "eligible_workers_mean": 19.4,
+      "satisfaction_min_mean": 0.15187
+    },
+    {
+      "theta": 0.3,
+      "feasibility_rate": 1.0,
+      "coverage_mean": 35.2,
+      "coverage_ratio_mean": 0.9725142811984917,
+      "eligible_workers_mean": 16.0,
+      "satisfaction_min_mean": 0.33458
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+\section{可行性分析：五条命题与机器核验}
+\label{sec:feasibility}
+
+设参与者 $u$ 拥有一组合法路线 $F_u$（满足个人满意度阈值 $\theta_u$），每条路线 $c$ 带来覆盖集 $\mathrm{cells}(c)$ 与成本 $\mathrm{cost}(c)$。群体名额约束由 $\mathrm{QuotaSpec}(\mathrm{lower},\mathrm{upper})$ 给出：对群体 $g$，要求 $|S\cap G_g|\in[L_g,U_g]$，每人至多选一条路线，总成本不超预算 $B$。
+
+当 $g(u)$ 为单一属性时，各群体构成\textbf{划分}；若同一参与者可同时属于多个受约束群体（如能力组与地区组），则群体\textbf{重叠}。预算口径主模型为单预算 $B$（步数之和）；亦引入多资源预算 $\mathrm{MultiResourceBudget}$，各资源（如城区）独立容量 $C_\rho$。
+
+\begin{proposition}[划分结构下可行性可闭式判定]
+\label{prop:partition}
+设 $M_g$ 为群体 $g$ 的合法参与者，$c_u$ 为 $u$ 的最便宜合法路线成本。实例可行 \textbf{当且仅当}
+\begin{enumerate}
+  \item $\forall g: L_g\le |M_g|$（人数够）；
+  \item $\forall g: L_g\le U_g$（上下界不矛盾）；
+  \item $\sum_g$（组 $g$ 内最便宜的 $L_g$ 条成本）$\le B$（买得起）。
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}[证明]
+必要性：任意可行解 $S$ 在组 $g$ 中至少取 $L_g$ 人，故 $|M_g|\ge L_g$；且 $S$ 的总成本不小于各组取最便宜 $L_g$ 条之和，故条件 3 必须成立。
+充分性：从每组各取最便宜的 $L_g$ 条合法路线。由于群体构成划分，各组取到的人互不重复，满足每人至多一条路线；总成本由条件 3 不超 $B$；每组恰好 $L_g$ 人，由条件 2 满足上界。该选择即为可行解。
+\end{proof}
+
+算法含义：判定可在 $O(n\log n)$ 内完成（每组按成本排序后取前 $L_g$ 条），并自带可复核的见证解，无需 MILP。实现见 \texttt{aprime.quota.closed\_form\_feasible}。机器核验：400 个随机划分实例，闭式判定与暴力枚举 0 不一致；$302$ 个小实例（154 可行）亦 0 不一致。
+
+\begin{proposition}[群体重叠时必要条件不再充分]
+\label{prop:overlap}
+当同一参与者可同时属于多个受约束群体时，命题~\ref{prop:partition}的充分性失效：逐组“最便宜之和”不再是总成本的下界（同一人可同时顶两个名额，逐组求和反而高估），且名额之间产生耦合（顶了 A 组名额，可能就顶不了 B 组）。
+\end{proposition}
+
+\begin{proof}[最小反例]
+3 名参与者，下界 $L_A=L_B=1$，预算 $B=3$。
+
+\begin{center}
+\begin{tabular}{ccc}
+\toprule
+参与者 & 所属群体 & 成本 \\
+\midrule
+w1 & \{A\} & 1 \\
+w2 & \{B\} & 3 \\
+w3 & \{A,B\} & 4 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+该实例上筛查三个必要条件全部通过，但枚举证明不可行：选 w1+w2 成本 $4>3$；选 w3 只能同时顶一个名额，另一组缺 1。因此重叠分组下必须使用精确搜索/MILP。
+\end{proof}
+
+\begin{proposition}[重叠结构下可行性判定是 NP-hard]
+\label{prop:nphard}
+取所有路线成本为 1、每组下界 $L_g=1$、上界不设、预算为 $k$。“是否存在满足全部下界的可行解”等价于“用 $\le k$ 个参与者覆盖全部群体”，即集合覆盖判定问题（参与者是集合、群体是元素）。集合覆盖为 NP-complete，故重叠结构下的可行性判定是 NP-hard。
+\end{proposition}
+
+含义：命题~\ref{prop:partition}的闭式判定不能推广到重叠结构；给重叠分组做可行性诊断不是工程细节，而是有理论门槛的问题——诊断算法必须以 MILP/精确搜索为后端，并把不可行性归因做成可检验的证书。
+
+\begin{proposition}[两阶段贪心：完备性与覆盖保证]
+\label{prop:twostage}
+群体构成划分，单预算 $B$，群体下界 $L_g$、上界 $U_g$。两阶段贪心：
+\begin{enumerate}
+  \item 阶段 I（预留）：每组取最便宜的 $L_g$ 个合法人作为强制预留 $R$；若 $L_g>|M_g|$ 或 $\sum_g c(R_g)>B$，宣告不可行——这与命题~\ref{prop:partition}的闭式判定等价；
+  \item 阶段 II（增量）：在剩余预算 $B-c(R)$、剩余上界 $U_g-|R\cap G_g|$ 上，对余下候选做密度贪婪（增益/成本最大者优先），每步都用命题~\ref{prop:partition}检查“下界仍补得齐”，补不齐就不选。
+\end{enumerate}
+\end{proposition}
+
+\begin{enumerate}
+\item \textbf{完备性}。存在满足所有下界的可行解 $\Longleftrightarrow$ 阶段 I 通过且阶段 II 能补齐下界。阶段 II 的补齐检查是闭式必要条件，在此结构下也充分，因此两阶段贪心在可行实例上\textbf{必定}产出满足所有硬下界的解——不存在“算法失败但问题可行”。
+\item \textbf{无一般性覆盖保证}。强制下界可取代任意覆盖。反例：某组唯一覆盖元成本 $100$、唯一空元成本 $1$，$L_g=1, B=100$；预留空元后覆盖元买不起，覆盖比率可任意低。这是硬配额相对无约束 $(1-1/e)$ 贪婪的代价。
+\item \textbf{预留不损失时的增量界（须分预算口径）}。若最优解 $S_L^*$ 在每组都包含该组最便宜的 $L_g$ 人（记预留损耗 $\Delta=0$），则“必选部分”完全保留，增量阶段退化为一个独立的子模最大化问题；其常数界取决于预算口径：
+\begin{itemize}
+  \item \textbf{基数口径}（$|\Omega|\le K$）：可行域是划分拟阵的 $K$-截断（拟阵的截断仍是拟阵），纯增益贪心保证
+  \begin{equation}
+  f(S_\mathrm{ts})\ \ge\ f(R) + \tfrac12\cdot\bigl(f(S_L^*) - f(R)\bigr).
+  \end{equation}
+  这里\textbf{不是}均匀拟阵的 $1-1/e$：$1/2$ 是\textbf{朴素离散贪心}在一般拟阵下的保证；“每人至多一条”使可行域由均匀拟阵变为划分拟阵，故朴素贪心的界从 $1-1/e$ 降到 $1/2$。任意拟阵下 $(1-1/e)$ 仍可达，但需 continuous greedy $+$ rounding~\cite{calinescu}，代价高于本文朴素贪心。
+  \item \textbf{步数口径}（$\sum_{e\in\Omega} c_e\le B$，即背包）：简单密度贪心\textbf{无常数保证}。反例（附录 \texttt{greedy\_bound\_audit.md}）：60 条成本 $1$、覆盖同一单元的高密度路线 + 1 条成本 $B$、覆盖 $M$ 个单元的低密度路线，密度贪心只覆盖 $1$ 而最优覆盖 $M$，比值 $\to0$。要达到 $(1-1/e)$ 必须改用 Sviridenko 型枚举贪心（枚举 $\le3$ 元 $+$ 密度填充）\cite{sviridenko}。本文实现为简单密度贪心，故步数口径下只报告\textbf{经验比值}（T-Drive 小实例 $\min\approx0.89$），不作常数保证。
+\end{itemize}
+当 $\Delta>0$ 时，上述右端再减去 $\Delta$ 对应的覆盖损失。
+\item \textbf{与 \Aprime{} 的关系}。$f(R)\le f(S_\mathrm{ts})\le f(A')$；实验中 QG（两阶段贪心）覆盖 $\approx$ GQC 且偏差更小。
+\end{enumerate}
+
+\begin{proposition}[预算感知配额 $\kappa_{\mathrm{eff}}$]
+\label{prop:kappa}
+划分分组、单预算，比例下界 $\lfloor\kappa\cdot share_g\cdot k_0\rfloor$，其中 $share_g$ 为组 $g$ 在合法池内人数份额，$k_0$ 为目标名额规模。定义
+\begin{equation}
+\kappa_{\mathrm{eff}}
+=\sup\{\kappa\in[0,1]:\text{各组下界 }\lfloor\kappa\cdot share_g\cdot k_0\rfloor\text{ 同时可买}\}.
+\end{equation}
+\end{proposition}
+
+\begin{enumerate}
+\item \textbf{精确可计算}。下界随 $\kappa$ 非减，可行性对 $\kappa$ 单调；对网格 $\{0,1/k_0,\dots,1\}$ 二分 + 命题~\ref{prop:partition} 闭式判定，$O(n\log n\cdot\log k_0)$ 内精确得到；$\mathrm{closed\_form\_feasible}(\kappa_{\mathrm{eff}})=True$，且第一个下界严格增大的网格点不可行（除 $\kappa_{\mathrm{eff}}=1$）。实现见 \texttt{aprime.quota.max\_feasible\_kappa}。
+\item \textbf{单调性}。$\kappa_{\mathrm{eff}}$ 对预算 $B$ 非递减，对 $k_0$ 非递增。
+\item \textbf{语义}。
+\begin{itemize}
+  \item $\kappa\le\kappa_{\mathrm{eff}}$：GQC 的 \texttt{floor\_ok=True} 是\textbf{真}可行，比例承诺被兑现；
+  \item $\kappa_{\mathrm{eff}}<\kappa\le1$：该 $\kappa$ 的比例下界\textbf{本身不可买}。此时 \texttt{floor\_ok=True} 只可能是空真（$\kappa_{\mathrm{eff}}=0$，所有 floor 为 0），否则就是算法未达承诺。两者必须用 \texttt{diagnose()} 分开，不能把定义层不可行算作方法失败；
+  \item 算法应对外报告 $\kappa_{\mathrm{eff}}$ 作为当前预算下最大可承诺比例，而不是记成失败。
+\end{itemize}
+\end{enumerate}
+
+\subsection{算法含义：诊断 vs 算法失败的区分}
+
+以往把 \texttt{floor\_ok} 混为一谈，把“配额本身买不起”和“算法没买到 floor”都记为方法失败，系统性低估方法在真正可解实例上的表现。本文主张：先用命题~\ref{prop:partition}/诊断判断问题本身是否可行；若不可行，按命题~\ref{prop:kappa}给出 $\kappa_{\mathrm{eff}}$（最大可承诺比例）及三种单维度最小松弛（预算、阈值、下界），作为可复核的不可行证书；仅在问题可行但算法未达 floor 时，才记为算法失败。
+
+\subsection{与实验的对应关系}
+
+\begin{center}
+\begin{tabular}{lp{5cm}p{2.5cm}}
+\toprule
+命题 & 实验证据 & 文件 \\
+\midrule
+\ref{prop:partition} & 划分实例闭式 vs 枚举 0 不一致；多资源/重叠被拒绝进入闭式 & \texttt{tests/test\_quota\_prop1.py} \\
+\ref{prop:overlap} & 3 人最小反例；重叠分组下必要条件不充分 & \texttt{tests/test\_quota\_multi.py}、本文档 \\
+\ref{prop:nphard} & 集合覆盖归约（文献级结论，不做实证） & 本文档 \\
+\ref{prop:twostage} & P2 中可行实例 QG floor OK $=1.00$，覆盖 $\approx$ GQC & \texttt{results/pareto\_quota\_tdrive.md} \\
+\ref{prop:kappa} & $\kappa_{\mathrm{eff}}<1$ 的比例与“全额下界不可行”完全一致 & \texttt{results/gqc\_diagnosis.md}、\texttt{results/pareto\_quota\_tdrive.md} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+对应的四象限统计如下：
+
+\begin{center}
+\begin{tabular}{lp{4.5cm}cc}
+\toprule
+象限 & 含义 & 实例数 & 占比 \\
+\midrule
+满足 floor 且问题可行 & 正常 & 200 & 100\% \\
+违反 floor 但问题可行 & 算法失败 & 0 & 0\% \\
+违反 floor 且问题不可行 & 问题侧不可行 & 0 & 0\% \\
+满足 floor 但问题不可行 & 逻辑上不可能（bug） & 0 & 0\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+配额承诺本身的代价（$\kappa_{\mathrm{eff}}$ 桶）：
+
+\begin{center}
+\begin{tabular}{cp{5cm}cc}
+\toprule
+$\kappa_{\mathrm{eff}}$ & 含义 & 实例数 & 其中全额下界确实不可行 \\
+\midrule
+$=0$ & 配额承诺整体放弃（空真） & 24 & 24 \\
+$(0,1)$ & 比例下界被预算压缩 & 167 & 167 \\
+$=1$ & 全额比例下界 & 9 & 3 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+多资源预算：把分区预算折成单一总量会把 $11.1\%$ 的不可行实例误判为可行（2/3/4 区域分别为 2/3/5 例，共 $10/90$）。

@@ -1,0 +1,1483 @@
+{
+  "part_a": {
+    "rows": [
+      {
+        "instance": 0,
+        "theta": 0.0,
+        "tier": 0.7,
+        "kappa_eff": 0.75,
+        "i_star": 9,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 10,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 0,
+        "theta": 0.0,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 0,
+        "theta": 0.3,
+        "tier": 0.7,
+        "kappa_eff": 0.583333333333,
+        "i_star": 7,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 8,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 0,
+        "theta": 0.3,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 0,
+        "theta": 0.6,
+        "tier": 0.7,
+        "kappa_eff": 0.5,
+        "i_star": 6,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 7,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 0,
+        "theta": 0.6,
+        "tier": 1.0,
+        "kappa_eff": 0.75,
+        "i_star": 9,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 10,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 0,
+        "theta": 0.9,
+        "tier": 0.7,
+        "kappa_eff": 0.166666666667,
+        "i_star": 2,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 3,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 0,
+        "theta": 0.9,
+        "tier": 1.0,
+        "kappa_eff": 0.333333333333,
+        "i_star": 4,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 5,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 1,
+        "theta": 0.0,
+        "tier": 0.7,
+        "kappa_eff": 0.666666666667,
+        "i_star": 8,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 9,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 1,
+        "theta": 0.0,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 1,
+        "theta": 0.3,
+        "tier": 0.7,
+        "kappa_eff": 0.666666666667,
+        "i_star": 8,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 9,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 1,
+        "theta": 0.3,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 1,
+        "theta": 0.6,
+        "tier": 0.7,
+        "kappa_eff": 0.833333333333,
+        "i_star": 10,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 11,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 1,
+        "theta": 0.6,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 1,
+        "theta": 0.9,
+        "tier": 0.7,
+        "kappa_eff": 0.083333333333,
+        "i_star": 1,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 2,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 1,
+        "theta": 0.9,
+        "tier": 1.0,
+        "kappa_eff": 0.166666666667,
+        "i_star": 2,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 3,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 2,
+        "theta": 0.0,
+        "tier": 0.7,
+        "kappa_eff": 0.666666666667,
+        "i_star": 8,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 9,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 2,
+        "theta": 0.0,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 2,
+        "theta": 0.3,
+        "tier": 0.7,
+        "kappa_eff": 0.583333333333,
+        "i_star": 7,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 8,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 2,
+        "theta": 0.3,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 2,
+        "theta": 0.6,
+        "tier": 0.7,
+        "kappa_eff": 0.666666666667,
+        "i_star": 8,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 9,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 2,
+        "theta": 0.6,
+        "tier": 1.0,
+        "kappa_eff": 0.916666666667,
+        "i_star": 11,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 12,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 2,
+        "theta": 0.9,
+        "tier": 0.7,
+        "kappa_eff": 0.166666666667,
+        "i_star": 2,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 3,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 2,
+        "theta": 0.9,
+        "tier": 1.0,
+        "kappa_eff": 0.416666666667,
+        "i_star": 5,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 6,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 3,
+        "theta": 0.0,
+        "tier": 0.7,
+        "kappa_eff": 0.583333333333,
+        "i_star": 7,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 8,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 3,
+        "theta": 0.0,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 3,
+        "theta": 0.3,
+        "tier": 0.7,
+        "kappa_eff": 0.583333333333,
+        "i_star": 7,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 8,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 3,
+        "theta": 0.3,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 3,
+        "theta": 0.6,
+        "tier": 0.7,
+        "kappa_eff": 0.666666666667,
+        "i_star": 8,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 9,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 3,
+        "theta": 0.6,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 3,
+        "theta": 0.9,
+        "tier": 0.7,
+        "kappa_eff": 0.416666666667,
+        "i_star": 5,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 6,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 3,
+        "theta": 0.9,
+        "tier": 1.0,
+        "kappa_eff": 0.583333333333,
+        "i_star": 7,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 8,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 4,
+        "theta": 0.0,
+        "tier": 0.7,
+        "kappa_eff": 0.75,
+        "i_star": 9,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 10,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 4,
+        "theta": 0.0,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 4,
+        "theta": 0.3,
+        "tier": 0.7,
+        "kappa_eff": 0.75,
+        "i_star": 9,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 10,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 4,
+        "theta": 0.3,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 4,
+        "theta": 0.6,
+        "tier": 0.7,
+        "kappa_eff": 0.666666666667,
+        "i_star": 8,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 9,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 4,
+        "theta": 0.6,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 4,
+        "theta": 0.9,
+        "tier": 0.7,
+        "kappa_eff": 0.166666666667,
+        "i_star": 2,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 3,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 4,
+        "theta": 0.9,
+        "tier": 1.0,
+        "kappa_eff": 0.333333333333,
+        "i_star": 4,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 5,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 5,
+        "theta": 0.0,
+        "tier": 0.7,
+        "kappa_eff": 0.666666666667,
+        "i_star": 8,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 9,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 5,
+        "theta": 0.0,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 5,
+        "theta": 0.3,
+        "tier": 0.7,
+        "kappa_eff": 0.75,
+        "i_star": 9,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 10,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 5,
+        "theta": 0.3,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 5,
+        "theta": 0.6,
+        "tier": 0.7,
+        "kappa_eff": 0.666666666667,
+        "i_star": 8,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 9,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 5,
+        "theta": 0.6,
+        "tier": 1.0,
+        "kappa_eff": 0.916666666667,
+        "i_star": 11,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 12,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 5,
+        "theta": 0.9,
+        "tier": 0.7,
+        "kappa_eff": 0.25,
+        "i_star": 3,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 4,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 5,
+        "theta": 0.9,
+        "tier": 1.0,
+        "kappa_eff": 0.416666666667,
+        "i_star": 5,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 6,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 6,
+        "theta": 0.0,
+        "tier": 0.7,
+        "kappa_eff": 0.75,
+        "i_star": 9,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 10,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 6,
+        "theta": 0.0,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 6,
+        "theta": 0.3,
+        "tier": 0.7,
+        "kappa_eff": 0.666666666667,
+        "i_star": 8,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 9,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 6,
+        "theta": 0.3,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 6,
+        "theta": 0.6,
+        "tier": 0.7,
+        "kappa_eff": 0.75,
+        "i_star": 9,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 10,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 6,
+        "theta": 0.6,
+        "tier": 1.0,
+        "kappa_eff": 0.916666666667,
+        "i_star": 11,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 12,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 6,
+        "theta": 0.9,
+        "tier": 0.7,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 6,
+        "theta": 0.9,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 7,
+        "theta": 0.0,
+        "tier": 0.7,
+        "kappa_eff": 0.666666666667,
+        "i_star": 8,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 9,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 7,
+        "theta": 0.0,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 7,
+        "theta": 0.3,
+        "tier": 0.7,
+        "kappa_eff": 0.666666666667,
+        "i_star": 8,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 9,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 7,
+        "theta": 0.3,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 7,
+        "theta": 0.6,
+        "tier": 0.7,
+        "kappa_eff": 0.666666666667,
+        "i_star": 8,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 9,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 7,
+        "theta": 0.6,
+        "tier": 1.0,
+        "kappa_eff": 0.916666666667,
+        "i_star": 11,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 12,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 7,
+        "theta": 0.9,
+        "tier": 0.7,
+        "kappa_eff": 0.083333333333,
+        "i_star": 1,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 2,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 7,
+        "theta": 0.9,
+        "tier": 1.0,
+        "kappa_eff": 0.25,
+        "i_star": 3,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 4,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 8,
+        "theta": 0.0,
+        "tier": 0.7,
+        "kappa_eff": 0.75,
+        "i_star": 9,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 10,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 8,
+        "theta": 0.0,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 8,
+        "theta": 0.3,
+        "tier": 0.7,
+        "kappa_eff": 0.666666666667,
+        "i_star": 8,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 9,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 8,
+        "theta": 0.3,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 8,
+        "theta": 0.6,
+        "tier": 0.7,
+        "kappa_eff": 0.5,
+        "i_star": 6,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 7,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 8,
+        "theta": 0.6,
+        "tier": 1.0,
+        "kappa_eff": 0.75,
+        "i_star": 9,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 10,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 8,
+        "theta": 0.9,
+        "tier": 0.7,
+        "kappa_eff": 0.25,
+        "i_star": 3,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 4,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 8,
+        "theta": 0.9,
+        "tier": 1.0,
+        "kappa_eff": 0.416666666667,
+        "i_star": 5,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 6,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 9,
+        "theta": 0.0,
+        "tier": 0.7,
+        "kappa_eff": 0.75,
+        "i_star": 9,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 10,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 9,
+        "theta": 0.0,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 9,
+        "theta": 0.3,
+        "tier": 0.7,
+        "kappa_eff": 0.666666666667,
+        "i_star": 8,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 9,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 9,
+        "theta": 0.3,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 9,
+        "theta": 0.6,
+        "tier": 0.7,
+        "kappa_eff": 0.666666666667,
+        "i_star": 8,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 9,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 9,
+        "theta": 0.6,
+        "tier": 1.0,
+        "kappa_eff": 1.0,
+        "i_star": 12,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": null,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 9,
+        "theta": 0.9,
+        "tier": 0.7,
+        "kappa_eff": 0.333333333333,
+        "i_star": 4,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 5,
+        "next_infeasible_ok": true
+      },
+      {
+        "instance": 9,
+        "theta": 0.9,
+        "tier": 1.0,
+        "kappa_eff": 0.5,
+        "i_star": 6,
+        "k0": 12,
+        "closed_ok": true,
+        "ilp_ok": true,
+        "next_strict": 7,
+        "next_infeasible_ok": true
+      }
+    ],
+    "mismatch": 0,
+    "n": 80
+  },
+  "part_b": {
+    "rows": [
+      {
+        "i": 0,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 1,
+          "two": 4,
+          "ample": 1
+        }
+      },
+      {
+        "i": 1,
+        "feasible": true,
+        "floor_ok": true,
+        "coverage_qg": 9,
+        "opt_floors": 9,
+        "ratio": 1.0,
+        "floors": {
+          "tight": 1,
+          "two": 3,
+          "ample": 0
+        }
+      },
+      {
+        "i": 2,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 1,
+          "two": 1,
+          "ample": 2
+        }
+      },
+      {
+        "i": 3,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "two": 1,
+          "ample": 4
+        }
+      },
+      {
+        "i": 4,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 3,
+          "two": 3
+        }
+      },
+      {
+        "i": 5,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 2,
+          "two": 3,
+          "ample": 1
+        }
+      },
+      {
+        "i": 6,
+        "feasible": true,
+        "floor_ok": true,
+        "coverage_qg": 10,
+        "opt_floors": 10,
+        "ratio": 1.0,
+        "floors": {
+          "tight": 0,
+          "two": 2,
+          "ample": 2
+        }
+      },
+      {
+        "i": 7,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 2,
+          "two": 1,
+          "ample": 2
+        }
+      },
+      {
+        "i": 8,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 1,
+          "two": 2,
+          "ample": 3
+        }
+      },
+      {
+        "i": 9,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 1,
+          "two": 1,
+          "ample": 3
+        }
+      },
+      {
+        "i": 10,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 1,
+          "two": 3,
+          "ample": 2
+        }
+      },
+      {
+        "i": 11,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 2,
+          "ample": 3
+        }
+      },
+      {
+        "i": 12,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 3,
+          "two": 1,
+          "ample": 0
+        }
+      },
+      {
+        "i": 13,
+        "feasible": true,
+        "floor_ok": true,
+        "coverage_qg": 9,
+        "opt_floors": 9,
+        "ratio": 1.0,
+        "floors": {
+          "tight": 2,
+          "two": 1,
+          "ample": 1
+        }
+      },
+      {
+        "i": 14,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 4,
+          "two": 1
+        }
+      },
+      {
+        "i": 15,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 3,
+          "two": 1,
+          "ample": 1
+        }
+      },
+      {
+        "i": 16,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 2,
+          "two": 1,
+          "ample": 3
+        }
+      },
+      {
+        "i": 17,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 2,
+          "two": 2,
+          "ample": 1
+        }
+      },
+      {
+        "i": 18,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 2,
+          "ample": 3
+        }
+      },
+      {
+        "i": 19,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "two": 4,
+          "ample": 1
+        }
+      },
+      {
+        "i": 20,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 3,
+          "ample": 3
+        }
+      },
+      {
+        "i": 21,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 3,
+          "two": 3
+        }
+      },
+      {
+        "i": 22,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 4,
+          "two": 1,
+          "ample": 1
+        }
+      },
+      {
+        "i": 23,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 4,
+          "ample": 1
+        }
+      },
+      {
+        "i": 24,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 2,
+          "two": 2,
+          "ample": 1
+        }
+      },
+      {
+        "i": 25,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 1,
+          "two": 4,
+          "ample": 1
+        }
+      },
+      {
+        "i": 26,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "two": 1,
+          "ample": 4
+        }
+      },
+      {
+        "i": 27,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 1,
+          "two": 1,
+          "ample": 3
+        }
+      },
+      {
+        "i": 28,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 0,
+          "two": 2,
+          "ample": 2
+        }
+      },
+      {
+        "i": 29,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 1,
+          "two": 2,
+          "ample": 3
+        }
+      },
+      {
+        "i": 30,
+        "feasible": true,
+        "floor_ok": true,
+        "coverage_qg": 6,
+        "opt_floors": 6,
+        "ratio": 1.0,
+        "floors": {
+          "tight": 1,
+          "two": 2,
+          "ample": 1
+        }
+      },
+      {
+        "i": 31,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 2,
+          "two": 2,
+          "ample": 1
+        }
+      },
+      {
+        "i": 32,
+        "feasible": true,
+        "floor_ok": true,
+        "coverage_qg": 9,
+        "opt_floors": 9,
+        "ratio": 1.0,
+        "floors": {
+          "tight": 3,
+          "two": 0,
+          "ample": 1
+        }
+      },
+      {
+        "i": 33,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 3,
+          "ample": 3
+        }
+      },
+      {
+        "i": 34,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 2,
+          "two": 3,
+          "ample": 1
+        }
+      },
+      {
+        "i": 35,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 1,
+          "two": 2,
+          "ample": 3
+        }
+      },
+      {
+        "i": 36,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 1,
+          "two": 4,
+          "ample": 1
+        }
+      },
+      {
+        "i": 37,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 2,
+          "two": 1,
+          "ample": 1
+        }
+      },
+      {
+        "i": 38,
+        "feasible": true,
+        "floor_ok": true,
+        "coverage_qg": 8,
+        "opt_floors": 9,
+        "ratio": 0.8889,
+        "floors": {
+          "tight": 2,
+          "two": 3
+        }
+      },
+      {
+        "i": 39,
+        "feasible": false,
+        "floor_ok": false,
+        "coverage_qg": 0,
+        "opt_floors": null,
+        "ratio": null,
+        "floors": {
+          "tight": 1,
+          "two": 1,
+          "ample": 3
+        }
+      }
+    ],
+    "completeness_violations": 0,
+    "min_ratio": 0.8889,
+    "mean_ratio": 0.9815
+  }
+}

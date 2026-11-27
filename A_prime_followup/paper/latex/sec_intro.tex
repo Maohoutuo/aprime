@@ -1,0 +1,22 @@
+\section{引言与贡献}
+\label{sec:intro}
+
+带有群体名额约束（例如不同能力组的参与下限\cite{celis}）的个性化任务选择，通常把“配额是否满足”作为唯一公平指标。但在预算受限、参与者阈值可调的真实场景中，同一个“配额没满足”的观测，可能指向两种截然不同的原因：
+
+\begin{itemize}
+  \item \textbf{定义层不可行}：在该预算/阈值下，配额本身“买不起”——即使最优解也无法同时满足所有群体下限；
+  \item \textbf{算法层失败}：问题本身可解，但方法没有找到满足下界的解。
+\end{itemize}
+
+以往把二者混在同一个 \texttt{floor\_ok} 指标里，会把定义层不可行算成方法失败，从而系统性低估方法在真正可解实例上的表现。本文主张先把“可行性”讲清楚，再评价算法。围绕这一思路，本文的贡献如下。
+
+\begin{enumerate}
+  \item \textbf{可行性二分与理论边界}。区分定义层不可行与算法层失败；证明划分结构下可行性可 $O(n\log n)$ 闭式判定（命题~\ref{prop:partition}）；证明重叠结构下必要条件不再充分（命题~\ref{prop:overlap}）且判定 NP-hard（命题~\ref{prop:nphard}）。
+  \item \textbf{可行性优先的两阶段贪心}。给出两阶段贪心的完备性——可行实例上硬下界必达、不存在“算法失败但问题可行”（命题~\ref{prop:twostage}），并给出预留不损失时的覆盖保留比例。
+  \item \textbf{预算感知配额 $\kappa_{\mathrm{eff}}$}。给出 $\kappa_{\mathrm{eff}}$ 的精确 $O(n\log n\cdot\log k_0)$ 计算与单调性，并明确“$\kappa\le\kappa_{\mathrm{eff}}$ 时 \texttt{floor\_ok} 为真可行、$\kappa_{\mathrm{eff}}<\kappa\le1$ 时为准不可行或空真”的语义（命题~\ref{prop:kappa}）。
+  \item \textbf{多资源预算耦合}。指出只看步数预算会让可行性诊断平凡化；给出分区预算下折成单一总量的漏判率，强调 MILP + 逐资源证书的必要性。
+  \item \textbf{真实数据上的公平—覆盖—可行率 Pareto}。在真实 T-Drive\cite{tdrive} 上给出 $\kappa$ 扫描的三方法对照，并放大到 $480$ 名真实参与者验证大规模诊断的毫秒级开销。
+  \item \textbf{候选生成器模型选择的可检测影响}。在三个商业 LLM（DeepSeek-V4-Flash、DeepSeek-V3.2、Qwen/Qwen3.8-27B）上做同实例配对对比，并消除 fallback 补齐的混淆：V4-Flash 与 Qwen 在 $\pm5$ 个百分点内统计等价（TOST $p=0.007$），两者均显著优于 V3.2（Holm 校正后 $p\le0.019$）；三者近似比均在 0.96 附近、差异可忽略。同时披露三种模型均普遍无法稳定填满 $k=4$（选不满率 26\%--39\%），故候选大小需与模型行为并列报告。
+\end{enumerate}
+
+\paragraph{与贪心近似理论的关系。} 经典无约束单调子模最大化的贪婪算法有 $1-1/e$ 保证\cite{nemhauser}；背包约束下达到 $(1-1/e)$ 需要 Sviridenko 的\emph{枚举 $+$ 贪心}修正\cite{sviridenko}，而简单密度贪心在背包下并无常数保证（附录反例）。带群体名额（下界）的约束会进一步破坏这一结构：强制下界可挤掉任意多的覆盖（命题~\ref{prop:twostage}第 2 条的反例）。本文因此不追求带下界的常数覆盖界，而是先把“下界是否买得起”讲清楚，再在下界可行时保证硬下界必达。

@@ -1,0 +1,3700 @@
+{
+  "rows": [
+    {
+      "i": 0,
+      "n": 9,
+      "kind": "count",
+      "theta": 0.0,
+      "k0": 6,
+      "kappa_eff": 0.7,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 16,
+      "gqc_gap": 0.1111,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 1,
+      "n": 12,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 7,
+      "kappa_eff": 0.7,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 10,
+      "gqc_gap": 0.2,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 2,
+      "n": 11,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 8,
+      "kappa_eff": 0.65,
+      "floor": {
+        "tight": 1,
+        "two": 2,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 17,
+      "gqc_gap": 0.2045,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 3,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 9,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.5,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 4,
+      "n": 10,
+      "kind": "count",
+      "theta": 0.6,
+      "k0": 6,
+      "kappa_eff": 0.75,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 13,
+      "gqc_gap": 0.0952,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 5,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 7,
+      "kappa_eff": 0.7,
+      "floor": {
+        "tight": 1,
+        "two": 2,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 14,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 6,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 8,
+      "kappa_eff": 0.55,
+      "floor": {
+        "tight": 2,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 10,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 7,
+      "n": 8,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 9,
+      "kappa_eff": 0.5,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 11,
+      "gqc_gap": 0.0952,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 8,
+      "n": 7,
+      "kind": "count",
+      "theta": 0.0,
+      "k0": 6,
+      "kappa_eff": 0.75,
+      "floor": {
+        "tight": 1,
+        "two": 0,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 9,
+      "gqc_gap": 0.1429,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 9,
+      "n": 8,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 7,
+      "kappa_eff": 0.55,
+      "floor": {
+        "tight": 1,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 12,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 10,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 8,
+      "kappa_eff": 0.45,
+      "floor": {
+        "tight": 0,
+        "two": 2
+      },
+      "floor_ok": true,
+      "coverage": 8,
+      "gqc_gap": 0.25,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 11,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 9,
+      "kappa_eff": 0.65,
+      "floor": {
+        "tight": 2,
+        "two": 2,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 13,
+      "gqc_gap": 0.1,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 12,
+      "n": 9,
+      "kind": "count",
+      "theta": 0.0,
+      "k0": 6,
+      "kappa_eff": 0.85,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 2
+      },
+      "floor_ok": true,
+      "coverage": 17,
+      "gqc_gap": 0.1389,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 13,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 7,
+      "kappa_eff": 0.4,
+      "floor": {
+        "tight": 0,
+        "two": 1,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.5,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 14,
+      "n": 12,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 8,
+      "kappa_eff": 0.9,
+      "floor": {
+        "tight": 3,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 16,
+      "gqc_gap": 0.0727,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 15,
+      "n": 5,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 9,
+      "kappa_eff": 0.0,
+      "floor": {
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.25,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 16,
+      "n": 5,
+      "kind": "count",
+      "theta": 0.0,
+      "k0": 6,
+      "kappa_eff": 0.8,
+      "floor": {
+        "tight": 0,
+        "two": 2,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 15,
+      "gqc_gap": 0.2,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 17,
+      "n": 8,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 7,
+      "kappa_eff": 0.35,
+      "floor": {
+        "tight": 1,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 4,
+      "gqc_gap": 0.375,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 18,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 8,
+      "kappa_eff": 0.3,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 13,
+      "gqc_gap": 0.4167,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 19,
+      "n": 9,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 9,
+      "kappa_eff": 0.4,
+      "floor": {
+        "tight": 0,
+        "two": 2
+      },
+      "floor_ok": true,
+      "coverage": 13,
+      "gqc_gap": 0.0833,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 20,
+      "n": 6,
+      "kind": "count",
+      "theta": 0.0,
+      "k0": 6,
+      "kappa_eff": 0.65,
+      "floor": {
+        "tight": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 12,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 21,
+      "n": 5,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 7,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 1
+      },
+      "floor_ok": true,
+      "coverage": 3,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 22,
+      "n": 5,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 8,
+      "kappa_eff": 0.3,
+      "floor": {
+        "tight": 0,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 4,
+      "gqc_gap": 0.2,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 23,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 9,
+      "kappa_eff": 0.3,
+      "floor": {
+        "tight": 2
+      },
+      "floor_ok": true,
+      "coverage": 10,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 24,
+      "n": 6,
+      "kind": "count",
+      "theta": 0.2,
+      "k0": 6,
+      "kappa_eff": 0.45,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 13,
+      "gqc_gap": 0.3333,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 25,
+      "n": 12,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 7,
+      "kappa_eff": 0.85,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 2
+      },
+      "floor_ok": true,
+      "coverage": 9,
+      "gqc_gap": 0.0833,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 26,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 8,
+      "kappa_eff": 0.4,
+      "floor": {
+        "tight": 2,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 8,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 27,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 9,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 10,
+      "gqc_gap": 0.5,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 28,
+      "n": 6,
+      "kind": "count",
+      "theta": 0.2,
+      "k0": 6,
+      "kappa_eff": 0.45,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 12,
+      "gqc_gap": 0.3333,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 29,
+      "n": 8,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 7,
+      "kappa_eff": 0.7,
+      "floor": {
+        "tight": 2,
+        "two": 0,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 11,
+      "gqc_gap": 0.1429,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 30,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 8,
+      "kappa_eff": 0.55,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 9,
+      "gqc_gap": 0.0952,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 31,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 9,
+      "kappa_eff": 0.3,
+      "floor": {
+        "tight": 2
+      },
+      "floor_ok": true,
+      "coverage": 7,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 32,
+      "n": 5,
+      "kind": "count",
+      "theta": 0.6,
+      "k0": 6,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 3
+      },
+      "floor_ok": true,
+      "coverage": 12,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 33,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 7,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 5,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 34,
+      "n": 8,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 8,
+      "kappa_eff": 0.3,
+      "floor": {
+        "tight": 1,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 2,
+      "gqc_gap": 0.5,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 35,
+      "n": 9,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 9,
+      "kappa_eff": 0.35,
+      "floor": {
+        "tight": 0,
+        "two": 1,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.4286,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 36,
+      "n": 7,
+      "kind": "count",
+      "theta": 0.6,
+      "k0": 6,
+      "kappa_eff": 0.55,
+      "floor": {
+        "tight": 1,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 7,
+      "gqc_gap": 0.1,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 37,
+      "n": 9,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 7,
+      "kappa_eff": 0.6,
+      "floor": {
+        "tight": 1,
+        "two": 2
+      },
+      "floor_ok": true,
+      "coverage": 9,
+      "gqc_gap": 0.1111,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 38,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 8,
+      "kappa_eff": 0.45,
+      "floor": {
+        "tight": 0,
+        "two": 2
+      },
+      "floor_ok": true,
+      "coverage": 7,
+      "gqc_gap": 0.2,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 39,
+      "n": 11,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 9,
+      "kappa_eff": 0.6,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 2
+      },
+      "floor_ok": true,
+      "coverage": 13,
+      "gqc_gap": 0.1591,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 40,
+      "n": 6,
+      "kind": "count",
+      "theta": 0.6,
+      "k0": 6,
+      "kappa_eff": 0.65,
+      "floor": {
+        "tight": 1,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 15,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 41,
+      "n": 12,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 7,
+      "kappa_eff": 0.6,
+      "floor": {
+        "tight": 3,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 10,
+      "gqc_gap": 0.1,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 42,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 8,
+      "kappa_eff": 0.55,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 11,
+      "gqc_gap": 0.1905,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 43,
+      "n": 8,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 9,
+      "kappa_eff": 0.5,
+      "floor": {
+        "tight": 3,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 12,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 44,
+      "n": 6,
+      "kind": "count",
+      "theta": 0.4,
+      "k0": 6,
+      "kappa_eff": 0.6,
+      "floor": {
+        "tight": 2,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 8,
+      "gqc_gap": 0.2,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 45,
+      "n": 11,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 7,
+      "kappa_eff": 0.7,
+      "floor": {
+        "tight": 1,
+        "two": 2,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 13,
+      "gqc_gap": 0.15,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 46,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 8,
+      "kappa_eff": 0.7,
+      "floor": {
+        "tight": 2,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 13,
+      "gqc_gap": 0.05,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 47,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 9,
+      "kappa_eff": 0.45,
+      "floor": {
+        "tight": 1,
+        "two": 2
+      },
+      "floor_ok": true,
+      "coverage": 10,
+      "gqc_gap": 0.0476,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 48,
+      "n": 11,
+      "kind": "count",
+      "theta": 0.0,
+      "k0": 6,
+      "kappa_eff": 0.7,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 15,
+      "gqc_gap": 0.1212,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 49,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 7,
+      "kappa_eff": 0.35,
+      "floor": {
+        "tight": 1,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 5,
+      "gqc_gap": 0.25,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 50,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 8,
+      "kappa_eff": 0.45,
+      "floor": {
+        "tight": 1,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 10,
+      "gqc_gap": 0.25,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 51,
+      "n": 12,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 9,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.6667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 52,
+      "n": 9,
+      "kind": "count",
+      "theta": 0.4,
+      "k0": 6,
+      "kappa_eff": 0.95,
+      "floor": {
+        "tight": 2,
+        "two": 2
+      },
+      "floor_ok": true,
+      "coverage": 17,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 53,
+      "n": 5,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 7,
+      "kappa_eff": 0.7,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 7,
+      "gqc_gap": 0.2,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 54,
+      "n": 8,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 8,
+      "kappa_eff": 0.35,
+      "floor": {
+        "tight": 1,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 8,
+      "gqc_gap": 0.125,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 55,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 9,
+      "kappa_eff": 0.15,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 3,
+      "gqc_gap": 0.8333,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 56,
+      "n": 8,
+      "kind": "count",
+      "theta": 0.0,
+      "k0": 6,
+      "kappa_eff": 0.65,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 2
+      },
+      "floor_ok": true,
+      "coverage": 11,
+      "gqc_gap": 0.25,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 57,
+      "n": 8,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 7,
+      "kappa_eff": 0.45,
+      "floor": {
+        "tight": 2,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 11,
+      "gqc_gap": 0.1905,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 58,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 8,
+      "kappa_eff": 0.4,
+      "floor": {
+        "tight": 2,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 8,
+      "gqc_gap": 0.1429,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 59,
+      "n": 9,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 9,
+      "kappa_eff": 0.45,
+      "floor": {
+        "tight": 1,
+        "two": 0,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 11,
+      "gqc_gap": 0.1111,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 60,
+      "n": 7,
+      "kind": "count",
+      "theta": 0.4,
+      "k0": 6,
+      "kappa_eff": 0.55,
+      "floor": {
+        "tight": 2,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 15,
+      "gqc_gap": 0.1905,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 61,
+      "n": 12,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 7,
+      "kappa_eff": 0.4,
+      "floor": {
+        "tight": 2
+      },
+      "floor_ok": true,
+      "coverage": 8,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 62,
+      "n": 9,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 8,
+      "kappa_eff": 0.55,
+      "floor": {
+        "tight": 3,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 10,
+      "gqc_gap": 0.1429,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 63,
+      "n": 11,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 9,
+      "kappa_eff": 0.45,
+      "floor": {
+        "tight": 2,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 14,
+      "gqc_gap": 0.0476,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 64,
+      "n": 12,
+      "kind": "count",
+      "theta": 0.6,
+      "k0": 6,
+      "kappa_eff": 0.95,
+      "floor": {
+        "tight": 4,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 19,
+      "gqc_gap": 0.0333,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 65,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 7,
+      "kappa_eff": 0.25,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 0,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 66,
+      "n": 8,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 8,
+      "kappa_eff": 0.45,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 9,
+      "gqc_gap": 0.2083,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 67,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 9,
+      "kappa_eff": 0.35,
+      "floor": {
+        "tight": 1,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 4,
+      "gqc_gap": 0.375,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 68,
+      "n": 12,
+      "kind": "count",
+      "theta": 0.6,
+      "k0": 6,
+      "kappa_eff": 0.95,
+      "floor": {
+        "tight": 2,
+        "two": 2
+      },
+      "floor_ok": true,
+      "coverage": 15,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 69,
+      "n": 11,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 7,
+      "kappa_eff": 0.6,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 8,
+      "gqc_gap": 0.1515,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 70,
+      "n": 5,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 8,
+      "kappa_eff": 0.3,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 0,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 71,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 9,
+      "kappa_eff": 0.35,
+      "floor": {
+        "tight": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 7,
+      "gqc_gap": 0.0714,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 72,
+      "n": 11,
+      "kind": "count",
+      "theta": 0.6,
+      "k0": 6,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 1,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 8,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 73,
+      "n": 11,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 7,
+      "kappa_eff": 0.85,
+      "floor": {
+        "tight": 2,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 12,
+      "gqc_gap": 0.05,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 74,
+      "n": 11,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 8,
+      "kappa_eff": 0.6,
+      "floor": {
+        "tight": 3,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 15,
+      "gqc_gap": 0.2,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 75,
+      "n": 11,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 9,
+      "kappa_eff": 0.65,
+      "floor": {
+        "tight": 2,
+        "two": 2,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 14,
+      "gqc_gap": 0.1,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 76,
+      "n": 6,
+      "kind": "count",
+      "theta": 0.4,
+      "k0": 6,
+      "kappa_eff": 0.65,
+      "floor": {
+        "tight": 1,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 11,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 77,
+      "n": 12,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 7,
+      "kappa_eff": 0.85,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 9,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 78,
+      "n": 8,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 8,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 8,
+      "gqc_gap": 0.375,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 79,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 9,
+      "kappa_eff": 0.55,
+      "floor": {
+        "tight": 1,
+        "two": 0,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 9,
+      "gqc_gap": 0.2,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 80,
+      "n": 11,
+      "kind": "count",
+      "theta": 0.0,
+      "k0": 6,
+      "kappa_eff": 0.9,
+      "floor": {
+        "two": 2,
+        "ample": 2
+      },
+      "floor_ok": true,
+      "coverage": 20,
+      "gqc_gap": 0.0455,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 81,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 7,
+      "kappa_eff": 0.95,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 2
+      },
+      "floor_ok": true,
+      "coverage": 10,
+      "gqc_gap": 0.1,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 82,
+      "n": 9,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 8,
+      "kappa_eff": 0.55,
+      "floor": {
+        "tight": 1,
+        "two": 0,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 9,
+      "gqc_gap": 0.1111,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 83,
+      "n": 12,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 9,
+      "kappa_eff": 0.3,
+      "floor": {
+        "tight": 0,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 8,
+      "gqc_gap": 0.3333,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 84,
+      "n": 6,
+      "kind": "count",
+      "theta": 0.6,
+      "k0": 6,
+      "kappa_eff": 0.4,
+      "floor": {
+        "tight": 1,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 9,
+      "gqc_gap": 0.3,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 85,
+      "n": 9,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 7,
+      "kappa_eff": 0.7,
+      "floor": {
+        "tight": 4
+      },
+      "floor_ok": true,
+      "coverage": 15,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 86,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 8,
+      "kappa_eff": 0.4,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 7,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 87,
+      "n": 11,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 9,
+      "kappa_eff": 0.7,
+      "floor": {
+        "tight": 3,
+        "ample": 2
+      },
+      "floor_ok": true,
+      "coverage": 18,
+      "gqc_gap": 0.0545,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 88,
+      "n": 10,
+      "kind": "count",
+      "theta": 0.2,
+      "k0": 6,
+      "kappa_eff": 0.8,
+      "floor": {
+        "tight": 1,
+        "two": 2,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 13,
+      "gqc_gap": 0.2,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 89,
+      "n": 11,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 7,
+      "kappa_eff": 0.6,
+      "floor": {
+        "tight": 2,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 15,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 90,
+      "n": 12,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 8,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 11,
+      "gqc_gap": 0.5556,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 91,
+      "n": 9,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 9,
+      "kappa_eff": 0.35,
+      "floor": {
+        "tight": 1,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.1,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 92,
+      "n": 12,
+      "kind": "count",
+      "theta": 0.4,
+      "k0": 6,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 5,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 19,
+      "gqc_gap": 0.1111,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": true
+    },
+    {
+      "i": 93,
+      "n": 12,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 7,
+      "kappa_eff": 0.85,
+      "floor": {
+        "tight": 4,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 12,
+      "gqc_gap": 0.0182,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 94,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 8,
+      "kappa_eff": 0.6,
+      "floor": {
+        "tight": 2,
+        "two": 0,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 11,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 95,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 9,
+      "kappa_eff": 0.65,
+      "floor": {
+        "tight": 1,
+        "two": 2,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 13,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 96,
+      "n": 10,
+      "kind": "count",
+      "theta": 0.2,
+      "k0": 6,
+      "kappa_eff": 0.95,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 14,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 97,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 7,
+      "kappa_eff": 0.6,
+      "floor": {
+        "tight": 2,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 8,
+      "gqc_gap": 0.3333,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 98,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 8,
+      "kappa_eff": 0.4,
+      "floor": {
+        "tight": 1,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 7,
+      "gqc_gap": 0.1,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 99,
+      "n": 8,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 9,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.6,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 100,
+      "n": 5,
+      "kind": "count",
+      "theta": 0.4,
+      "k0": 6,
+      "kappa_eff": 0.45,
+      "floor": {
+        "tight": 2
+      },
+      "floor_ok": true,
+      "coverage": 10,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 101,
+      "n": 12,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 7,
+      "kappa_eff": 0.75,
+      "floor": {
+        "tight": 1,
+        "two": 2,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 11,
+      "gqc_gap": 0.2121,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 102,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 8,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.6,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 103,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 9,
+      "kappa_eff": 0.4,
+      "floor": {
+        "tight": 1,
+        "two": 0,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.2,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 104,
+      "n": 6,
+      "kind": "count",
+      "theta": 0.4,
+      "k0": 6,
+      "kappa_eff": 0.8,
+      "floor": {
+        "tight": 2,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 13,
+      "gqc_gap": 0.0667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 105,
+      "n": 8,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 7,
+      "kappa_eff": 0.4,
+      "floor": {
+        "tight": 1,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 11,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 106,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 8,
+      "kappa_eff": 0.4,
+      "floor": {
+        "tight": 2,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 9,
+      "gqc_gap": 0.2857,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 107,
+      "n": 8,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 9,
+      "kappa_eff": 0.5,
+      "floor": {
+        "tight": 3,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 12,
+      "gqc_gap": 0.125,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 108,
+      "n": 7,
+      "kind": "count",
+      "theta": 0.0,
+      "k0": 6,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 12,
+      "gqc_gap": 0.4286,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 109,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 7,
+      "kappa_eff": 0.6,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 2
+      },
+      "floor_ok": true,
+      "coverage": 7,
+      "gqc_gap": 0.3333,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 110,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 8,
+      "kappa_eff": 0.1,
+      "floor": {
+        "tight": 0,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 0,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 111,
+      "n": 9,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 9,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 9,
+      "gqc_gap": 0.3333,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 112,
+      "n": 7,
+      "kind": "count",
+      "theta": 0.2,
+      "k0": 6,
+      "kappa_eff": 0.7,
+      "floor": {
+        "tight": 2,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 8,
+      "gqc_gap": 0.3333,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 113,
+      "n": 5,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 7,
+      "kappa_eff": 0.2,
+      "floor": {
+        "tight": 0,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 4,
+      "gqc_gap": 0.6667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 114,
+      "n": 5,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 8,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.6,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 115,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 9,
+      "kappa_eff": 0.2,
+      "floor": {
+        "tight": 0,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.5,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 116,
+      "n": 6,
+      "kind": "count",
+      "theta": 0.6,
+      "k0": 6,
+      "kappa_eff": 0.65,
+      "floor": {
+        "tight": 3
+      },
+      "floor_ok": true,
+      "coverage": 10,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 117,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 7,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.6,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 118,
+      "n": 8,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 8,
+      "kappa_eff": 0.45,
+      "floor": {
+        "tight": 1,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 8,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 119,
+      "n": 8,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 9,
+      "kappa_eff": 0.35,
+      "floor": {
+        "tight": 2,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 9,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 120,
+      "n": 6,
+      "kind": "count",
+      "theta": 0.0,
+      "k0": 6,
+      "kappa_eff": 0.95,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 15,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 121,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 7,
+      "kappa_eff": 0.95,
+      "floor": {
+        "tight": 5,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 11,
+      "gqc_gap": 0.1429,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 122,
+      "n": 9,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 8,
+      "kappa_eff": 0.2,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 3,
+      "gqc_gap": 0.7143,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 123,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 9,
+      "kappa_eff": 0.45,
+      "floor": {
+        "tight": 2,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 14,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 124,
+      "n": 5,
+      "kind": "count",
+      "theta": 0.6,
+      "k0": 6,
+      "kappa_eff": 0.65,
+      "floor": {
+        "tight": 1,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 10,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 125,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 7,
+      "kappa_eff": 0.4,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 2,
+      "gqc_gap": 0.6667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 126,
+      "n": 11,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 8,
+      "kappa_eff": 0.7,
+      "floor": {
+        "tight": 2,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 18,
+      "gqc_gap": 0.0833,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 127,
+      "n": 9,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 9,
+      "kappa_eff": 0.5,
+      "floor": {
+        "tight": 2,
+        "two": 1,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 14,
+      "gqc_gap": 0.125,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 128,
+      "n": 9,
+      "kind": "count",
+      "theta": 0.2,
+      "k0": 6,
+      "kappa_eff": 0.95,
+      "floor": {
+        "tight": 0,
+        "two": 3,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 17,
+      "gqc_gap": 0.1111,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 129,
+      "n": 12,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 7,
+      "kappa_eff": 0.6,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 11,
+      "gqc_gap": 0.1515,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 130,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 8,
+      "kappa_eff": 0.55,
+      "floor": {
+        "tight": 2,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 7,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 131,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 9,
+      "kappa_eff": 0.35,
+      "floor": {
+        "tight": 0,
+        "two": 1,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 4,
+      "gqc_gap": 0.5714,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 132,
+      "n": 12,
+      "kind": "count",
+      "theta": 0.0,
+      "k0": 6,
+      "kappa_eff": 0.95,
+      "floor": {
+        "tight": 1,
+        "two": 2,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 16,
+      "gqc_gap": 0.0833,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 133,
+      "n": 8,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 7,
+      "kappa_eff": 0.4,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.5,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 134,
+      "n": 5,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 8,
+      "kappa_eff": 0.2,
+      "floor": {
+        "tight": 1
+      },
+      "floor_ok": true,
+      "coverage": 3,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 135,
+      "n": 9,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 9,
+      "kappa_eff": 0.35,
+      "floor": {
+        "tight": 1,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 5,
+      "gqc_gap": 0.1,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 136,
+      "n": 10,
+      "kind": "count",
+      "theta": 0.2,
+      "k0": 6,
+      "kappa_eff": 0.95,
+      "floor": {
+        "tight": 2,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 20,
+      "gqc_gap": 0.05,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 137,
+      "n": 11,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 7,
+      "kappa_eff": 0.65,
+      "floor": {
+        "tight": 3,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 10,
+      "gqc_gap": 0.1429,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 138,
+      "n": 11,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 8,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 7,
+      "gqc_gap": 0.3636,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 139,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 9,
+      "kappa_eff": 0.4,
+      "floor": {
+        "tight": 2,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 5,
+      "gqc_gap": 0.2,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 140,
+      "n": 6,
+      "kind": "count",
+      "theta": 0.6,
+      "k0": 6,
+      "kappa_eff": 0.65,
+      "floor": {
+        "tight": 2,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 9,
+      "gqc_gap": 0.25,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 141,
+      "n": 8,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 7,
+      "kappa_eff": 0.4,
+      "floor": {
+        "tight": 2
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 142,
+      "n": 5,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 8,
+      "kappa_eff": 0.6,
+      "floor": {
+        "tight": 0,
+        "two": 3
+      },
+      "floor_ok": true,
+      "coverage": 9,
+      "gqc_gap": 0.2,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 143,
+      "n": 12,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 9,
+      "kappa_eff": 0.55,
+      "floor": {
+        "tight": 0,
+        "two": 2,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 18,
+      "gqc_gap": 0.3,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 144,
+      "n": 10,
+      "kind": "count",
+      "theta": 0.2,
+      "k0": 6,
+      "kappa_eff": 0.9,
+      "floor": {
+        "tight": 3,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 18,
+      "gqc_gap": 0.0357,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 145,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 7,
+      "kappa_eff": 0.25,
+      "floor": {
+        "tight": 1
+      },
+      "floor_ok": true,
+      "coverage": 5,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 146,
+      "n": 12,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 8,
+      "kappa_eff": 0.35,
+      "floor": {
+        "tight": 1,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.3,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 147,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 9,
+      "kappa_eff": 0.25,
+      "floor": {
+        "tight": 1,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 10,
+      "gqc_gap": 0.3,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 148,
+      "n": 7,
+      "kind": "count",
+      "theta": 0.0,
+      "k0": 6,
+      "kappa_eff": 0.55,
+      "floor": {
+        "tight": 2,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 11,
+      "gqc_gap": 0.2857,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 149,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 7,
+      "kappa_eff": 0.35,
+      "floor": {
+        "tight": 1,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 4,
+      "gqc_gap": 0.2,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 150,
+      "n": 12,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 8,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.375,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 151,
+      "n": 12,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 9,
+      "kappa_eff": 0.35,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 12,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 152,
+      "n": 7,
+      "kind": "count",
+      "theta": 0.4,
+      "k0": 6,
+      "kappa_eff": 0.95,
+      "floor": {
+        "tight": 1,
+        "two": 2,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 14,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 153,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 7,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 0,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 154,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 8,
+      "kappa_eff": 0.3,
+      "floor": {
+        "tight": 1,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 3,
+      "gqc_gap": 0.2,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 155,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 9,
+      "kappa_eff": 0.2,
+      "floor": {
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 3,
+      "gqc_gap": 0.5,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 156,
+      "n": 10,
+      "kind": "count",
+      "theta": 0.2,
+      "k0": 6,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 2,
+        "two": 2,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 18,
+      "gqc_gap": 0.0667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": true
+    },
+    {
+      "i": 157,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 7,
+      "kappa_eff": 0.4,
+      "floor": {
+        "tight": 0,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 158,
+      "n": 9,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 8,
+      "kappa_eff": 0.7,
+      "floor": {
+        "tight": 1,
+        "two": 2,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 12,
+      "gqc_gap": 0.0833,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 159,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 9,
+      "kappa_eff": 0.0,
+      "floor": {
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 2,
+      "gqc_gap": 0.5,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 160,
+      "n": 7,
+      "kind": "count",
+      "theta": 0.6,
+      "k0": 6,
+      "kappa_eff": 0.45,
+      "floor": {
+        "tight": 2
+      },
+      "floor_ok": true,
+      "coverage": 10,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 161,
+      "n": 9,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 7,
+      "kappa_eff": 0.5,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 5,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 162,
+      "n": 12,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 8,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 9,
+      "gqc_gap": 0.25,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 163,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 9,
+      "kappa_eff": 0.25,
+      "floor": {
+        "tight": 1,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 4,
+      "gqc_gap": 0.4286,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 164,
+      "n": 8,
+      "kind": "count",
+      "theta": 0.0,
+      "k0": 6,
+      "kappa_eff": 0.65,
+      "floor": {
+        "tight": 0,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 11,
+      "gqc_gap": 0.125,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 165,
+      "n": 9,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 7,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 5,
+      "gqc_gap": 0.6667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 166,
+      "n": 5,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 8,
+      "kappa_eff": 0.4,
+      "floor": {
+        "tight": 0,
+        "two": 1,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 4,
+      "gqc_gap": 0.4,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 167,
+      "n": 5,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 9,
+      "kappa_eff": 0.55,
+      "floor": {
+        "tight": 1,
+        "two": 0,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 8,
+      "gqc_gap": 0.2,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 168,
+      "n": 8,
+      "kind": "count",
+      "theta": 0.4,
+      "k0": 6,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 10,
+      "gqc_gap": 0.3333,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 169,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 7,
+      "kappa_eff": 0.75,
+      "floor": {
+        "tight": 0,
+        "two": 3,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.2857,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 170,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 8,
+      "kappa_eff": 0.6,
+      "floor": {
+        "tight": 1,
+        "two": 0,
+        "ample": 2
+      },
+      "floor_ok": true,
+      "coverage": 14,
+      "gqc_gap": 0.2,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 171,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 9,
+      "kappa_eff": 0.65,
+      "floor": {
+        "tight": 1,
+        "two": 2,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 12,
+      "gqc_gap": 0.0833,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 172,
+      "n": 10,
+      "kind": "count",
+      "theta": 0.6,
+      "k0": 6,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 2,
+        "two": 3
+      },
+      "floor_ok": true,
+      "coverage": 15,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": true
+    },
+    {
+      "i": 173,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 7,
+      "kappa_eff": 0.1,
+      "floor": {
+        "tight": 0
+      },
+      "floor_ok": true,
+      "coverage": 0,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 174,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 8,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 0,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 175,
+      "n": 11,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 9,
+      "kappa_eff": 0.65,
+      "floor": {
+        "tight": 3,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 12,
+      "gqc_gap": 0.0833,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 176,
+      "n": 9,
+      "kind": "count",
+      "theta": 0.2,
+      "k0": 6,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 2,
+        "two": 2,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 17,
+      "gqc_gap": 0.1111,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": true
+    },
+    {
+      "i": 177,
+      "n": 5,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 7,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 5,
+      "gqc_gap": 0.2,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 178,
+      "n": 12,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 8,
+      "kappa_eff": 0.95,
+      "floor": {
+        "tight": 3,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 12,
+      "gqc_gap": 0.1,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 179,
+      "n": 9,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 9,
+      "kappa_eff": 0.45,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 12,
+      "gqc_gap": 0.1111,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 180,
+      "n": 12,
+      "kind": "count",
+      "theta": 0.4,
+      "k0": 6,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 2,
+        "two": 3,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 21,
+      "gqc_gap": 0.0667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": true
+    },
+    {
+      "i": 181,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 7,
+      "kappa_eff": 0.4,
+      "floor": {
+        "tight": 2
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 182,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 8,
+      "kappa_eff": 0.7,
+      "floor": {
+        "tight": 1,
+        "two": 2,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 13,
+      "gqc_gap": 0.05,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 183,
+      "n": 11,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 9,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.4545,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 184,
+      "n": 6,
+      "kind": "count",
+      "theta": 0.0,
+      "k0": 6,
+      "kappa_eff": 0.45,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 11,
+      "gqc_gap": 0.3333,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 185,
+      "n": 5,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 7,
+      "kappa_eff": 0.25,
+      "floor": {
+        "tight": 0,
+        "two": 0
+      },
+      "floor_ok": true,
+      "coverage": 2,
+      "gqc_gap": 0.5,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 186,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 8,
+      "kappa_eff": 0.8,
+      "floor": {
+        "tight": 1,
+        "two": 2,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 12,
+      "gqc_gap": 0.1,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 187,
+      "n": 11,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 9,
+      "kappa_eff": 0.3,
+      "floor": {
+        "two": 0,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 5,
+      "gqc_gap": 0.3636,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 188,
+      "n": 12,
+      "kind": "count",
+      "theta": 0.2,
+      "k0": 6,
+      "kappa_eff": 1.0,
+      "floor": {
+        "tight": 2,
+        "two": 3
+      },
+      "floor_ok": true,
+      "coverage": 21,
+      "gqc_gap": 0.0303,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": true
+    },
+    {
+      "i": 189,
+      "n": 10,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 7,
+      "kappa_eff": 0.3,
+      "floor": {
+        "tight": 1,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 11,
+      "gqc_gap": 0.3333,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 190,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 8,
+      "kappa_eff": 0.4,
+      "floor": {
+        "tight": 0,
+        "two": 2
+      },
+      "floor_ok": true,
+      "coverage": 9,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 191,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 9,
+      "kappa_eff": 0.5,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 4,
+      "gqc_gap": 0.1429,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 192,
+      "n": 11,
+      "kind": "count",
+      "theta": 0.2,
+      "k0": 6,
+      "kappa_eff": 0.9,
+      "floor": {
+        "tight": 2,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 13,
+      "gqc_gap": 0.0682,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 193,
+      "n": 7,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 7,
+      "kappa_eff": 0.55,
+      "floor": {
+        "tight": 1,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 8,
+      "gqc_gap": 0.0,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 194,
+      "n": 12,
+      "kind": "steps",
+      "theta": 0.4,
+      "k0": 8,
+      "kappa_eff": 0.5,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 11,
+      "gqc_gap": 0.0909,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 195,
+      "n": 9,
+      "kind": "steps",
+      "theta": 0.6,
+      "k0": 9,
+      "kappa_eff": 0.3,
+      "floor": {
+        "tight": 1,
+        "two": 1
+      },
+      "floor_ok": true,
+      "coverage": 6,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 196,
+      "n": 9,
+      "kind": "count",
+      "theta": 0.0,
+      "k0": 6,
+      "kappa_eff": 0.7,
+      "floor": {
+        "tight": 0,
+        "two": 1,
+        "ample": 1
+      },
+      "floor_ok": true,
+      "coverage": 17,
+      "gqc_gap": 0.3333,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 197,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 7,
+      "kappa_eff": 0.55,
+      "floor": {
+        "tight": 1,
+        "two": 1,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 7,
+      "gqc_gap": 0.1667,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 198,
+      "n": 6,
+      "kind": "steps",
+      "theta": 0.2,
+      "k0": 8,
+      "kappa_eff": 0.0,
+      "floor": {
+        "tight": 0,
+        "two": 0,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 9,
+      "gqc_gap": 0.3333,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    },
+    {
+      "i": 199,
+      "n": 11,
+      "kind": "steps",
+      "theta": 0.0,
+      "k0": 9,
+      "kappa_eff": 0.6,
+      "floor": {
+        "tight": 2,
+        "two": 1,
+        "ample": 0
+      },
+      "floor_ok": true,
+      "coverage": 10,
+      "gqc_gap": 0.1212,
+      "quota_feasible": true,
+      "diag_status": "feasible",
+      "strict_feasible": false
+    }
+  ],
+  "counts": {
+    "ok": 200
+  }
+}

@@ -1,0 +1,6602 @@
+{
+  "setting": "tdrive_small",
+  "n": 12,
+  "thetas": [
+    0.0,
+    0.3,
+    0.6
+  ],
+  "tolerance": {
+    "theta": 1e-12,
+    "budget": 1e-09
+  },
+  "summary": {
+    "A_prime": {
+      "n_cells": 36,
+      "S1_violations": 0,
+      "S2_violations": 0,
+      "S3_violations": 0,
+      "S4_violations": 0,
+      "theta_tolerance_hits": 0,
+      "budget_tolerance_hits": 15,
+      "mean_coverage": 34.639
+    },
+    "greedy_noLS": {
+      "n_cells": 36,
+      "S1_violations": 0,
+      "S2_violations": 0,
+      "S3_violations": 0,
+      "S4_violations": 0,
+      "theta_tolerance_hits": 0,
+      "budget_tolerance_hits": 8,
+      "mean_coverage": 33.667
+    },
+    "coverage_greedy": {
+      "n_cells": 36,
+      "S1_violations": 0,
+      "S2_violations": 0,
+      "S3_violations": 0,
+      "S4_violations": 0,
+      "theta_tolerance_hits": 0,
+      "budget_tolerance_hits": 19,
+      "mean_coverage": 33.611
+    },
+    "cost_greedy": {
+      "n_cells": 36,
+      "S1_violations": 0,
+      "S2_violations": 0,
+      "S3_violations": 0,
+      "S4_violations": 0,
+      "theta_tolerance_hits": 0,
+      "budget_tolerance_hits": 5,
+      "mean_coverage": 30.278
+    },
+    "GQC": {
+      "n_cells": 36,
+      "S1_violations": 0,
+      "S2_violations": 0,
+      "S3_violations": 0,
+      "S4_violations": 0,
+      "theta_tolerance_hits": 0,
+      "budget_tolerance_hits": 19,
+      "mean_coverage": 32.056
+    },
+    "random": {
+      "n_cells": 36,
+      "S1_violations": 0,
+      "S2_violations": 0,
+      "S3_violations": 0,
+      "S4_violations": 0,
+      "theta_tolerance_hits": 0,
+      "budget_tolerance_hits": 20,
+      "mean_coverage": 30.806
+    },
+    "SA": {
+      "n_cells": 36,
+      "S1_violations": 0,
+      "S2_violations": 0,
+      "S3_violations": 0,
+      "S4_violations": 0,
+      "theta_tolerance_hits": 0,
+      "budget_tolerance_hits": 11,
+      "mean_coverage": 34.083
+    },
+    "capacity_CFI": {
+      "n_cells": 36,
+      "S1_violations": 0,
+      "S2_violations": 23,
+      "S3_violations": 0,
+      "S4_violations": 0,
+      "theta_tolerance_hits": 0,
+      "budget_tolerance_hits": 9,
+      "mean_coverage": 26.583
+    },
+    "mscta_POSITIVE_CONTROL": {
+      "n_cells": 36,
+      "S1_violations": 21,
+      "S2_violations": 27,
+      "S3_violations": 0,
+      "S4_violations": 0,
+      "theta_tolerance_hits": 0,
+      "budget_tolerance_hits": 21,
+      "mean_coverage": 35.083
+    }
+  },
+  "positive_control_detected": true,
+  "rows": [
+    {
+      "instance": 0,
+      "theta": 0.0,
+      "method": "A_prime",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 0,
+      "theta": 0.0,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 0,
+      "theta": 0.0,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 0,
+      "theta": 0.0,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 11,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 0,
+      "theta": 0.0,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 0,
+      "theta": 0.0,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 0,
+      "theta": 0.0,
+      "method": "SA",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 0,
+      "theta": 0.0,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 29
+    },
+    {
+      "instance": 0,
+      "theta": 0.0,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": false,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t003', 't009']"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 0,
+      "theta": 0.3,
+      "method": "A_prime",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 0,
+      "theta": 0.3,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 36.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 0,
+      "theta": 0.3,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 0,
+      "theta": 0.3,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 0,
+      "theta": 0.3,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 0,
+      "theta": 0.3,
+      "method": "random",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 0,
+      "theta": 0.3,
+      "method": "SA",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 36.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 0,
+      "theta": 0.3,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 29
+    },
+    {
+      "instance": 0,
+      "theta": 0.3,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": false,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t003', 't009']"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 0,
+      "theta": 0.6,
+      "method": "A_prime",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 0,
+      "theta": 0.6,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 36.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 0,
+      "theta": 0.6,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 35.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 0,
+      "theta": 0.6,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 33.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 27
+    },
+    {
+      "instance": 0,
+      "theta": 0.6,
+      "method": "GQC",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 36.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 0,
+      "theta": 0.6,
+      "method": "random",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 36.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 0,
+      "theta": 0.6,
+      "method": "SA",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 0,
+      "theta": 0.6,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t022: sat=0.564675 < theta=0.600000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 29
+    },
+    {
+      "instance": 0,
+      "theta": 0.6,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": false,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t003', 't009']"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 1,
+      "theta": 0.0,
+      "method": "A_prime",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 1,
+      "theta": 0.0,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 1,
+      "theta": 0.0,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 1,
+      "theta": 0.0,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 29
+    },
+    {
+      "instance": 1,
+      "theta": 0.0,
+      "method": "GQC",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 29
+    },
+    {
+      "instance": 1,
+      "theta": 0.0,
+      "method": "random",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 28
+    },
+    {
+      "instance": 1,
+      "theta": 0.0,
+      "method": "SA",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 1,
+      "theta": 0.0,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 27
+    },
+    {
+      "instance": 1,
+      "theta": 0.0,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 1,
+      "theta": 0.3,
+      "method": "A_prime",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 1,
+      "theta": 0.3,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 1,
+      "theta": 0.3,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 1,
+      "theta": 0.3,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 28
+    },
+    {
+      "instance": 1,
+      "theta": 0.3,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 28
+    },
+    {
+      "instance": 1,
+      "theta": 0.3,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 29
+    },
+    {
+      "instance": 1,
+      "theta": 0.3,
+      "method": "SA",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 1,
+      "theta": 0.3,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t009: sat=0.204734 < theta=0.300000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 27
+    },
+    {
+      "instance": 1,
+      "theta": 0.3,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t009: sat=0.204734 < theta=0.300000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 1,
+      "theta": 0.6,
+      "method": "A_prime",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 1,
+      "theta": 0.6,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 36.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 29
+    },
+    {
+      "instance": 1,
+      "theta": 0.6,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 1,
+      "theta": 0.6,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 37.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 27
+    },
+    {
+      "instance": 1,
+      "theta": 0.6,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 26
+    },
+    {
+      "instance": 1,
+      "theta": 0.6,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 27
+    },
+    {
+      "instance": 1,
+      "theta": 0.6,
+      "method": "SA",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 1,
+      "theta": 0.6,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t001: sat=0.545124 < theta=0.600000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 27
+    },
+    {
+      "instance": 1,
+      "theta": 0.6,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t001: sat=0.406157 < theta=0.600000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 2,
+      "theta": 0.0,
+      "method": "A_prime",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 2,
+      "theta": 0.0,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 2,
+      "theta": 0.0,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 2,
+      "theta": 0.0,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 11,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 2,
+      "theta": 0.0,
+      "method": "GQC",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 2,
+      "theta": 0.0,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 2,
+      "theta": 0.0,
+      "method": "SA",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 2,
+      "theta": 0.0,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t009: sat=-0.028274 < theta=0.000000"
+          }
+        ],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 26
+    },
+    {
+      "instance": 2,
+      "theta": 0.0,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": false,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t003']"
+          },
+          {
+            "rule": "S2",
+            "detail": "t003: sat=-0.009700 < theta=0.000000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 2,
+      "theta": 0.3,
+      "method": "A_prime",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 2,
+      "theta": 0.3,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 2,
+      "theta": 0.3,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 2,
+      "theta": 0.3,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 36.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 2,
+      "theta": 0.3,
+      "method": "GQC",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 2,
+      "theta": 0.3,
+      "method": "random",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 2,
+      "theta": 0.3,
+      "method": "SA",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 2,
+      "theta": 0.3,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t003: sat=0.265074 < theta=0.300000"
+          }
+        ],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 26
+    },
+    {
+      "instance": 2,
+      "theta": 0.3,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": false,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t003']"
+          },
+          {
+            "rule": "S2",
+            "detail": "t003: sat=-0.009700 < theta=0.300000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 2,
+      "theta": 0.6,
+      "method": "A_prime",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 2,
+      "theta": 0.6,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 2,
+      "theta": 0.6,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 29
+    },
+    {
+      "instance": 2,
+      "theta": 0.6,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 2,
+      "theta": 0.6,
+      "method": "GQC",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 2,
+      "theta": 0.6,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 29
+    },
+    {
+      "instance": 2,
+      "theta": 0.6,
+      "method": "SA",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 2,
+      "theta": 0.6,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t003: sat=0.265074 < theta=0.600000"
+          }
+        ],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 26
+    },
+    {
+      "instance": 2,
+      "theta": 0.6,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": false,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t003']"
+          },
+          {
+            "rule": "S2",
+            "detail": "t003: sat=-0.009700 < theta=0.600000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 3,
+      "theta": 0.0,
+      "method": "A_prime",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 3,
+      "theta": 0.0,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 3,
+      "theta": 0.0,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 3,
+      "theta": 0.0,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 36.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 3,
+      "theta": 0.0,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 3,
+      "theta": 0.0,
+      "method": "random",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 3,
+      "theta": 0.0,
+      "method": "SA",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 3,
+      "theta": 0.0,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 26
+    },
+    {
+      "instance": 3,
+      "theta": 0.0,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 3,
+      "theta": 0.3,
+      "method": "A_prime",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 3,
+      "theta": 0.3,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 3,
+      "theta": 0.3,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 3,
+      "theta": 0.3,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 3,
+      "theta": 0.3,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 3,
+      "theta": 0.3,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 3,
+      "theta": 0.3,
+      "method": "SA",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 3,
+      "theta": 0.3,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t001: sat=0.218569 < theta=0.300000"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 26
+    },
+    {
+      "instance": 3,
+      "theta": 0.3,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t001: sat=0.073309 < theta=0.300000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 3,
+      "theta": 0.6,
+      "method": "A_prime",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 3,
+      "theta": 0.6,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 3,
+      "theta": 0.6,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 3,
+      "theta": 0.6,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 37.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 3,
+      "theta": 0.6,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 3,
+      "theta": 0.6,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 3,
+      "theta": 0.6,
+      "method": "SA",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 3,
+      "theta": 0.6,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t001: sat=0.218569 < theta=0.600000"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 26
+    },
+    {
+      "instance": 3,
+      "theta": 0.6,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t000: sat=0.554554 < theta=0.600000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 4,
+      "theta": 0.0,
+      "method": "A_prime",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 4,
+      "theta": 0.0,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 4,
+      "theta": 0.0,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 4,
+      "theta": 0.0,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 4,
+      "theta": 0.0,
+      "method": "GQC",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 4,
+      "theta": 0.0,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 4,
+      "theta": 0.0,
+      "method": "SA",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 4,
+      "theta": 0.0,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 25
+    },
+    {
+      "instance": 4,
+      "theta": 0.0,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": false,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t005']"
+          },
+          {
+            "rule": "S2",
+            "detail": "t005: sat=-0.113510 < theta=0.000000"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 4,
+      "theta": 0.3,
+      "method": "A_prime",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 4,
+      "theta": 0.3,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 4,
+      "theta": 0.3,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 4,
+      "theta": 0.3,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 4,
+      "theta": 0.3,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 4,
+      "theta": 0.3,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 4,
+      "theta": 0.3,
+      "method": "SA",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 4,
+      "theta": 0.3,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t002: sat=0.162778 < theta=0.300000"
+          }
+        ],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 25
+    },
+    {
+      "instance": 4,
+      "theta": 0.3,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": false,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t005']"
+          },
+          {
+            "rule": "S2",
+            "detail": "t011: sat=0.151805 < theta=0.300000"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 4,
+      "theta": 0.6,
+      "method": "A_prime",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 4,
+      "theta": 0.6,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 4,
+      "theta": 0.6,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 4,
+      "theta": 0.6,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 35.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 28
+    },
+    {
+      "instance": 4,
+      "theta": 0.6,
+      "method": "GQC",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 4,
+      "theta": 0.6,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 28
+    },
+    {
+      "instance": 4,
+      "theta": 0.6,
+      "method": "SA",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 4,
+      "theta": 0.6,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t002: sat=0.162778 < theta=0.600000"
+          }
+        ],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 25
+    },
+    {
+      "instance": 4,
+      "theta": 0.6,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": false,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t005']"
+          },
+          {
+            "rule": "S2",
+            "detail": "t011: sat=0.151805 < theta=0.600000"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 5,
+      "theta": 0.0,
+      "method": "A_prime",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 5,
+      "theta": 0.0,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 5,
+      "theta": 0.0,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 38
+    },
+    {
+      "instance": 5,
+      "theta": 0.0,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 11,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 37.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 5,
+      "theta": 0.0,
+      "method": "GQC",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 5,
+      "theta": 0.0,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 5,
+      "theta": 0.0,
+      "method": "SA",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 5,
+      "theta": 0.0,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 5,
+      "theta": 0.0,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": false,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t011']"
+          },
+          {
+            "rule": "S2",
+            "detail": "t014: sat=-0.073465 < theta=0.000000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 5,
+      "theta": 0.3,
+      "method": "A_prime",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 5,
+      "theta": 0.3,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 5,
+      "theta": 0.3,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 5,
+      "theta": 0.3,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 36.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 5,
+      "theta": 0.3,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 5,
+      "theta": 0.3,
+      "method": "random",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 5,
+      "theta": 0.3,
+      "method": "SA",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 5,
+      "theta": 0.3,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 5,
+      "theta": 0.3,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": false,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t011']"
+          },
+          {
+            "rule": "S2",
+            "detail": "t009: sat=0.203885 < theta=0.300000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 5,
+      "theta": 0.6,
+      "method": "A_prime",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 5,
+      "theta": 0.6,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 5,
+      "theta": 0.6,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 5,
+      "theta": 0.6,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 37.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 5,
+      "theta": 0.6,
+      "method": "GQC",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 5,
+      "theta": 0.6,
+      "method": "random",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 5,
+      "theta": 0.6,
+      "method": "SA",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 5,
+      "theta": 0.6,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t003: sat=0.364076 < theta=0.600000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 5,
+      "theta": 0.6,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": false,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t011']"
+          },
+          {
+            "rule": "S2",
+            "detail": "t009: sat=0.203885 < theta=0.600000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 6,
+      "theta": 0.0,
+      "method": "A_prime",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 6,
+      "theta": 0.0,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 6,
+      "theta": 0.0,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 38
+    },
+    {
+      "instance": 6,
+      "theta": 0.0,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 36.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 6,
+      "theta": 0.0,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 6,
+      "theta": 0.0,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 6,
+      "theta": 0.0,
+      "method": "SA",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 6,
+      "theta": 0.0,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 23
+    },
+    {
+      "instance": 6,
+      "theta": 0.0,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 38
+    },
+    {
+      "instance": 6,
+      "theta": 0.3,
+      "method": "A_prime",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 38
+    },
+    {
+      "instance": 6,
+      "theta": 0.3,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 6,
+      "theta": 0.3,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 6,
+      "theta": 0.3,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 6,
+      "theta": 0.3,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 6,
+      "theta": 0.3,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 6,
+      "theta": 0.3,
+      "method": "SA",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 6,
+      "theta": 0.3,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t011: sat=0.281033 < theta=0.300000"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 23
+    },
+    {
+      "instance": 6,
+      "theta": 0.3,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t007: sat=0.197715 < theta=0.300000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 38
+    },
+    {
+      "instance": 6,
+      "theta": 0.6,
+      "method": "A_prime",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 6,
+      "theta": 0.6,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 6,
+      "theta": 0.6,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 6,
+      "theta": 0.6,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 35.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 27
+    },
+    {
+      "instance": 6,
+      "theta": 0.6,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 6,
+      "theta": 0.6,
+      "method": "random",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 29
+    },
+    {
+      "instance": 6,
+      "theta": 0.6,
+      "method": "SA",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 6,
+      "theta": 0.6,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t011: sat=0.281033 < theta=0.600000"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 23
+    },
+    {
+      "instance": 6,
+      "theta": 0.6,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t017: sat=0.442479 < theta=0.600000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 38
+    },
+    {
+      "instance": 7,
+      "theta": 0.0,
+      "method": "A_prime",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 39
+    },
+    {
+      "instance": 7,
+      "theta": 0.0,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 7,
+      "theta": 0.0,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 38
+    },
+    {
+      "instance": 7,
+      "theta": 0.0,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 7,
+      "theta": 0.0,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 7,
+      "theta": 0.0,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 7,
+      "theta": 0.0,
+      "method": "SA",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 7,
+      "theta": 0.0,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 28
+    },
+    {
+      "instance": 7,
+      "theta": 0.0,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": false,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t012']"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 7,
+      "theta": 0.3,
+      "method": "A_prime",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 7,
+      "theta": 0.3,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 7,
+      "theta": 0.3,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 7,
+      "theta": 0.3,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 7,
+      "theta": 0.3,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 7,
+      "theta": 0.3,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 7,
+      "theta": 0.3,
+      "method": "SA",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 7,
+      "theta": 0.3,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t012: sat=0.295107 < theta=0.300000"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 28
+    },
+    {
+      "instance": 7,
+      "theta": 0.3,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": false,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t012']"
+          },
+          {
+            "rule": "S2",
+            "detail": "t012: sat=0.003324 < theta=0.300000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 7,
+      "theta": 0.6,
+      "method": "A_prime",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 37.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 7,
+      "theta": 0.6,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 37.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 7,
+      "theta": 0.6,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 29
+    },
+    {
+      "instance": 7,
+      "theta": 0.6,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 36.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 26
+    },
+    {
+      "instance": 7,
+      "theta": 0.6,
+      "method": "GQC",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 37.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 7,
+      "theta": 0.6,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 29
+    },
+    {
+      "instance": 7,
+      "theta": 0.6,
+      "method": "SA",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 37.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 7,
+      "theta": 0.6,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t012: sat=0.295107 < theta=0.600000"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 28
+    },
+    {
+      "instance": 7,
+      "theta": 0.6,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": false,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t012']"
+          },
+          {
+            "rule": "S2",
+            "detail": "t012: sat=0.003324 < theta=0.600000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 8,
+      "theta": 0.0,
+      "method": "A_prime",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 8,
+      "theta": 0.0,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 8,
+      "theta": 0.0,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 8,
+      "theta": 0.0,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 36.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 8,
+      "theta": 0.0,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 8,
+      "theta": 0.0,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 8,
+      "theta": 0.0,
+      "method": "SA",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 8,
+      "theta": 0.0,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 26
+    },
+    {
+      "instance": 8,
+      "theta": 0.0,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": false,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t007', 't014']"
+          },
+          {
+            "rule": "S2",
+            "detail": "t014: sat=-0.101039 < theta=0.000000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 8,
+      "theta": 0.3,
+      "method": "A_prime",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 8,
+      "theta": 0.3,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 8,
+      "theta": 0.3,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 8,
+      "theta": 0.3,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 29
+    },
+    {
+      "instance": 8,
+      "theta": 0.3,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 8,
+      "theta": 0.3,
+      "method": "random",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 27
+    },
+    {
+      "instance": 8,
+      "theta": 0.3,
+      "method": "SA",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 8,
+      "theta": 0.3,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t014: sat=0.220862 < theta=0.300000"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 26
+    },
+    {
+      "instance": 8,
+      "theta": 0.3,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": false,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t007', 't014']"
+          },
+          {
+            "rule": "S2",
+            "detail": "t014: sat=-0.101039 < theta=0.300000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 8,
+      "theta": 0.6,
+      "method": "A_prime",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 31.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 24
+    },
+    {
+      "instance": 8,
+      "theta": 0.6,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 31.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 24
+    },
+    {
+      "instance": 8,
+      "theta": 0.6,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 31.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 22
+    },
+    {
+      "instance": 8,
+      "theta": 0.6,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 31.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 23
+    },
+    {
+      "instance": 8,
+      "theta": 0.6,
+      "method": "GQC",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 31.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 24
+    },
+    {
+      "instance": 8,
+      "theta": 0.6,
+      "method": "random",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 31.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 24
+    },
+    {
+      "instance": 8,
+      "theta": 0.6,
+      "method": "SA",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 31.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 24
+    },
+    {
+      "instance": 8,
+      "theta": 0.6,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t007: sat=0.340975 < theta=0.600000"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 26
+    },
+    {
+      "instance": 8,
+      "theta": 0.6,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": false,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t007', 't014']"
+          },
+          {
+            "rule": "S2",
+            "detail": "t014: sat=-0.101039 < theta=0.600000"
+          }
+        ],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 9,
+      "theta": 0.0,
+      "method": "A_prime",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 9,
+      "theta": 0.0,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 9,
+      "theta": 0.0,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 9,
+      "theta": 0.0,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 36.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 9,
+      "theta": 0.0,
+      "method": "GQC",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 9,
+      "theta": 0.0,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 9,
+      "theta": 0.0,
+      "method": "SA",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 9,
+      "theta": 0.0,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 25
+    },
+    {
+      "instance": 9,
+      "theta": 0.0,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": false,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t000']"
+          },
+          {
+            "rule": "S2",
+            "detail": "t002: sat=-0.001285 < theta=0.000000"
+          }
+        ],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 9,
+      "theta": 0.3,
+      "method": "A_prime",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 9,
+      "theta": 0.3,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 9,
+      "theta": 0.3,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 9,
+      "theta": 0.3,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 9,
+      "theta": 0.3,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 9,
+      "theta": 0.3,
+      "method": "random",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 9,
+      "theta": 0.3,
+      "method": "SA",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 9,
+      "theta": 0.3,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t002: sat=0.082706 < theta=0.300000"
+          }
+        ],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 25
+    },
+    {
+      "instance": 9,
+      "theta": 0.3,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": false,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t000']"
+          },
+          {
+            "rule": "S2",
+            "detail": "t002: sat=-0.001285 < theta=0.300000"
+          }
+        ],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 9,
+      "theta": 0.6,
+      "method": "A_prime",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 37.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 9,
+      "theta": 0.6,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 37.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 9,
+      "theta": 0.6,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 37.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 9,
+      "theta": 0.6,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 36.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 9,
+      "theta": 0.6,
+      "method": "GQC",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 9,
+      "theta": 0.6,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 9,
+      "theta": 0.6,
+      "method": "SA",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 37.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 9,
+      "theta": 0.6,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t002: sat=0.082706 < theta=0.600000"
+          }
+        ],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 25
+    },
+    {
+      "instance": 9,
+      "theta": 0.6,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": false,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S1",
+            "detail": "duplicate workers ['t000']"
+          },
+          {
+            "rule": "S2",
+            "detail": "t002: sat=-0.001285 < theta=0.600000"
+          }
+        ],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 10,
+      "theta": 0.0,
+      "method": "A_prime",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 37
+    },
+    {
+      "instance": 10,
+      "theta": 0.0,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 10,
+      "theta": 0.0,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 10,
+      "theta": 0.0,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 11,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 37.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 10,
+      "theta": 0.0,
+      "method": "GQC",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 10,
+      "theta": 0.0,
+      "method": "random",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 10,
+      "theta": 0.0,
+      "method": "SA",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 10,
+      "theta": 0.0,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 29
+    },
+    {
+      "instance": 10,
+      "theta": 0.0,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 10,
+      "theta": 0.3,
+      "method": "A_prime",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 10,
+      "theta": 0.3,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 10,
+      "theta": 0.3,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 10,
+      "theta": 0.3,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 10,
+      "theta": 0.3,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 10,
+      "theta": 0.3,
+      "method": "random",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 33
+    },
+    {
+      "instance": 10,
+      "theta": 0.3,
+      "method": "SA",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 10,
+      "theta": 0.3,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t003: sat=0.027015 < theta=0.300000"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 29
+    },
+    {
+      "instance": 10,
+      "theta": 0.3,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t010: sat=0.298256 < theta=0.300000"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 10,
+      "theta": 0.6,
+      "method": "A_prime",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 10,
+      "theta": 0.6,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 10,
+      "theta": 0.6,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 10,
+      "theta": 0.6,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 37.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 10,
+      "theta": 0.6,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 10,
+      "theta": 0.6,
+      "method": "random",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 32
+    },
+    {
+      "instance": 10,
+      "theta": 0.6,
+      "method": "SA",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 10,
+      "theta": 0.6,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t018: sat=0.418406 < theta=0.600000"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 29
+    },
+    {
+      "instance": 10,
+      "theta": 0.6,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t010: sat=0.298256 < theta=0.600000"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 11,
+      "theta": 0.0,
+      "method": "A_prime",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 11,
+      "theta": 0.0,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 11,
+      "theta": 0.0,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 11,
+      "theta": 0.0,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 10,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 36.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 30
+    },
+    {
+      "instance": 11,
+      "theta": 0.0,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 11,
+      "theta": 0.0,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 11,
+      "theta": 0.0,
+      "method": "SA",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 36
+    },
+    {
+      "instance": 11,
+      "theta": 0.0,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 25
+    },
+    {
+      "instance": 11,
+      "theta": 0.0,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 11,
+      "theta": 0.3,
+      "method": "A_prime",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 11,
+      "theta": 0.3,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 11,
+      "theta": 0.3,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 38.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 34
+    },
+    {
+      "instance": 11,
+      "theta": 0.3,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 37.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 26
+    },
+    {
+      "instance": 11,
+      "theta": 0.3,
+      "method": "GQC",
+      "audit": {
+        "n": 9,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 25
+    },
+    {
+      "instance": 11,
+      "theta": 0.3,
+      "method": "random",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 11,
+      "theta": 0.3,
+      "method": "SA",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 11,
+      "theta": 0.3,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t012: sat=0.230041 < theta=0.300000"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 25
+    },
+    {
+      "instance": 11,
+      "theta": 0.3,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t001: sat=0.112316 < theta=0.300000"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    },
+    {
+      "instance": 11,
+      "theta": 0.6,
+      "method": "A_prime",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 11,
+      "theta": 0.6,
+      "method": "greedy_noLS",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 11,
+      "theta": 0.6,
+      "method": "coverage_greedy",
+      "audit": {
+        "n": 7,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 37.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 11,
+      "theta": 0.6,
+      "method": "cost_greedy",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 37.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 26
+    },
+    {
+      "instance": 11,
+      "theta": 0.6,
+      "method": "GQC",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 11,
+      "theta": 0.6,
+      "method": "random",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 11,
+      "theta": 0.6,
+      "method": "SA",
+      "audit": {
+        "n": 8,
+        "S1_unique_worker": true,
+        "S2_theta_ok": true,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [],
+        "cost": 40.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 1
+      },
+      "coverage": 31
+    },
+    {
+      "instance": 11,
+      "theta": 0.6,
+      "method": "capacity_CFI",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t014: sat=0.549962 < theta=0.600000"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 25
+    },
+    {
+      "instance": 11,
+      "theta": 0.6,
+      "method": "mscta_POSITIVE_CONTROL",
+      "audit": {
+        "n": 6,
+        "S1_unique_worker": true,
+        "S2_theta_ok": false,
+        "S3_budget_ok": true,
+        "S4_from_pool": true,
+        "S5_floor_ok": null,
+        "violations": [
+          {
+            "rule": "S2",
+            "detail": "t001: sat=0.112316 < theta=0.600000"
+          }
+        ],
+        "cost": 39.0,
+        "budget": 40.0,
+        "theta_tolerance_hits": 0,
+        "budget_tolerance_hits": 0
+      },
+      "coverage": 35
+    }
+  ]
+}
