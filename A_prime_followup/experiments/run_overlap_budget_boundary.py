@@ -125,8 +125,34 @@ def main() -> int:
     ap.add_argument("--n", type=int, default=14)
     ap.add_argument("--groups", type=int, default=4)
     ap.add_argument("--overlap-prob", type=float, default=0.45)
+    ap.add_argument("--suite", action="store_true",
+                    help="run the three preregistered configurations")
     args = ap.parse_args()
-    out = run(args.seed, args.instances, args.n, args.groups, args.overlap_prob)
+    if args.suite:
+        configs = [(202, 300, 14, 4, 0.45),
+                   (301, 400, 12, 6, 0.35),
+                   (402, 250, 18, 8, 0.25)]
+        runs = [run(*cfg) for cfg in configs]
+        rows = [r for out_i in runs for r in out_i["rows"]]
+        feasible = [r for r in rows if r.get("exact_feasible")]
+        ratios = [r["greedy_ratio"] for r in feasible]
+        out = {
+            "config": {"suite": True, "runs": [x["config"] for x in runs]},
+            "summary": {
+                "total": len(rows), "exact_feasible": len(feasible),
+                "budget_false_negative": sum(r.get("budget_false_negative", False)
+                                              for r in feasible),
+                "budget_false_negative_rate": round(
+                    sum(r.get("budget_false_negative", False) for r in feasible)
+                    / len(feasible), 4) if feasible else 0.0,
+                "bound_violations": sum(not r["bound_holds"] for r in feasible),
+                "ratio_mean": round(mean(ratios), 4) if ratios else None,
+                "ratio_max": round(max(ratios), 4) if ratios else None,
+            },
+            "runs": runs, "rows": rows,
+        }
+    else:
+        out = run(args.seed, args.instances, args.n, args.groups, args.overlap_prob)
     out["provenance"] = {
         "kind": "fixed-budget overlap greedy boundary",
         "participants": "synthetic",
@@ -143,12 +169,35 @@ def main() -> int:
         "For every exact-feasible instance, the budget is set to the exact minimum-cost OPT."
         " If greedy cost exceeds OPT, greedy calls a budget-feasible instance infeasible:"
         " a fixed-budget false negative.", "",
-        "| instances | exact feasible | greedy false negatives | false-negative rate | "
-        "ratio mean | ratio max | bound violations |",
-        "|---:|---:|---:|---:|---:|---:|---:|",
-        f"| {s['total']} | {s['exact_feasible']} | {s['budget_false_negative']} | "
-        f"{s['budget_false_negative_rate']:.2%} | {s['ratio_mean']} | {s['ratio_max']} | "
-        f"{s['bound_violations']} |", "",
+    ]
+    if "runs" in out:
+        lines += [
+            "| n | groups | overlap | instances | exact feasible | false negatives | "
+            "false-negative rate | ratio mean | ratio max | bound violations |",
+            "|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
+        ]
+        for x in out["runs"]:
+            cs, ss = x["config"], x["summary"]
+            lines.append("| %d | %d | %.2f | %d | %d | %d | %.2f%% | %.4f | %.4f | %d |" % (
+                cs["n"], cs["groups"], cs["overlap_prob"], cs["instances"],
+                ss["exact_feasible"], ss["budget_false_negative"],
+                100 * ss["budget_false_negative_rate"], ss["ratio_mean"],
+                ss["ratio_max"], ss["bound_violations"]))
+        lines += [
+            f"| **all** | — | — | {s['total']} | {s['exact_feasible']} | "
+            f"{s['budget_false_negative']} | {100*s['budget_false_negative_rate']:.2f}% | "
+            f"{s['ratio_mean']} | {s['ratio_max']} | {s['bound_violations']} |", "",
+        ]
+    else:
+        lines += [
+            "| instances | exact feasible | greedy false negatives | false-negative rate | "
+            "ratio mean | ratio max | bound violations |",
+            "|---:|---:|---:|---:|---:|---:|---:|",
+            f"| {s['total']} | {s['exact_feasible']} | {s['budget_false_negative']} | "
+            f"{s['budget_false_negative_rate']:.2%} | {s['ratio_mean']} | "
+            f"{s['ratio_max']} | {s['bound_violations']} |", "",
+        ]
+    lines += [
         "## Conclusion", "",
         "* An exact-feasible instance with greedy cost > OPT proves greedy is an approximate"
         " solver, not a complete fixed-budget feasibility checker.",

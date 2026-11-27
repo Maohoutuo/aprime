@@ -80,6 +80,7 @@ git checkout -b exp/theory-v2 archive-v1
 | **重叠近似（合成）** | `run_overlap_approx.py` | `A/results/overlap_approx.{json,md}` | **1250 实例，n=10–20，g=3–6** | **正面但非常数**：贪心对可行实例失败 0 次；经验比均值 1.043、最大 1.667（相对 MILP 精确 OPT）；对数保证 `1+ln Q`，不是常数；max-group 下界最差 5.0，偏松 |
 | **重叠固定预算边界（合成）** | `run_overlap_budget_boundary.py` | `A/results/overlap_budget_boundary.{json,md}` | **3 组配置，合计 950 实例** | **关键边界**：预算设为 exact OPT 时贪心假阴性率 17.7%/36.0%/43.5%；对数界违反 0；贪心不是预算内可行性完备判定器 |
 | **重叠近似（真实轨迹）** | `run_overlap_real.py` | `A/results/overlap_real.{json,md}` | **T-Drive 10 格（θ=0.3/0.6，各 5）** | 假阴性率 0.0；greedy/OPT 均值 1.0；真实轨迹但偏好合成，capability×空间半区重叠标签 |
+| **对数界紧性搜索** | `run_overlap_tightness_search.py` | `A/results/overlap_tightness_search.{json,md}` | **6 个 Q，各 1000 搜索实例** | **未找到紧例**：ratio 1.50–1.67，未随 Q 增长；不构成更强上界或紧性结论 |
 
 ### D. 公平性与配额
 
@@ -221,30 +222,26 @@ LLM 相关需要 `.env` 里的 `SILICONFLOW_API_KEY`；模板见 `agentsense/.en
 | 3 | **动态增量诊断** | `results/incremental_diagnosis.{json,md}` | **已完成（archive-v4）** |
 | 4 | 重叠结构近似算法 | `results/overlap_approx.{json,md}` + 对数保证 | **已完成（archive-v5）** |
 
-### 方向 A 的结论（archive-v6）
+### 方向 A 的边界与更难尝试（archive-v7）
 
-`results/overlap_approx.{json,md}`：对重叠下界覆盖，`f(S)=Σ_g min(L_g,|S∩g|)`
-单调子模，目标 `Q=Σ_g L_g`，因此标准子模集合覆盖贪心适用：
-**成本 ≤ (1+ln Q)·OPT**（Wolsey 界，对数而非常数）。
+`results/overlap_approx.{json,md}` 中的基础结论仍有效：`f(S)=Σ_g min(L_g,|S∩g|)`
+单调子模，标准贪心给出 `(1+ln Q)·OPT` 对数界；它不自动提供固定预算下的完备判定。
 
-* 1250 实例（n=10–20，g=3–6）：可行实例上**贪心失败 0 次**；
-* 相对 MILP 精确 OPT 的**经验比均值 1.043、最大 1.667**；
-* max-group 下界最差达 **5.0**，偏松，不能单独宣称近似质量。
+**固定预算结果** `results/overlap_budget_boundary.{json,md}`：预算设为 exact OPT，三组共 950 例，
+贪心假阴性率 **17.7% / 36.0% / 43.5%**；对数界违反 0 次。结论：exact/MILP 仍需负责可行性，
+贪心只负责构造近似方案。
 
-`results/overlap_budget_boundary.{json,md}`：预算设为 exact OPT，这是固定预算可行性问题：
+**真实轨迹结果** `results/overlap_real.{json,md}`：T-Drive 真实轨迹、合成偏好，capability ×
+空间半区重叠标签，10 格中假阴性 0，greedy/OPT=1.0。仅为该轨迹和几何分组的结果，不能外推真实公平性。
 
-* 950 实例（三组 n/g/p 配置）：**贪心假阴性率 17.7% / 36.0% / 43.5%**；
-* 对数界违反：**0 次**，即实现符合 `1+ln(Q)`；
-* 结论：贪心不是固定预算下的完备可行性判定器；必须先用 exact/MILP 判可行性。
+**最坏例搜索** `results/overlap_tightness_search.{json,md}`：Q=4/6/8/10/12/16，各 1000 个
+weighted-set-cover 随机实例，最好 greedy/OPT 依次 **1.667/1.500/1.667/1.667/1.625/1.571**；
+没有随 Q 增长，也未接近 `1+ln Q`。这是**搜索失败/边界证据**，不证明结构拥有更强上界，
+也不支持紧性主张。当前只尝试了随机搜索，尚未构造经典加权集合覆盖的显式谐波紧例。
 
-`results/overlap_real.{json,md}`：T-Drive 真实轨迹，合成偏好，capability 档 × 空间东西半区重叠标签：
-
-* 10 格（θ=0.3/0.6，各 5 实例）：假阴性率 **0.0**，greedy/OPT 均值 **1.0**；
-* 口径限制：GPS 轨迹真实，满意度合成；东西半区是几何分区，不是社会群体。
-
-**诚实边界**：得到的是**对数**保证而非常数近似；上界（`upper`）与多资源预算
-明确不支持（抛 `ValueError`）；经验比的最大值只有下界意义，不是上界定理；固定预算下贪心可有
-假阴性，不能替代 exact/MILP 判定。
+**下一理论路线评估**：一般 set cover 是该模型的特例（所有 `L_g=1`），因此无额外限制时，
+除非 `P=NP`，不应期待与 Q 无关的常数近似。常数近似需要限制重叠度/集合大小/配额，或加入
+可证明的 LP 舍入条件；这会是另一个带条件的命题，不得与当前一般性对数界混写。
 
 **新实验的硬性要求**（从现在起适用）：
 

@@ -2,9 +2,12 @@
 
 For every exact-feasible instance, the budget is set to the exact minimum-cost OPT. If greedy cost exceeds OPT, greedy calls a budget-feasible instance infeasible: a fixed-budget false negative.
 
-| instances | exact feasible | greedy false negatives | false-negative rate | ratio mean | ratio max | bound violations |
-|---:|---:|---:|---:|---:|---:|---:|
-| 250 | 239 | 104 | 43.51% | 1.0757 | 1.4667 | 0 |
+| n | groups | overlap | instances | exact feasible | false negatives | false-negative rate | ratio mean | ratio max | bound violations |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 14 | 4 | 0.45 | 300 | 300 | 53 | 17.67% | 1.0530 | 1.6667 | 0 |
+| 12 | 6 | 0.35 | 400 | 389 | 140 | 35.99% | 1.0668 | 1.5714 | 0 |
+| 18 | 8 | 0.25 | 250 | 239 | 104 | 43.51% | 1.0757 | 1.4667 | 0 |
+| **all** | — | — | 950 | 928 | 297 | 32.00% | 1.0646 | 1.6667 | 0 |
 
 ## Conclusion
 
