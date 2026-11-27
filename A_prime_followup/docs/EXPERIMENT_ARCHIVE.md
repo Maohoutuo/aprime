@@ -1,0 +1,227 @@
+# 实验存档说明（archive-v1）
+
+本文件锁定"理论扩展前"的实验状态。目的：后续做帕雷托最小松弛、多资源
+$\kappa_{\mathrm{eff}}$、动态增量诊断等新实验时，**任何回滚都能恢复到此处**，
+且不必重新猜测每个结果文件的口径、参数与结论方向。
+
+---
+
+## 1. 存档点
+
+| 项 | 值 |
+|---|---|
+| 仓库 | `D:\composition`（本地，未推送远端） |
+| 分支 | `cursor/course-paper-aprime-1d60` |
+| Tag | `archive-v1` |
+| 提交（含本文档） | 见 `git log --oneline -1 archive-v1` |
+| 状态 | 工作区干净 |
+| 测试门禁 | **158 passed** |
+
+存档前的 6 个提交：
+
+```
+db9b5dd  feat(scale): 合成规模压力实验至 5000 人与论文口径收紧
+183b80a  feat(baseline): 文献公平排序基线（Celis 风格 + 比例轮转）
+2fb4637  docs(paper): 论文纳入 LLM 三模型小节与贡献第 7 点
+9ff218f  results: 三模型 30-seed no-pad 结果与合成偏好 DGP
+0a2f55b  feat: LLM 重试/no-pad、聚类统计与配套测试
+100960e  chore(gitignore): 把 A_prime_followup 纳入版本控制
+```
+
+**回滚方法**（新实验失败时）：
+
+```powershell
+# 只看不改
+git log --oneline archive-v1
+
+# 丢弃全部未提交改动，回到存档点
+git reset --hard archive-v1
+
+# 保留新实验改动，但把当前分支指回存档点
+git reset --soft archive-v1
+
+# 想在新分支上试错，不污染存档
+git checkout -b exp/theory-v2 archive-v1
+```
+
+---
+
+## 2. 实验结果总览（按类别）
+
+路径约定：`A/results/` = `A_prime_followup/results/`，`a/results/` = `aprime/results/`。
+
+### A. 理论核验类
+
+| 实验 | 脚本 | 结果 | 规模 | 结论方向 |
+|---|---|---|---|---|
+| 命题 4/5 核验 | `run_prop45_verify.py` | `A/results/prop45_verify.{json,md}` | T-Drive 80 格 + 40 小例 | 正面：闭式判定与 MILP 0 不一致；QG/精确覆盖比最小 0.89、均值 0.98 |
+| 界紧性 | `run_baselines.py` 相关 | `A/results/bound_tightness.{json,md}` | 构造实例 | 中性：界的松紧实证 |
+| 贪心界审计 | `run_greedy_bound_audit.py` | `A/results/greedy_bound_audit.{json,md}` | 构造反例 | **负面（诚实）**：步数口径简单密度贪心无常数保证，比值可任意趋 0 |
+| 约束语义审计 | `audit_constraint_semantics.py` | `A/results/constraint_semantics_audit.{json,md}` | — | 中性：语义边界核对 |
+
+### B. 可行性诊断
+
+| 实验 | 脚本 | 结果 | 规模 | 结论方向 |
+|---|---|---|---|---|
+| 诊断验证（任务二） | `run_feasibility_diagnostics.py` | `A/results/feasibility_diagnostics.{json,md}` | **302 实例**（154 可行） | 正面：枚举/MILP/证书三类核验均 **0 不一致**；48 个较大实例平均 0.010 s |
+| GQC 四象限 + $\kappa_{\mathrm{eff}}$ | `run_gqc_diagnosis.py` | `A/results/gqc_diagnosis.{json,md}` | 200 合成实例（5–12 人） | 正面：四象限 100% 正常；$\kappa_{\mathrm{eff}}$ 桶 24/167/9 |
+| 多资源预算耦合 | `run_coupled_budget.py` | `A/results/coupled_budget.{json,md}` | 90 实例（2/3/4 区域） | **负面但重要**：折成单预算会误判 **10/90 = 11.1%** |
+| 真实 T-Drive 复核 | `run_real_feasibility.py` | `A/results/real_tdrive_feasibility.{json,md}` | 40 格 | 正面：ok=40，算法失败 0；$\kappa$ 被预算压缩 28/40 |
+
+### C. 真实规模与规模压力
+
+| 实验 | 脚本 | 结果 | 规模 | 结论方向 |
+|---|---|---|---|---|
+| P5 真实规模 | `run_real_scale.py` | `A/results/real_scale_feasibility.{json,md}` | T-Drive **60/120/240/480 人** | 正面：480 人诊断均值 0.119 s、最大 0.216 s |
+| GeoLife 跨数据集 | 同上 `--dataset geolife` | `A/results/real_scale_feasibility_geolife.{json,md}` | 60–480 人 | 正面：结论与 T-Drive 一致 |
+| Porto 跨数据集 | 同上 `--dataset porto` | `A/results/real_scale_feasibility_porto.{json,md}` | 60–240 人 | 正面（OD-only 口径）：72 格中 71 格 ≤0.014 s，**1 格离群 4.75 s** |
+| Porto 可行性 | `run_real_feasibility.py` | `A/results/real_porto_feasibility.{json,md}` | — | 正面 |
+| **规模压力（合成）** | `run_scale_stress.py` | `A/results/scale_stress.{json,md}` | **1000/2000/5000 人，各 3 实例** | **负面（诚实）**：诊断 0.90→1.44→**8.77 s**（约 $O(n^{1.9})$）；构建 80→165→468 s 才是瓶颈；内存 172→468→**2209 MB** |
+
+### D. 公平性与配额
+
+| 实验 | 脚本 | 结果 | 规模 | 结论方向 |
+|---|---|---|---|---|
+| 公平口径对照 | `run_fairness_baselines.py` | `A/results/fairness_baselines.{json,md}` | **240 格** | 正面：`exclusion_gap` 能力份额 0.230 vs 人数份额 0.082（$p=7.6\times10^{-18}$） |
+| 公平稳健性 | `run_fairness_sensitivity.py` | `A/results/fairness_sensitivity_tdrive.{json,md}` | **256 格** | **条件性**：主张成立率仅 **0.746**，最弱分档 0.531 |
+| 群体数敏感性 | `run_group_count_sensitivity.py` | `A/results/group_count_sensitivity_tdrive.{json,md}` | **192 格**（2/3/4 档） | **负面（诚实）**：双重占优成立率 0.484/0.531/0.500，**不随分档收敛** |
+| 文献公平排序基线 | `run_lit_baselines.py` | `A/results/lit_baselines.{json,md}` | **40 格** | **双向（见下）** |
+
+**文献基线（40 格，κ=0.8，θ∈{0,0.3,0.6,0.9}，small+medium，5 seeds）关键数字：**
+
+| 方法 | 覆盖 | gqc_gap | cfi_gap | exclusion_gap | floor_ok | 可行率 |
+|---|---:|---:|---:|---:|---:|---:|
+| A′ | 39.775 | 0.0566 | 0.1500 | −0.0583 | 0.450 | 1.000 |
+| **GQC** | **40.550** | **0.0503** | 0.1477 | −0.0583 | 0.450 | 1.000 |
+| MSCTA | 41.500 | 0.0943 | 0.1799 | −0.1313 | 0.325 | **0.275** |
+| CAF-TCA | **42.800** | 0.0690 | 0.1421 | **−0.0021** | 0.400 | 0.525 |
+| 比例轮转 | 38.925 | 0.0516 | 0.1494 | +0.0063 | 0.475 | 1.000 |
+| 公平配额贪心 | 39.050 | 0.0526 | 0.1495 | +0.0292 | 0.475 | 1.000 |
+
+- **对我方有利**：GQC 在「覆盖 + `gqc_gap`」联合上优于两个公平排序基线；MSCTA 可行率仅 0.275、CAF-TCA 硬下界达标率仅 0.400。
+- **对我方不利**：公平排序基线的 `exclusion_gap` 明显更好（+0.0063/+0.0292 vs −0.0583）；CAF-TCA 覆盖最高且 `exclusion_gap` 最接近 0。
+- **综合**：无任何方法全维占优——正好支撑"覆盖/公平/可行性不能单一排名替代"。
+
+### E. 权衡曲线与恢复策略
+
+| 实验 | 脚本 | 结果 | 规模 |
+|---|---|---|---|
+| 主 Pareto（配额） | `run_pareto_quota.py` | `A/results/pareto_quota_tdrive.{json,md,png}` | T-Drive 200 格 |
+| $\kappa$ × 松弛 | `run_pareto_kappa_slack.py` | `A/results/pareto_kappa_slack.{json,md,png}` | — |
+| 小规模 Pareto | `run_pareto_real.py` | `A/results/pareto_tdrive_small.{json,md}` | small |
+| 预算扫描 | `run_budget_sweep.py` | `A/results/budget_sweep_tdrive.{json,md}` | — |
+| $\theta$ 曲线 | `run_baselines.py` | `A/results/theta_curve_tdrive_small_n3.{json,md}` | small, n=3 |
+| 恢复策略 | `run_recovery_strategies.py` | `A/results/recovery_strategies_tdrive.{json,md}` | T-Drive |
+| 方法基线对照 | `run_baselines.py` | `A/results/baselines_compare.{json,md}` | P108/P109 |
+| 候选池 × 网格 | `run_k_grid_sweep.py` | `A/results/k_grid_sweep.{json,md}` | $k$∈{6,12,24} × small/medium/large |
+
+### F. 合成偏好 DGP
+
+| 实验 | 脚本 | 结果 | 规模 | 结论 |
+|---|---|---|---|---|
+| $\varphi$ 代理量恢复 | `gen_pref_population.py` | `a/results/pref_dgp/pref_dgp_small20_recover.{json,md}`、`recover_n200/` | n=20、n=200 | 参数可恢复（n=200 单次通过） |
+| 下游稳定性 | 同上 | `a/results/pref_dgp/downstream_small20/` | n=20 | 下游指标稳定 |
+
+**口径**：偏好**恒为合成**，无任何真实偏好调查数据。这些结果只支撑"DGP 下结论稳"，不构成真实人群证据。
+
+### G. LLM 候选生成（最终口径）
+
+| 实验 | 脚本 | 结果 | 规模 |
+|---|---|---|---|
+| **三模型 no-pad（最终）** | `run_three_model_sweep.py` → `analyze_three_model.py` | `a/results/llm_three_model_nopad/` | **30 seeds × 20 人 × 30 格** |
+| 早期 5-seed 补齐口径 | 同上 | `a/results/llm_three_model/` | 5 seeds（**仅作对照，不作结论**） |
+| 补齐污染版（已归档） | 同上 | `a/results/llm_three_model_v1_padding_confounded/` | **禁止引用** |
+
+**最终结果（聚类 + Holm + TOST）：**
+
+| 模型 | 命中率 | 近似比 | 选不满率 | 平均返回条数 |
+|---|---:|---:|---:|---:|
+| DeepSeek-V4-Flash | 0.8220 | 0.9627 | 38.78% | 2.954 |
+| DeepSeek-V3.2 | 0.7677 | 0.9562 | 36.05% | 2.671 |
+| Qwen3.8-27B | 0.7984 | 0.9609 | 25.92% | 2.965 |
+
+| 对比 | 均值差 | Holm $p$ | TOST(±0.05) | 判定 |
+|---|---:|---:|---:|---|
+| V4 − V3.2 | +0.0582 | **0.0016** | 0.706 | 显著更优 |
+| V4 − Qwen | +0.0072 | 0.663 | **0.007** | ±5pp 内等价 |
+| V3.2 − Qwen | −0.0578 | **0.0194** | 0.644 | 显著更差 |
+
+**结论：V4-Flash ≈ Qwen > V3.2。** 重试路径在真实负载下已被触发（`failure_rate>0` 的格 15/30，解析重试累计 9570 次）。
+
+---
+
+## 3. 必须保留的负面结论 / 口径限制
+
+这些是论文的诚实边界，**新实验不得悄悄推翻**，若推翻需给出新证据：
+
+1. **偏好恒为合成**，无真实偏好调查；LLM 与 DGP 结论只限于合成 DGP。
+2. **伪重复教训**：早期把 100 个（scale×θ×seed）观测当独立样本得到 $p=0.00068$，按 seed 聚类后失效；**正确单位是 seed**。
+3. **补齐混淆**：fallback 按满意度降序填充会把 OPT 路线顺带塞入，虚高命中率；最终口径为 `--no-pad`。
+4. **诊断不是全规模毫秒级**：480 人 0.119 s（毫秒级），5000 人 8.77 s（秒级，约 $O(n^{1.9})$）。
+5. **端到端瓶颈在候选构建**，不在诊断：构建 80→468 s。
+6. **GQC 不全面占优**：`exclusion_gap` 上不如公平排序基线；CAF-TCA 覆盖更高。
+7. **群体数不收敛**：双重占优成立率 0.484/0.531/0.500。
+8. **公平主张仅条件成立**：256 格中成立率 0.746，最弱分档 0.531。
+9. **Porto 为 OD-only**，不能写成轨迹级复现；存在 1 格 MILP 离群 4.75 s。
+10. **`adaptive` 分组未触发切换**（与 `value` 逐位相同），不构成独立证据。
+11. **规模压力实验是合成数据**，不外推真实可行率；其"可行率 1.00"是档位 1.0 的构造结果，非规模效应。
+
+---
+
+## 4. 复现命令
+
+```powershell
+cd D:\composition
+
+# 测试门禁（158 项）
+py -3.14 -m pytest aprime\tests -q
+
+# 理论核验
+py -3.14 A_prime_followup\experiments\run_prop45_verify.py
+py -3.14 A_prime_followup\experiments\run_greedy_bound_audit.py
+
+# 可行性诊断
+py -3.14 A_prime_followup\experiments\run_feasibility_diagnostics.py
+py -3.14 A_prime_followup\experiments\run_gqc_diagnosis.py
+py -3.14 A_prime_followup\experiments\run_coupled_budget.py
+
+# 真实规模（60/120/240/480）
+py -3.14 A_prime_followup\experiments\run_real_scale.py --workers 60,120,240,480 --instances 2
+
+# 规模压力（合成 1000/2000/5000，约 35 分钟）
+py -3.14 A_prime_followup\experiments\run_scale_stress.py --workers 1000,2000,5000 --instances 3
+
+# 公平与文献基线
+py -3.14 A_prime_followup\experiments\run_fairness_baselines.py
+py -3.14 A_prime_followup\experiments\run_lit_baselines.py
+
+# 合成偏好 DGP
+py -3.14 aprime\experiments\gen_pref_population.py
+
+# LLM 三模型（30 seeds，约 80 分钟；种子 0–9 命中缓存）
+py -3.14 A_prime_followup\experiments\run_three_model_sweep.py
+py -3.14 A_prime_followup\experiments\analyze_three_model.py
+```
+
+LLM 相关需要 `.env` 里的 `SILICONFLOW_API_KEY`；模板见 `agentsense/.env.example`（不含真实 key）。
+
+---
+
+## 5. 后续实验计划（理论扩展方向）
+
+按"性价比"排序，均属在原框架内扩展，不重建数学体系：
+
+| 优先级 | 方向 | 目标产物 | 状态 |
+|---|---|---|---|
+| 1 | **帕雷托最小松弛证书**：把三维松弛 $(\Delta_B,\Delta_\theta,\Delta_L)$ 的帕雷托前沿算出来，替代当前"三种单维最小松弛" | `results/pareto_relaxation.{json,md,png}` + 命题 | 未开始 |
+| 2 | **多资源预算下的 $\kappa_{\mathrm{eff}}$**：向量预算 $\vec C$ 下的可行比例区间与帕雷托前沿 | `results/multi_resource_kappa.{json,md}` + 命题 | 未开始 |
+| 3 | **动态增量诊断**：参与者增删时 $O(\log n)$/$O(\sqrt n)$ 维护可行性与 $\kappa_{\mathrm{eff}}$ | 增量结构与摊还分析 + 对比实验 | 未开始 |
+| 4 | 重叠结构近似算法（高风险） | 常数近似 + 紧性反例 | 暂缓 |
+
+**新实验的硬性要求**（从现在起适用）：
+
+1. 新结果一律写进 **新文件名**，不得覆盖上表已有文件；
+2. 每个新结果必须带 `provenance` 块与"合成/真实"标注；
+3. 统计检验一律按 **seed 聚类** + 多重比较校正；
+4. 若结论与第 3 节冲突，必须在结果 md 与论文中**同时**说明，不得只改一边；
+5. 新脚本建议先在新分支试跑：`git checkout -b exp/theory-v2 archive-v1`。
