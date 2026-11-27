@@ -1,0 +1,1279 @@
+{
+  "provenance": {
+    "kind": "multi-resource kappa_eff experiment",
+    "dataset": "tdrive",
+    "scale": "small",
+    "n_workers": 24,
+    "preferences": "synthetic",
+    "urban": "synthetic",
+    "note": "多资源精确 κ_eff (diagnose/MILP) vs 折成单一总预算的单资源 κ_eff (closed_form)"
+  },
+  "config": {
+    "thetas": [
+      0.3,
+      0.6
+    ],
+    "instances": [
+      0,
+      1,
+      2
+    ],
+    "tiers": [
+      0.6,
+      1.0,
+      1.4
+    ],
+    "n_resources": [
+      2,
+      4,
+      8
+    ],
+    "k": 12
+  },
+  "summary": [
+    {
+      "n_resources": 2,
+      "tier": 0.6,
+      "theta": 0.3,
+      "n": 3,
+      "kappa_multi_mean": 0.1834,
+      "kappa_single_mean": 0.1834,
+      "folding_gap_mean": 0.0,
+      "feasible_kappa1_rate": 0.0
+    },
+    {
+      "n_resources": 2,
+      "tier": 0.6,
+      "theta": 0.6,
+      "n": 3,
+      "kappa_multi_mean": 0.1973,
+      "kappa_single_mean": 0.1973,
+      "folding_gap_mean": 0.0,
+      "feasible_kappa1_rate": 0.0
+    },
+    {
+      "n_resources": 2,
+      "tier": 1.0,
+      "theta": 0.3,
+      "n": 3,
+      "kappa_multi_mean": 0.1834,
+      "kappa_single_mean": 0.1834,
+      "folding_gap_mean": 0.0,
+      "feasible_kappa1_rate": 0.0
+    },
+    {
+      "n_resources": 2,
+      "tier": 1.0,
+      "theta": 0.6,
+      "n": 3,
+      "kappa_multi_mean": 0.1973,
+      "kappa_single_mean": 0.1973,
+      "folding_gap_mean": 0.0,
+      "feasible_kappa1_rate": 0.0
+    },
+    {
+      "n_resources": 2,
+      "tier": 1.4,
+      "theta": 0.3,
+      "n": 3,
+      "kappa_multi_mean": 0.1834,
+      "kappa_single_mean": 0.1834,
+      "folding_gap_mean": 0.0,
+      "feasible_kappa1_rate": 0.0
+    },
+    {
+      "n_resources": 2,
+      "tier": 1.4,
+      "theta": 0.6,
+      "n": 3,
+      "kappa_multi_mean": 0.1973,
+      "kappa_single_mean": 0.1973,
+      "folding_gap_mean": 0.0,
+      "feasible_kappa1_rate": 0.0
+    },
+    {
+      "n_resources": 4,
+      "tier": 0.6,
+      "theta": 0.3,
+      "n": 3,
+      "kappa_multi_mean": 0.2205,
+      "kappa_single_mean": 0.2948,
+      "folding_gap_mean": 0.0743,
+      "feasible_kappa1_rate": 0.0
+    },
+    {
+      "n_resources": 4,
+      "tier": 0.6,
+      "theta": 0.6,
+      "n": 3,
+      "kappa_multi_mean": 0.2333,
+      "kappa_single_mean": 0.3195,
+      "folding_gap_mean": 0.0862,
+      "feasible_kappa1_rate": 0.0
+    },
+    {
+      "n_resources": 4,
+      "tier": 1.0,
+      "theta": 0.3,
+      "n": 3,
+      "kappa_multi_mean": 0.2205,
+      "kappa_single_mean": 0.2948,
+      "folding_gap_mean": 0.0743,
+      "feasible_kappa1_rate": 0.0
+    },
+    {
+      "n_resources": 4,
+      "tier": 1.0,
+      "theta": 0.6,
+      "n": 3,
+      "kappa_multi_mean": 0.2333,
+      "kappa_single_mean": 0.3195,
+      "folding_gap_mean": 0.0862,
+      "feasible_kappa1_rate": 0.0
+    },
+    {
+      "n_resources": 4,
+      "tier": 1.4,
+      "theta": 0.3,
+      "n": 3,
+      "kappa_multi_mean": 0.2205,
+      "kappa_single_mean": 0.2948,
+      "folding_gap_mean": 0.0743,
+      "feasible_kappa1_rate": 0.0
+    },
+    {
+      "n_resources": 4,
+      "tier": 1.4,
+      "theta": 0.6,
+      "n": 3,
+      "kappa_multi_mean": 0.2333,
+      "kappa_single_mean": 0.3195,
+      "folding_gap_mean": 0.0862,
+      "feasible_kappa1_rate": 0.0
+    },
+    {
+      "n_resources": 8,
+      "tier": 0.6,
+      "theta": 0.3,
+      "n": 3,
+      "kappa_multi_mean": 0.2948,
+      "kappa_single_mean": 0.3926,
+      "folding_gap_mean": 0.0978,
+      "feasible_kappa1_rate": 0.0
+    },
+    {
+      "n_resources": 8,
+      "tier": 0.6,
+      "theta": 0.6,
+      "n": 3,
+      "kappa_multi_mean": 0.2725,
+      "kappa_single_mean": 0.3994,
+      "folding_gap_mean": 0.1268,
+      "feasible_kappa1_rate": 0.0
+    },
+    {
+      "n_resources": 8,
+      "tier": 1.0,
+      "theta": 0.3,
+      "n": 3,
+      "kappa_multi_mean": 0.2948,
+      "kappa_single_mean": 0.3926,
+      "folding_gap_mean": 0.0978,
+      "feasible_kappa1_rate": 0.0
+    },
+    {
+      "n_resources": 8,
+      "tier": 1.0,
+      "theta": 0.6,
+      "n": 3,
+      "kappa_multi_mean": 0.2725,
+      "kappa_single_mean": 0.3994,
+      "folding_gap_mean": 0.1268,
+      "feasible_kappa1_rate": 0.0
+    },
+    {
+      "n_resources": 8,
+      "tier": 1.4,
+      "theta": 0.3,
+      "n": 3,
+      "kappa_multi_mean": 0.2948,
+      "kappa_single_mean": 0.4597,
+      "folding_gap_mean": 0.1649,
+      "feasible_kappa1_rate": 0.0
+    },
+    {
+      "n_resources": 8,
+      "tier": 1.4,
+      "theta": 0.6,
+      "n": 3,
+      "kappa_multi_mean": 0.2725,
+      "kappa_single_mean": 0.5168,
+      "folding_gap_mean": 0.2444,
+      "feasible_kappa1_rate": 0.0
+    }
+  ],
+  "rows": [
+    {
+      "theta": 0.3,
+      "instance": 0,
+      "n_resources": 2,
+      "tier": 0.6,
+      "n_eligible": 90,
+      "total_capacity": 2.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0
+      },
+      "kappa_multi": 0.2222,
+      "kappa_single_folded": 0.2222,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 1,
+      "n_resources": 2,
+      "tier": 0.6,
+      "n_eligible": 95,
+      "total_capacity": 2.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0
+      },
+      "kappa_multi": 0.1176,
+      "kappa_single_folded": 0.1176,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 2,
+      "n_resources": 2,
+      "tier": 0.6,
+      "n_eligible": 92,
+      "total_capacity": 2.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0
+      },
+      "kappa_multi": 0.2105,
+      "kappa_single_folded": 0.2105,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 0,
+      "n_resources": 2,
+      "tier": 0.6,
+      "n_eligible": 78,
+      "total_capacity": 2.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0
+      },
+      "kappa_multi": 0.2157,
+      "kappa_single_folded": 0.2157,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 1,
+      "n_resources": 2,
+      "tier": 0.6,
+      "n_eligible": 77,
+      "total_capacity": 2.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0
+      },
+      "kappa_multi": 0.141,
+      "kappa_single_folded": 0.141,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 2,
+      "n_resources": 2,
+      "tier": 0.6,
+      "n_eligible": 80,
+      "total_capacity": 2.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0
+      },
+      "kappa_multi": 0.2353,
+      "kappa_single_folded": 0.2353,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 0,
+      "n_resources": 2,
+      "tier": 1.0,
+      "n_eligible": 90,
+      "total_capacity": 2.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0
+      },
+      "kappa_multi": 0.2222,
+      "kappa_single_folded": 0.2222,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 1,
+      "n_resources": 2,
+      "tier": 1.0,
+      "n_eligible": 95,
+      "total_capacity": 2.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0
+      },
+      "kappa_multi": 0.1176,
+      "kappa_single_folded": 0.1176,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 2,
+      "n_resources": 2,
+      "tier": 1.0,
+      "n_eligible": 92,
+      "total_capacity": 2.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0
+      },
+      "kappa_multi": 0.2105,
+      "kappa_single_folded": 0.2105,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 0,
+      "n_resources": 2,
+      "tier": 1.0,
+      "n_eligible": 78,
+      "total_capacity": 2.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0
+      },
+      "kappa_multi": 0.2157,
+      "kappa_single_folded": 0.2157,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 1,
+      "n_resources": 2,
+      "tier": 1.0,
+      "n_eligible": 77,
+      "total_capacity": 2.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0
+      },
+      "kappa_multi": 0.141,
+      "kappa_single_folded": 0.141,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 2,
+      "n_resources": 2,
+      "tier": 1.0,
+      "n_eligible": 80,
+      "total_capacity": 2.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0
+      },
+      "kappa_multi": 0.2353,
+      "kappa_single_folded": 0.2353,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 0,
+      "n_resources": 2,
+      "tier": 1.4,
+      "n_eligible": 90,
+      "total_capacity": 2.8,
+      "caps": {
+        "r0": 1.4,
+        "r1": 1.4
+      },
+      "kappa_multi": 0.2222,
+      "kappa_single_folded": 0.2222,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 1,
+      "n_resources": 2,
+      "tier": 1.4,
+      "n_eligible": 95,
+      "total_capacity": 2.8,
+      "caps": {
+        "r0": 1.4,
+        "r1": 1.4
+      },
+      "kappa_multi": 0.1176,
+      "kappa_single_folded": 0.1176,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 2,
+      "n_resources": 2,
+      "tier": 1.4,
+      "n_eligible": 92,
+      "total_capacity": 2.8,
+      "caps": {
+        "r0": 1.4,
+        "r1": 1.4
+      },
+      "kappa_multi": 0.2105,
+      "kappa_single_folded": 0.2105,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 0,
+      "n_resources": 2,
+      "tier": 1.4,
+      "n_eligible": 78,
+      "total_capacity": 2.8,
+      "caps": {
+        "r0": 1.4,
+        "r1": 1.4
+      },
+      "kappa_multi": 0.2157,
+      "kappa_single_folded": 0.2157,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 1,
+      "n_resources": 2,
+      "tier": 1.4,
+      "n_eligible": 77,
+      "total_capacity": 2.8,
+      "caps": {
+        "r0": 1.4,
+        "r1": 1.4
+      },
+      "kappa_multi": 0.141,
+      "kappa_single_folded": 0.141,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 2,
+      "n_resources": 2,
+      "tier": 1.4,
+      "n_eligible": 80,
+      "total_capacity": 2.8,
+      "caps": {
+        "r0": 1.4,
+        "r1": 1.4
+      },
+      "kappa_multi": 0.2353,
+      "kappa_single_folded": 0.2353,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 0,
+      "n_resources": 4,
+      "tier": 0.6,
+      "n_eligible": 90,
+      "total_capacity": 4.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0
+      },
+      "kappa_multi": 0.3333,
+      "kappa_single_folded": 0.3333,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 1,
+      "n_resources": 4,
+      "tier": 0.6,
+      "n_eligible": 95,
+      "total_capacity": 4.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0
+      },
+      "kappa_multi": 0.1176,
+      "kappa_single_folded": 0.2353,
+      "folding_gap": 0.1176,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 2,
+      "n_resources": 4,
+      "tier": 0.6,
+      "n_eligible": 92,
+      "total_capacity": 4.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0
+      },
+      "kappa_multi": 0.2105,
+      "kappa_single_folded": 0.3158,
+      "folding_gap": 0.1053,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 0,
+      "n_resources": 4,
+      "tier": 0.6,
+      "n_eligible": 78,
+      "total_capacity": 4.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0
+      },
+      "kappa_multi": 0.3235,
+      "kappa_single_folded": 0.3235,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 1,
+      "n_resources": 4,
+      "tier": 0.6,
+      "n_eligible": 77,
+      "total_capacity": 4.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0
+      },
+      "kappa_multi": 0.141,
+      "kappa_single_folded": 0.2821,
+      "folding_gap": 0.141,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 2,
+      "n_resources": 4,
+      "tier": 0.6,
+      "n_eligible": 80,
+      "total_capacity": 4.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0
+      },
+      "kappa_multi": 0.2353,
+      "kappa_single_folded": 0.3529,
+      "folding_gap": 0.1176,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 0,
+      "n_resources": 4,
+      "tier": 1.0,
+      "n_eligible": 90,
+      "total_capacity": 4.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0
+      },
+      "kappa_multi": 0.3333,
+      "kappa_single_folded": 0.3333,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 1,
+      "n_resources": 4,
+      "tier": 1.0,
+      "n_eligible": 95,
+      "total_capacity": 4.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0
+      },
+      "kappa_multi": 0.1176,
+      "kappa_single_folded": 0.2353,
+      "folding_gap": 0.1176,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 2,
+      "n_resources": 4,
+      "tier": 1.0,
+      "n_eligible": 92,
+      "total_capacity": 4.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0
+      },
+      "kappa_multi": 0.2105,
+      "kappa_single_folded": 0.3158,
+      "folding_gap": 0.1053,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 0,
+      "n_resources": 4,
+      "tier": 1.0,
+      "n_eligible": 78,
+      "total_capacity": 4.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0
+      },
+      "kappa_multi": 0.3235,
+      "kappa_single_folded": 0.3235,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 1,
+      "n_resources": 4,
+      "tier": 1.0,
+      "n_eligible": 77,
+      "total_capacity": 4.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0
+      },
+      "kappa_multi": 0.141,
+      "kappa_single_folded": 0.2821,
+      "folding_gap": 0.141,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 2,
+      "n_resources": 4,
+      "tier": 1.0,
+      "n_eligible": 80,
+      "total_capacity": 4.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0
+      },
+      "kappa_multi": 0.2353,
+      "kappa_single_folded": 0.3529,
+      "folding_gap": 0.1176,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 0,
+      "n_resources": 4,
+      "tier": 1.4,
+      "n_eligible": 90,
+      "total_capacity": 5.6,
+      "caps": {
+        "r0": 1.4,
+        "r1": 1.4,
+        "r2": 1.4,
+        "r3": 1.4
+      },
+      "kappa_multi": 0.3333,
+      "kappa_single_folded": 0.3333,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 1,
+      "n_resources": 4,
+      "tier": 1.4,
+      "n_eligible": 95,
+      "total_capacity": 5.6,
+      "caps": {
+        "r0": 1.4,
+        "r1": 1.4,
+        "r2": 1.4,
+        "r3": 1.4
+      },
+      "kappa_multi": 0.1176,
+      "kappa_single_folded": 0.2353,
+      "folding_gap": 0.1176,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 2,
+      "n_resources": 4,
+      "tier": 1.4,
+      "n_eligible": 92,
+      "total_capacity": 5.6,
+      "caps": {
+        "r0": 1.4,
+        "r1": 1.4,
+        "r2": 1.4,
+        "r3": 1.4
+      },
+      "kappa_multi": 0.2105,
+      "kappa_single_folded": 0.3158,
+      "folding_gap": 0.1053,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 0,
+      "n_resources": 4,
+      "tier": 1.4,
+      "n_eligible": 78,
+      "total_capacity": 5.6,
+      "caps": {
+        "r0": 1.4,
+        "r1": 1.4,
+        "r2": 1.4,
+        "r3": 1.4
+      },
+      "kappa_multi": 0.3235,
+      "kappa_single_folded": 0.3235,
+      "folding_gap": 0.0,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 1,
+      "n_resources": 4,
+      "tier": 1.4,
+      "n_eligible": 77,
+      "total_capacity": 5.6,
+      "caps": {
+        "r0": 1.4,
+        "r1": 1.4,
+        "r2": 1.4,
+        "r3": 1.4
+      },
+      "kappa_multi": 0.141,
+      "kappa_single_folded": 0.2821,
+      "folding_gap": 0.141,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 2,
+      "n_resources": 4,
+      "tier": 1.4,
+      "n_eligible": 80,
+      "total_capacity": 5.6,
+      "caps": {
+        "r0": 1.4,
+        "r1": 1.4,
+        "r2": 1.4,
+        "r3": 1.4
+      },
+      "kappa_multi": 0.2353,
+      "kappa_single_folded": 0.3529,
+      "folding_gap": 0.1176,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 0,
+      "n_resources": 8,
+      "tier": 0.6,
+      "n_eligible": 90,
+      "total_capacity": 8.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0,
+        "r4": 1.0,
+        "r5": 1.0,
+        "r6": 1.0,
+        "r7": 1.0
+      },
+      "kappa_multi": 0.3333,
+      "kappa_single_folded": 0.4444,
+      "folding_gap": 0.1111,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 1,
+      "n_resources": 8,
+      "tier": 0.6,
+      "n_eligible": 95,
+      "total_capacity": 8.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0,
+        "r4": 1.0,
+        "r5": 1.0,
+        "r6": 1.0,
+        "r7": 1.0
+      },
+      "kappa_multi": 0.2353,
+      "kappa_single_folded": 0.3333,
+      "folding_gap": 0.098,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 2,
+      "n_resources": 8,
+      "tier": 0.6,
+      "n_eligible": 92,
+      "total_capacity": 8.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0,
+        "r4": 1.0,
+        "r5": 1.0,
+        "r6": 1.0,
+        "r7": 1.0
+      },
+      "kappa_multi": 0.3158,
+      "kappa_single_folded": 0.4,
+      "folding_gap": 0.0842,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 0,
+      "n_resources": 8,
+      "tier": 0.6,
+      "n_eligible": 78,
+      "total_capacity": 8.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0,
+        "r4": 1.0,
+        "r5": 1.0,
+        "r6": 1.0,
+        "r7": 1.0
+      },
+      "kappa_multi": 0.3235,
+      "kappa_single_folded": 0.4314,
+      "folding_gap": 0.1078,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 1,
+      "n_resources": 8,
+      "tier": 0.6,
+      "n_eligible": 77,
+      "total_capacity": 8.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0,
+        "r4": 1.0,
+        "r5": 1.0,
+        "r6": 1.0,
+        "r7": 1.0
+      },
+      "kappa_multi": 0.141,
+      "kappa_single_folded": 0.3667,
+      "folding_gap": 0.2256,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 2,
+      "n_resources": 8,
+      "tier": 0.6,
+      "n_eligible": 80,
+      "total_capacity": 8.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0,
+        "r4": 1.0,
+        "r5": 1.0,
+        "r6": 1.0,
+        "r7": 1.0
+      },
+      "kappa_multi": 0.3529,
+      "kappa_single_folded": 0.4,
+      "folding_gap": 0.0471,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 0,
+      "n_resources": 8,
+      "tier": 1.0,
+      "n_eligible": 90,
+      "total_capacity": 8.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0,
+        "r4": 1.0,
+        "r5": 1.0,
+        "r6": 1.0,
+        "r7": 1.0
+      },
+      "kappa_multi": 0.3333,
+      "kappa_single_folded": 0.4444,
+      "folding_gap": 0.1111,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 1,
+      "n_resources": 8,
+      "tier": 1.0,
+      "n_eligible": 95,
+      "total_capacity": 8.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0,
+        "r4": 1.0,
+        "r5": 1.0,
+        "r6": 1.0,
+        "r7": 1.0
+      },
+      "kappa_multi": 0.2353,
+      "kappa_single_folded": 0.3333,
+      "folding_gap": 0.098,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 2,
+      "n_resources": 8,
+      "tier": 1.0,
+      "n_eligible": 92,
+      "total_capacity": 8.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0,
+        "r4": 1.0,
+        "r5": 1.0,
+        "r6": 1.0,
+        "r7": 1.0
+      },
+      "kappa_multi": 0.3158,
+      "kappa_single_folded": 0.4,
+      "folding_gap": 0.0842,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 0,
+      "n_resources": 8,
+      "tier": 1.0,
+      "n_eligible": 78,
+      "total_capacity": 8.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0,
+        "r4": 1.0,
+        "r5": 1.0,
+        "r6": 1.0,
+        "r7": 1.0
+      },
+      "kappa_multi": 0.3235,
+      "kappa_single_folded": 0.4314,
+      "folding_gap": 0.1078,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 1,
+      "n_resources": 8,
+      "tier": 1.0,
+      "n_eligible": 77,
+      "total_capacity": 8.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0,
+        "r4": 1.0,
+        "r5": 1.0,
+        "r6": 1.0,
+        "r7": 1.0
+      },
+      "kappa_multi": 0.141,
+      "kappa_single_folded": 0.3667,
+      "folding_gap": 0.2256,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 2,
+      "n_resources": 8,
+      "tier": 1.0,
+      "n_eligible": 80,
+      "total_capacity": 8.0,
+      "caps": {
+        "r0": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0,
+        "r4": 1.0,
+        "r5": 1.0,
+        "r6": 1.0,
+        "r7": 1.0
+      },
+      "kappa_multi": 0.3529,
+      "kappa_single_folded": 0.4,
+      "folding_gap": 0.0471,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 0,
+      "n_resources": 8,
+      "tier": 1.4,
+      "n_eligible": 90,
+      "total_capacity": 11.2,
+      "caps": {
+        "r0": 1.4,
+        "r1": 1.4,
+        "r2": 1.4,
+        "r3": 1.4,
+        "r4": 1.4,
+        "r5": 1.4,
+        "r6": 1.4,
+        "r7": 1.4
+      },
+      "kappa_multi": 0.3333,
+      "kappa_single_folded": 0.5,
+      "folding_gap": 0.1667,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 1,
+      "n_resources": 8,
+      "tier": 1.4,
+      "n_eligible": 95,
+      "total_capacity": 11.2,
+      "caps": {
+        "r0": 1.4,
+        "r1": 1.4,
+        "r2": 1.4,
+        "r3": 1.4,
+        "r4": 1.4,
+        "r5": 1.4,
+        "r6": 1.4,
+        "r7": 1.4
+      },
+      "kappa_multi": 0.2353,
+      "kappa_single_folded": 0.3529,
+      "folding_gap": 0.1176,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.3,
+      "instance": 2,
+      "n_resources": 8,
+      "tier": 1.4,
+      "n_eligible": 92,
+      "total_capacity": 11.2,
+      "caps": {
+        "r0": 1.4,
+        "r1": 1.4,
+        "r2": 1.4,
+        "r3": 1.4,
+        "r4": 1.4,
+        "r5": 1.4,
+        "r6": 1.4,
+        "r7": 1.4
+      },
+      "kappa_multi": 0.3158,
+      "kappa_single_folded": 0.5263,
+      "folding_gap": 0.2105,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 0,
+      "n_resources": 8,
+      "tier": 1.4,
+      "n_eligible": 78,
+      "total_capacity": 11.2,
+      "caps": {
+        "r0": 1.4,
+        "r1": 1.4,
+        "r2": 1.4,
+        "r3": 1.4,
+        "r4": 1.4,
+        "r5": 1.4,
+        "r6": 1.4,
+        "r7": 1.4
+      },
+      "kappa_multi": 0.3235,
+      "kappa_single_folded": 0.5392,
+      "folding_gap": 0.2157,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 1,
+      "n_resources": 8,
+      "tier": 1.4,
+      "n_eligible": 77,
+      "total_capacity": 11.2,
+      "caps": {
+        "r0": 1.4,
+        "r1": 1.4,
+        "r2": 1.4,
+        "r3": 1.4,
+        "r4": 1.4,
+        "r5": 1.4,
+        "r6": 1.4,
+        "r7": 1.4
+      },
+      "kappa_multi": 0.141,
+      "kappa_single_folded": 0.4231,
+      "folding_gap": 0.2821,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "theta": 0.6,
+      "instance": 2,
+      "n_resources": 8,
+      "tier": 1.4,
+      "n_eligible": 80,
+      "total_capacity": 11.2,
+      "caps": {
+        "r0": 1.4,
+        "r1": 1.4,
+        "r2": 1.4,
+        "r3": 1.4,
+        "r4": 1.4,
+        "r5": 1.4,
+        "r6": 1.4,
+        "r7": 1.4
+      },
+      "kappa_multi": 0.3529,
+      "kappa_single_folded": 0.5882,
+      "folding_gap": 0.2353,
+      "feasible_kappa1_multi": false,
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    }
+  ]
+}
