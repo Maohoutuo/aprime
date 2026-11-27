@@ -121,8 +121,36 @@ $\theta$ & $\kappa$ & 配额可行率 & 覆盖 \Aprime{} & 覆盖 GQC & 覆盖 Q
   \item \textbf{可行率由预算档位决定、与规模弱相关}：tier $<1$ 时 $\kappa=1$ 硬配额不可行（可行率 0），tier $\ge1$ 时可行率 1；规模 60 到 480 不改变边界。
   \item \textbf{$\kappa_{\mathrm{eff}}$ 随预算档位近线性}（0.5$\to$0.54、0.8$\to$0.82、1.0$\to$1.0），随规模略升，验证命题~\ref{prop:kappa} 在真实大规模上的精确性与单调性。
   \item \textbf{GQC floor\_ok 恒为 1.0，但 gqc\_kappa\_eff 被压到 tier 附近}：\texttt{floor\_ok=True} 是“$\kappa$ 被压到 $\kappa_{\mathrm{eff}}$”后的空真/真可行，不是算法兑现 $\kappa=1$ 承诺——再次印证“定义层不可行 $\ne$ 算法失败”。
-  \item \textbf{大规模诊断仍毫秒级}：480 人单格诊断均值 0.12 s、最大 0.22 s，全部走 MILP 后端，命题~\ref{prop:partition} 闭式 + MILP 证书在数百人规模可落地。
+  \item \textbf{数百人规模下诊断仍毫秒级}：480 人单格诊断均值 0.12 s、最大 0.22 s，全部走 MILP 后端，命题~\ref{prop:partition} 闭式 + MILP 证书在数百人规模可落地。\textbf{该结论不外推到更大规模}——下一小节显示 5000 人时诊断已升至秒级（$8.8$~s），两者规模区间不同，必须分开陈述。
 \end{enumerate}
+
+\subsection{规模压力实验（合成，至 5000 人）}
+
+P5 的真实轨迹规模止于 480 人。为进一步看耗时趋势，\texttt{results/scale\_stress.\{json,md\}} 做了一组合成密度压力测试：$n\in\{1000,2000,5000\}$，$\theta=0.3$，预算档位 $=1.0\times$（满足 $\kappa=1$ 下界的最低成本），每规模 3 个实例。
+
+\textbf{这组实验的边界必须先声明}：参与者是 \texttt{source=synthetic} 按网格密度放大出来的合成个体（$\theta$ 固定、单一预算档位），\textbf{不是真实人群}，不能用来外推任何真实城市的可行率；真实规模结论仍以 P5 的 480 人 T-Drive 为准。本组只回答「耗时与内存随规模怎么长」。为控制构建成本，候选生成用 $\lambda\in\{1.0,0.0\}$、单随机起点（主实验为 $5\times4$ 组合），故候选数偏少，但不影响耗时趋势的读法。
+
+\begin{center}
+\begin{tabular}{rrrrrrrrl}
+\toprule
+参与者 & 候选数 & 合法人 & 构建(s) & 诊断(s) & 证书(s) & GQC(s) & 峰值内存(MB) & 后端 \\
+\midrule
+1000 & 2996 & 2919 & 80.4 & 0.90 & 0.43 & 0.49 & 172.6 & MILP \\
+2000 & 5988 & 5838 & 164.8 & 1.44 & 1.43 & 1.00 & 467.6 & MILP \\
+5000 & 14980 & 14596 & 467.5 & 8.77 & 8.81 & 2.65 & 2208.9 & MILP \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+三条结论，其中第一条是负面且必须如实写的：
+
+\begin{enumerate}
+  \item \textbf{诊断不再是毫秒级}：$1000\to2000\to5000$ 人的诊断均值 $0.90\to1.44\to8.77$~s，后一段规模涨 $2.5\times$ 而耗时涨 $6.1\times$，约 $O(n^{1.9})$。因此本文不宣称「全部毫秒级」；P5 的 480 人（均值 $0.12$~s）与本节 5000 人（$8.8$~s）必须分开陈述，两者的规模区间不同。
+  \item \textbf{瓶颈在候选构建而非诊断}：构建 $80.4\to164.8\to467.5$~s，比「诊断 $+$ 证书 $+$ GQC」之和还多一个量级。即端到端成本由路径搜索主导，大规模部署的优化对象是候选生成，不是可行性后端。这一点若不报告，读者会误以为诊断是瓶颈。
+  \item \textbf{内存线性偏超线性}：峰值 $172.6\to467.6\to2208.9$ MB，5000 人约 $2.2$~GB（Python \texttt{tracemalloc} 层，不含解释器常驻）。
+\end{enumerate}
+
+\paragraph{为什么所有格子都可行。}本节固定档位 $1.0$，预算恰好等于满足 $\kappa=1$ 下界的最低成本，故 \texttt{quota\_feasible} 与 \texttt{floor\_ok} 全为真——这在意料之中，且刻意如此：本节要测的是耗时趋势，不是不可行边界。不可行边界由 P5 与 Porto 的档位扫描覆盖。因此\textbf{不能}把这里的「可行率 1.00」当作规模越大越可行的证据。
 
 \subsection{跨数据集验证：GeoLife 与 Porto}
 
