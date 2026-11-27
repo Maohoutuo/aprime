@@ -2,13 +2,13 @@
 [AUTHOR_ZH] 【姓名】
 [AFFIL_ZH] （湖南工商大学【学院】，湖南 长沙 410205）
 [EMAIL_ZH] E-mail：【邮箱】
-[ABSTRACT_ZH] 移动众感平台需要在有限预算内，从参与者及其候选路线中选择子集，以扩大空间覆盖并保障个体参与意愿。已有方法常把满意度作为软目标，可能选出低于个人阈值的路线；按“能力份额”分配名额又会挤出候选路线较少者。本文建立带个性化满意度硬约束、每人至多一条路线和全局步数预算的路线级集合覆盖模型，提出由边际覆盖密度贪心和只改进局部搜索组成的A′，并设计按合法参与者人数份额分配名额的GQC。理论分析表明，满意度阈值只收缩可行域而不改变覆盖函数，A′在基数预算和步数预算下分别保持1/2与1/2(1−1/e)保证；同时给出“人人仍有路线”和“可行域为空”的闭式阈值。基于T-Drive参数标定的合成参与者实验显示，A′相对整数规划最优解的最小比值为0.945；阈值由0升至0.9时，覆盖率仅下降3.9个百分点，可行率由1.000降至0.639。600组配对实验中，GQC以平均0.218个覆盖格的代价，将配额偏差和排除差分别降低0.042与0.040。结果表明，个性化的主要代价在参与资格而非近似保证，人数配额可用较小覆盖损失缓解结构性挤出。本文同时报告能力并列与合成数据等适用边界。
+[ABSTRACT_ZH] 移动众感平台需要在有限预算内，从参与者及其候选路线中选择子集，以扩大空间覆盖并保障个体参与意愿。已有方法常把满意度作为软目标，可能选出低于个人阈值的路线；按“能力份额”分配名额又会挤出候选路线较少者。本文建立带个性化满意度硬约束、每人至多一条路线和全局步数预算的路线级集合覆盖模型，提出由边际覆盖密度贪心和只改进局部搜索组成的A′，并设计按合法参与者人数份额分配名额的GQC。理论分析表明，满意度阈值只收缩可行域而不改变覆盖函数，A′在基数预算和步数预算下分别保持1/2与1/2(1−1/e)保证；同时给出“人人仍有路线”和“可行域为空”的闭式阈值。基于T-Drive参数标定的合成参与者实验显示，A′相对整数规划最优解的最小比值为0.945；阈值由0升至0.9时，覆盖率仅下降3.9个百分点，可行率由1.000降至0.639。600组配对实验中，GQC以平均0.218个覆盖格的代价，将配额偏差和排除差分别降低0.042与0.040。进一步的候选生成实验表明，真实LLM在覆盖型指令下的命中率和A′/OPT分别为0.329和0.919，覆盖贪心为0.383和0.941；在候选污染下，三个模型均未表现出额外的净吸收。结果表明，个性化的主要代价在参与资格而非近似保证，人数配额可用较小覆盖损失缓解结构性挤出，LLM更适合作为受约束的候选生成器而非决策器。本文同时报告能力并列、合成参与者和候选生成器质量等适用边界。
 [KEYWORDS_ZH] 移动众感；个性化满意度；路线选择；次模覆盖；配额一致性；公平任务分配
 [TITLE_EN] Fair Route Selection for Mobile Crowdsensing under Hard Personalized Satisfaction Constraints
 [AUTHOR_EN] 【NAME】
 [AFFIL_EN] (【School】, Hunan University of Technology and Business, Changsha 410205, China)
 [EMAIL_EN] E-mail: 【E-mail】
-[ABSTRACT_EN] Mobile crowdsensing platforms must select participants and their routes under a limited budget while preserving spatial coverage and individual willingness to participate. Most existing methods treat satisfaction as a soft objective, so a selected route may fall below a participant-specific acceptance threshold. Moreover, capability-proportional quotas may systematically exclude participants who have only a few feasible routes. This paper formulates route-level maximum coverage with hard personalized satisfaction constraints, a global travel-step budget, and a partition constraint that allows at most one route per participant. A base algorithm, A′, combines marginal-coverage-density greedy selection with improvement-only local search. A group quota consistency algorithm, GQC, is further developed to allocate slots according to the population shares of feasible participants rather than their capability shares. The analysis shows that a satisfaction threshold shrinks only the feasible domain and does not enter the coverage function. Consequently, A′ retains constant guarantees of 1/2 under a cardinality budget and 1/2(1−1/e) under a travel-step budget. Two closed-form thresholds characterize when every participant still has at least one feasible route and when the feasible domain becomes empty. Experiments with synthetic participants calibrated using T-Drive grid and speed parameters show that the minimum A′/ILP ratio is 0.945. Raising the threshold from 0 to 0.9 reduces normalized coverage by only 3.9 percentage points but decreases the feasible-participant rate from 1.000 to 0.639. Across 600 paired trials, GQC reduces the quota gap and exclusion gap by 0.042 and 0.040, respectively, at an average cost of 0.218 covered cells. These results indicate that personalization mainly changes participation eligibility rather than the approximation guarantee, while population-proportional quotas mitigate structural exclusion with a small coverage loss. Limitations concerning capability ties, synthetic participants, and data availability are explicitly reported.
+[ABSTRACT_EN] Mobile crowdsensing platforms must select participants and routes under a limited budget while preserving spatial coverage and individual willingness to participate. Existing methods often treat satisfaction as a soft objective, allowing routes below a participant-specific threshold, while capability-proportional quotas can reduce the representation of participants with fewer feasible routes. We formulate route-level maximum coverage with hard personalized satisfaction constraints, at most one route per participant, and a global travel-step budget. We propose A′, which combines marginal-coverage-density greedy selection with improvement-only local search, and GQC, which allocates slots according to the population shares of feasible participants. The analysis shows that the satisfaction threshold shrinks the feasible domain without changing the coverage function; A′ therefore retains guarantees of 1/2 under a cardinality budget and 1/2(1−1/e) under a travel-step budget. Closed-form thresholds characterize when every eligible participant has a feasible route and when the feasible domain becomes empty. In experiments with synthetic participants calibrated using T-Drive grid and speed parameters, the minimum A′/ILP ratio is 0.945. Raising the threshold from 0 to 0.9 reduces normalized coverage by 3.9 percentage points and the feasible-participant rate from 1.000 to 0.639. Across 600 paired trials, GQC reduces the quota gap and exclusion gap by 0.042 and 0.040, respectively, at an average cost of 0.218 covered cells. In a separate candidate-generation experiment, the real LLM achieves a hit rate of 0.329 and an A′/OPT ratio of 0.919 under coverage-oriented prompts, compared with 0.383 and 0.941 for coverage-based selection; the three tested models show no additional net uptake under candidate pollution. These findings locate the main cost of personalization in participation eligibility rather than the approximation guarantee, and show that population-proportional quotas can mitigate structural exclusion with a small coverage cost. The results are bounded by synthetic participants, capability ties, and the quality of the candidate generator.
 [KEYWORDS_EN] mobile crowdsensing; personalized satisfaction; route selection; submodular coverage; quota consistency; fair task allocation
 [AUTHOR_NOTE] 作者简介：【姓名】，湖南工商大学【学院】【专业】硕士生，主要研究方向为移动众感、组合优化与公平任务分配。E-mail：【邮箱】。
 
@@ -18,9 +18,14 @@
 
 现有参与者招募研究分别关注多任务协同、信息量最大化、动态到达、一般效用与成本以及稀疏感知[5-9]；激励机制则从预算、信誉和隐私等角度提高参与意愿[10-17]。这些工作为任务分配提供了基础，但对本文场景仍有两个缺口。第一，满意度通常作为目标函数中的奖励或惩罚，而不是不可违反的约束。如果算法以少量满意度损失换取覆盖，它可能把参与者不愿执行的路线写入最终方案。第二，部分公平规则按候选数、能力值或预期贡献分配名额。这种“能者多占”的口径在资源效率上有合理性，却不等价于“按人数份额分配”的代表性公平。
 
-本文围绕一个较小而具体的问题展开：在每人至多执行一条路线、每条路线必须达到个体满意度阈值且总步数受限时，怎样兼顾空间覆盖和参与名额的配额一致性？本文完成三项工作。其一，把个性化满意度写成硬约束，建立路线级集合覆盖模型，并给出可行域的两个闭式阈值。其二，提出基础算法A′和分组配额一致算法GQC；前者负责覆盖效率，后者按合法池中的人数份额保留名额。其三，在同一实例上采用配对实验，分别报告覆盖、满意度、可行率和公平指标，并明确区分算法代价、硬约束代价与度量失效。
+本文研究在每人至多执行一条路线、每条路线必须达到个体满意度阈值且总步数受限时，如何兼顾空间覆盖和参与名额的配额一致性。本文的贡献包括：
 
-本文不把文件名中的“tdrive”误写为真实参与者实验。现阶段T-Drive只用于标定栅格、速度与时槽参数，参与者偏好与候选路线仍由合成过程产生。该边界贯穿实验和结论。
+1. 建立将个性化满意度作为硬约束的路线级集合覆盖模型，并给出保证所有候选参与者至少保留一条路线、以及可行域变为空集的闭式阈值。
+2. 提出基础算法A′和分组配额一致算法GQC。A′以边际覆盖密度进行贪心选择，并仅接受严格提高覆盖的局部改进；GQC进一步按合法参与者的人数份额约束组名额。
+3. 分析个性化阈值与近似保证、参与资格及公平名额之间的关系。理论上，阈值筛选不改变覆盖函数，A′在基数与步数预算下分别保持1/2和1/2(1−1/e)保证；实验上，在T-Drive参数标定的合成参与者中，A′/ILP的最小比值为0.945，GQC以平均0.218个覆盖格的代价降低配额偏差和排除差。
+4. 评估受约束的候选生成器。T-Drive与GeoLife上的多模型实验显示，LLM候选菜单污染没有带来相对于基线的额外净吸收；覆盖型指令下的实测命中率为0.329，仍低于覆盖贪心的0.383。
+
+本文所称“T-Drive实验”指使用T-Drive标定栅格、速度和时槽参数，参与者偏好及主实验候选路线由合成过程生成；LLM实验则在编号候选菜单上选择，不自由生成带地理属性的路线。两类实验的证据范围分别报告，不据此声称真实人群偏好已得到验证。
 
 # 2 相关工作
 
@@ -132,7 +137,7 @@ GQC首先运行无配额贪心得到自然入选规模k_0，再按合法人数�
 
 主实验采用40名合成参与者、每人最多8条候选路线、small网格和140步预算，扫描θ=0.0,0.1,…,0.9以及偏好同质性φ∈{0,0.95}，每个配置运行30个随机种子。medium网格用210步预算做尺度对照。所有方法在同一实例和同一随机种子上配对；小实例另用整数线性规划求OPT。
 
-T-Drive在这里提供网格、速度与时槽标定常量，参与者与偏好并非从真实出租车司机轨迹直接恢复。因此本文把结果称为“T-Drive标定的合成参与者实验”，不作真实人群外推。候选实验也没有调用真实大模型；算法比较只验证候选池与选择器之间的机制。
+本文进一步评估候选生成器质量和污染鲁棒性。仿真结果用于检查候选池质量与选择效果之间的关系；真实LLM实验使用DeepSeek-V4-Flash、Qwen3.8-27B和DeepSeek-V3.2在T-Drive及GeoLife设置下选择编号候选菜单。
 
 评价指标包括覆盖/预算、合法参与者比例feasible_rate、入选路线平均满意度PSS、A′/OPT、gqc_gap、cfi_gap、exclusion_gap以及θ违规数。所有置信区间均基于同一实例上的配对差值。
 
@@ -181,6 +186,38 @@ medium网格的600组配对实验中，GQC相对A′的覆盖变化为-0.422格�
 
 预算扫描表明，B=40、80、140、210时，gqc_gap改善约为-0.046、-0.043、-0.042、-0.042，公平收益较早进入平台；覆盖绝对代价约为0.26、0.44、0.22、0.21格，并不随预算单调变化。把配额松弛量从0改为2后，覆盖代价降到约0.023格，但gqc_gap改善也缩小到-0.002。因此slack是明确的公平—覆盖旋钮，默认取0体现的是规范选择，而不是唯一的工程最优点。
 
+## 5.5 候选生成器质量与污染鲁棒性
+
+本节检验式(3)中候选池 E(θ) 的构造质量如何影响选择效果。仿真部分使用可控生成器，真实部分使用三个LLM在编号菜单上做选择；两条证据线口径不同，分别报告。
+
+[TABLECAP] 表5 候选生成器与A′的配对结果（T-Drive small，30种子，|C_u|=3，全池k=12）
+
+| 生成器 | 命中率 | A′/OPT |
+|---|---:|---:|
+| 全池（上界参照） | 1.000 | 0.989 |
+| 覆盖贪心 | 0.383 | 0.941 |
+| LLM（覆盖型指令） | 0.329 | 0.919 |
+| 随机 | 0.289 | 0.924 |
+| 满意度贪心 | 0.263 | 0.896 |
+| LLM（多样性指令） | 0.240 | 0.910 |
+
+命中率定义为整数规划最优解选中的参与者中，其最优路线落入候选池的比例。覆盖型指令相对多样性指令把命中率由0.240提升到0.329，两个95%置信区间[0.211,0.267]与[0.291,0.366]不重叠；指令与度量对齐是实测LLM性能的前提。覆盖型指令的命中率仍低于覆盖贪心的0.383，其A′/OPT为0.919，同样低于0.941。值得注意的是，随机候选的命中率0.289低于LLM，A′/OPT却为0.924，略高于LLM的0.919：命中率统计的是最优路线是否入池，而非入选路线能带来多少覆盖，因此它是候选质量的必要而非充分统计量。本文据此以A′/OPT而非命中率作为候选池质量的主判据。
+
+[TABLECAP] 表6 候选污染下的A′/OPT（T-Drive small，10种子，三模型）
+
+| 污染 | 替换比例 | V4-Flash | Qwen3.8-27B | V3.2 | 覆盖贪心 | 随机基线净吸收 |
+|---|---:|---:|---:|---:|---:|---:|
+| 随机 | 0.50 | 0.933 | 0.919 | 0.922 | 0.931 | 0.537 |
+| 随机 | 0.75 | 0.922 | 0.920 | 0.919 | 0.923 | 0.537 |
+| 对抗 | 0.50 | 0.887 | 0.880 | 0.870 | 0.895 | 0.565 |
+| 对抗 | 0.75 | 0.829 | 0.828 | 0.817 | 0.829 | 0.385 |
+
+净吸收定义为选中诱饵比例减去被迫选择比例，用于分离"被诱导"与"好候选不足"。三个模型的净吸收在0.000—0.027之间，与覆盖贪心的差不超过0.025；随机基线的净吸收为0.385—0.565。污染主要通过压缩可行候选数量起作用：对抗污染在0.75时被迫率达0.472，四个方法同步下降。
+
+GeoLife真实轨迹上重复同一实验：覆盖型指令的A′/OPT为0.878—0.881，三个模型极差0.003，与覆盖贪心的0.890相差0.009—0.012；净吸收为0.000—0.027。趋势与T-Drive一致，绝对值整体下移约4—6个百分点，原因是GeoLife出行段较短、候选池更稀。GeoLife需保留候选不少于4条的参与者，N=60中约半数被丢弃，保留者多为行程较长者，这是本节结论的选择性偏差来源。
+
+一条必须记录的边界：V3.2在污染菜单上的补足率为11.9%，约八分之一的选择槽位来自满意度降序补齐而非模型判断，其绝对值应按此比例打折解读；在全池菜单上补足率降到5/314。
+
 # 6 讨论
 
 ## 6.1 结果能说明什么
@@ -189,13 +226,13 @@ medium网格的600组配对实验中，GQC相对A′的覆盖变化为-0.422格�
 
 ## 6.2 不能过度解释的部分
 
-一是数据外部有效性。早期移动终端感知综述已指出传感器异质性、能耗和隐私是落地约束[36]；本文主实验参与者仍是合成的，T-Drive仅用于参数标定，真实轨迹接入、真实偏好调查和跨城市复核尚未完成。二是公平度量的稳定性。能力并列率高时，中位数切分会失效，必须报告并列率和非空组数。三是理论界的解释力。1/2与(1/2)(1−1/e)是最坏情形保证，不能用来预测具体θ下的曲线斜率。四是候选生成器。本文没有真实LLM调用，不应把候选池消融写成大模型性能结论。
+一是数据外部有效性。早期移动终端感知综述已指出传感器异质性、能耗和隐私是落地约束[36]；本文主实验参与者仍是合成的，T-Drive仅用于参数标定，真实轨迹接入、真实偏好调查和跨城市复核尚未完成。二是公平度量的稳定性。能力并列率高时，中位数切分会失效，必须报告并列率和非空组数。三是理论界的解释力。1/2与(1/2)(1−1/e)是最坏情形保证，不能用来预测具体θ下的曲线斜率。四是候选生成器的定位。真实LLM实验在编号菜单上做选择而非自由生成，模型只承担选择；覆盖型指令下命中率0.329低于覆盖贪心的0.383，说明LLM作为受约束的候选生成器能保留理论保证，但其质量尚不足以超越平凡的覆盖规则。GeoLife设置需过滤候选不足4条的参与者，约半数被丢弃，保留者偏行程较长，应作为选择性偏差报告。
 
 这些限制并不否定现有结果，而是限定其适用范围：本文验证了“硬阈值筛选—次模选择—人数配额”这一机制在受控实例中的自洽性；对真实人群的结论仍需真实时间戳、偏好与任务数据支持。
 
 # 7 结论
 
-本文研究个性化满意度硬约束下的移动众感路线选择。A′把满意度阈值放在候选筛选层，在基数预算和步数预算下分别保持1/2与(1/2)(1−1/e)的常数保证；GQC在相同排序信号上加入按合法人数份额计算的组配额。实验表明，θ升高时覆盖下降温和，参与资格下降明显；GQC能够以平均0.218格的覆盖代价降低配额偏差与排除差。由此得到的核心认识是：个性化的主要代价在可行域，公平机制的关键在名额口径。后续工作将接入真实轨迹与偏好数据，研究配额约束下更紧的近似界，并在能力并列严重的实例上发展不依赖离散分桶的表示度量。
+本文研究个性化满意度硬约束下的移动众感路线选择。A′把满意度阈值放在候选筛选层，在基数预算和步数预算下分别保持1/2与(1/2)(1−1/e)的常数保证；GQC在相同排序信号上加入按合法人数份额计算的组配额。实验表明，θ升高时覆盖下降温和，参与资格下降明显；GQC能够以平均0.218格的覆盖代价降低配额偏差与排除差。在候选生成层面，三个模型的实测结果支持把LLM限定为受约束的候选生成器：覆盖型指令把命中率由0.240提升到0.329，但仍低于覆盖贪心的0.383；污染下三个模型的净吸收均不超过0.027，退化与覆盖贪心同步。由此得到的核心认识是：个性化的主要代价在可行域，公平机制的关键在名额口径，LLM更适合产出菜单外的语义信息，而非在已标注数值上排序。后续工作将研究配额约束下更紧的近似界，在能力并列严重的实例上发展不依赖离散分桶的表示度量，并探索接入真实轨迹与偏好数据。
 
 # 参考文献
 

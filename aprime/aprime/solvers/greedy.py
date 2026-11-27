@@ -103,7 +103,7 @@ def local_search(problem: SelectionProblem, sel: Sequence[Candidate],
         for i, old in enumerate(cur):
             rest = [c for j, c in enumerate(cur) if j != i]
             for new in elems:
-                if new in cur or new.wid in {c.wid for c in rest}:
+                if any(new is c for c in cur) or new.wid in {c.wid for c in rest}:
                     continue
                 trial = rest + [new]
                 if not problem.feasible(trial):

@@ -211,6 +211,46 @@ def test_extra_payload_is_forwarded(mock_server, tmp_path, monkeypatch):
     assert _Handler.last_payload.get("enable_thinking") is False
 
 
+def test_parse_failure_retries_then_succeeds(mock_server, tmp_path, monkeypatch):
+    """解析失败时应重试（最多 2 次额外尝试），成功则返回 ok 并记录 attempts。"""
+    monkeypatch.setenv("MOCK_KEY", "sk-test")
+    sel = MenuSelector(_cfg(mock_server, str(tmp_path / "c")))
+    m = _menu()
+    states = {"n": 0}
+    orig_post = sel._post
+
+    def flaky(prompt):
+        states["n"] += 1
+        if states["n"] < 3:
+            return {"choices": [{"message": {"content": "bad reply"}}],
+                    "usage": {"prompt_tokens": 1, "completion_tokens": 1}}
+        return orig_post(prompt)
+
+    sel._post = flaky
+    r = sel.select("w0", m, 2, theta=0.0)
+    assert r.ok is True
+    assert r.attempts == 3, f"应重试至第 3 次成功，实际 attempts={r.attempts}"
+    assert states["n"] == 3, f"应发 3 次请求，实际 {states['n']}"
+    sel.close()
+
+
+def test_parse_failure_exhausts_retries(mock_server, tmp_path, monkeypatch):
+    """所有重试都返回不可解析内容时，最终返回 ok=False 并累计一次失败。"""
+    monkeypatch.setenv("MOCK_KEY", "sk-test")
+    sel = MenuSelector(_cfg(mock_server, str(tmp_path / "c")))
+    m = _menu()
+
+    def always_bad(prompt):
+        return {"choices": [{"message": {"content": "bad reply"}}],
+                "usage": {"prompt_tokens": 1, "completion_tokens": 1}}
+
+    sel._post = always_bad
+    r = sel.select("w0", m, 2, theta=0.0)
+    assert r.ok is False
+    assert r.attempts == 3, f"应用尽全部 3 次尝试，实际 attempts={r.attempts}"
+    sel.close()
+
+
 def test_env_file_fallback(tmp_path, monkeypatch):
     """环境变量缺失时应能从 .env 兜底读取。"""
     monkeypatch.delenv("MOCK_KEY", raising=False)

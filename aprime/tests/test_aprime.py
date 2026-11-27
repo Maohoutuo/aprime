@@ -201,6 +201,59 @@ def test_groups_bucket_by_eligible_route_count():
     assert len(g) == 12, "合法池内应覆盖全部 12 人"
 
 
+def test_capability_groups_n_groups_labels_and_shares():
+    """n_groups=2/3/4 必须分出相应档数、各档份额和为 1、标签按能力低→高排序。"""
+    from aprime.groups import capability_groups, group_order, group_shares, labels_for
+
+    p = _gqc_fixture()
+    for ng in (2, 3, 4):
+        g = capability_groups(p, scheme="quantile", n_groups=ng)
+        labels = labels_for(ng)
+        assert set(g.values()) <= set(labels)
+        assert group_order(g) == tuple(l for l in labels if l in set(g.values()))
+        shares = group_shares(g)
+        assert abs(sum(shares.values()) - 1.0) < 1e-12
+        assert set(shares) == set(g.values())
+
+
+def test_capability_groups_value_only_supports_three_groups():
+    """value 档由 |F_u| 取值天然决定，不支持其它群体数，必须显式报错。"""
+    from aprime.groups import capability_groups
+
+    p = _gqc_fixture()
+    try:
+        capability_groups(p, scheme="value", n_groups=4)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("value 方案在 n_groups=4 时应报错")
+
+
+def test_group_shares_sums_to_one_for_four_groups():
+    """非三档标签（g0..g3）必须全部保留，份额和为 1，不能被 GROUP_ORDER 过滤丢弃。"""
+    from aprime.groups import capability_groups, group_shares
+
+    p = _gqc_fixture()
+    g = capability_groups(p, scheme="quantile", n_groups=4)
+    shares = group_shares(g)
+    assert abs(sum(shares.values()) - 1.0) < 1e-12
+    assert set(shares) == set(g.values())
+    assert len(shares) == 4
+
+
+def test_capability_groups_edges_length_must_match_n_groups():
+    """切点个数与群体数不匹配时应显式报错。"""
+    from aprime.groups import capability_groups
+
+    p = _gqc_fixture()
+    try:
+        capability_groups(p, scheme="quantile", n_groups=4, edges=(0.3, 0.7))
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("切点个数不匹配时应报错")
+
+
 def test_gqc_satisfies_quota_floors_and_theta():
     """GQC 的输出必须：①满足各组 floor；②不违反 θ；③可行。"""
     import math

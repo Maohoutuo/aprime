@@ -372,56 +372,80 @@ class MenuSelector:
 
         prompt = build_prompt(wid, menu, k, theta=theta, phi=phi, style=style)
         self.stats["calls"] += 1
-        t0 = time.perf_counter()
-        try:
-            body = self._post(prompt)
-        except LLMConfigError:
-            raise
-        except Exception as exc:  # noqa: BLE001
-            self.stats["failures"] += 1
-            return Selection(picks=[], ok=False, error=str(exc)[:300])
+        max_parse_retries = 2
+        last_error = ""
+        for parse_attempt in range(max_parse_retries + 1):
+            t0 = time.perf_counter()
+            try:
+                body = self._post(prompt)
+            except LLMConfigError:
+                raise
+            except Exception as exc:  # noqa: BLE001
+                last_error = str(exc)[:300]
+                if parse_attempt < max_parse_retries:
+                    time.sleep(min(1.5 ** parse_attempt, 5.0))
+                    continue
+                self.stats["failures"] += 1
+                return Selection(picks=[], ok=False, error=last_error,
+                                 attempts=max_parse_retries + 1)
 
-        latency = (time.perf_counter() - t0) * 1000.0
-        choices = body.get("choices") or []
-        content = ""
-        if choices:
-            content = (choices[0].get("message") or {}).get("content") or ""
-        usage = body.get("usage") or {}
-        sel = Selection(
-            picks=parse_picks(content, len(menu), k),
-            raw=content,
-            ok=bool(parse_picks(content, len(menu), k)),
-            prompt_tokens=int(usage.get("prompt_tokens", 0) or 0),
-            completion_tokens=int(usage.get("completion_tokens", 0) or 0),
-            latency_ms=round(latency, 1),
-        )
-        if not sel.ok:
-            self.stats["failures"] += 1
-            sel.error = "无法从响应中解析 pick 列表"
+            latency = (time.perf_counter() - t0) * 1000.0
+            choices = body.get("choices") or []
+            content = ""
+            if choices:
+                content = (choices[0].get("message") or {}).get("content") or ""
+            usage = body.get("usage") or {}
+            picks = parse_picks(content, len(menu), k)
 
-        self.stats["prompt_tokens"] += sel.prompt_tokens
-        self.stats["completion_tokens"] += sel.completion_tokens
-        self.stats["latency_ms"] += sel.latency_ms
-        # 只缓存成功结果：一次偶发失败若被固化成空选择，后续所有运行都会继承这个错误
-        if sel.ok:
-            self._cache_write(cpath, sel)
-        return sel
+            if picks:
+                sel = Selection(
+                    picks=picks,
+                    raw=content,
+                    ok=True,
+                    prompt_tokens=int(usage.get("prompt_tokens", 0) or 0),
+                    completion_tokens=int(usage.get("completion_tokens", 0) or 0),
+                    latency_ms=round(latency, 1),
+                    attempts=parse_attempt + 1,
+                )
+                self.stats["prompt_tokens"] += sel.prompt_tokens
+                self.stats["completion_tokens"] += sel.completion_tokens
+                self.stats["latency_ms"] += sel.latency_ms
+                # 只缓存成功结果：一次偶发失败若被固化成空选择，后续所有运行都会继承这个错误
+                self._cache_write(cpath, sel)
+                return sel
+
+            # 解析失败：累计失败，如仍有重试机会则退避后重发
+            last_error = "无法从响应中解析 pick 列表"
+            if parse_attempt < max_parse_retries:
+                time.sleep(min(1.5 ** parse_attempt, 5.0))
+                continue
+
+        # 所有重试均用尽
+        self.stats["failures"] += 1
+        return Selection(picks=[], ok=False, error=last_error,
+                         attempts=max_parse_retries + 1)
 
     def select_candidates(self, wid: str, menu: Sequence[Candidate], k: int,
                           theta: float = 0.0, phi: float = 0.0,
                           fallback: Optional[Sequence[Candidate]] = None,
                           record: Optional[Dict[str, Any]] = None,
-                          style: str = DEFAULT_STYLE) -> List[Candidate]:
+                          style: str = DEFAULT_STYLE,
+                          pad: bool = True) -> List[Candidate]:
         """返回真实 ``Candidate`` 子集。
 
         若 LLM 选出的条数不足 ``k``，按 ``fallback`` 的顺序**补齐**（默认按满意度降序），
         并把补了几条记进 ``record["n_padded"]``——补足是为了让 ``|C_u|`` 与其它
         生成器可比，而补了几条必须在报告里披露。
+
+        ``pad=False`` 时**不补齐**，返回模型自选的那几条（``|C_u|`` 可小于 ``k``）。
+        理由：fallback 按满意度降序填，而 OPT 路线通常满意度高，补齐会把
+        "启发式的功劳"记到模型头上，使模型间比较失真。``record["k_shortfall"]``
+        记录这次少选了几条，供报告披露"选不满率"。
         """
         sel = self.select(wid, menu, k, theta=theta, phi=phi, style=style)
         picked = [menu[i] for i in sel.picks]
         n_padded = 0
-        if len(picked) < k:
+        if pad and len(picked) < k:
             pool = list(fallback) if fallback is not None else sorted(
                 menu, key=lambda c: (-c.sat, -len(c.cells)))
             for c in pool:
@@ -434,6 +458,8 @@ class MenuSelector:
             record.update({
                 "llm_ok": sel.ok, "llm_cached": sel.cached,
                 "llm_picks": sel.picks, "n_padded": n_padded,
+                "k_shortfall": max(0, k - len(sel.picks)),
+                "llm_attempts": sel.attempts,
                 "prompt_tokens": sel.prompt_tokens,
                 "completion_tokens": sel.completion_tokens,
                 "latency_ms": sel.latency_ms,

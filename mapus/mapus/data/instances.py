@@ -16,7 +16,8 @@ from typing import Dict, List, Optional
 import numpy as np
 
 from agentsense.config import SETTINGS, Setting
-from agentsense.data.instances import instance_seed, make_instance, sample_endpoints, synthetic_workers
+from agentsense.data.instances import (instance_seed, make_instance, sample_endpoints,
+                                       synthetic_workers, porto_workers)
 from agentsense.env.model import Instance, Worker
 
 from ..env.urban import UrbanGrid, make_urban_grid, urban_note
@@ -41,6 +42,18 @@ TDRIVE_PATH = os.environ.get(
 GEOLIFE_PATH = os.environ.get(
     "GEOLIFE_PATH", r"D:\composition\data\geolife\geolife_norm.txt.gz")
 
+#: 替代轨迹源：Porto Taxi（ECML/PKDD 2015，Figshare 镜像 CC BY 4.0），已由
+#: ``data/porto/normalize_porto.py`` 归一成与 T-Drive 相同的四列格式
+#: ``tid,ts,lon,lat``。用于 Grab-Posisi 拿不到时的跨数据集验证第三份真实来源。
+#: 当前镜像仅含起终点与时间戳，不含完整 POLYLINE、CALL_TYPE、ORIGIN_CALL/STAND，
+#: 故只支撑 OD 分布、参与者规模与空间覆盖层的一致性验证，不支撑完整路线快照。
+#:
+#: **口径**：``tid = taxi_id``（与 T-Drive 语义对齐，下游按 taxi 切片可直接复用）；
+#: 归一化已剔除 Porto 核心 bbox 之外的离群点。``source="porto"`` 走与 tdrive 对称的
+#: 加载分支，bbox 随 Setting.bbox（Porto 市区框）走。
+PORTO_PATH = os.environ.get(
+    "PORTO_PATH", r"D:\composition\data\porto\porto_norm.txt.gz")
+
 
 #: Grab-Posisi 官方数据（轨迹 + POI）**尚未获得**（截至 2026-11-10）：轨迹需 Kaggle 授权，
 #: POI 论文未公开。因此 ``dataset="grab"`` 的实例全部来自"合成同分布移动性 + 合成城市"，
@@ -60,10 +73,16 @@ def _geolife_source():
     return path if path and os.path.exists(path) else None
 
 
+def _porto_source():
+    path = os.environ.get("PORTO_PATH", PORTO_PATH)
+    return path if path and os.path.exists(path) else None
+
+
 #: 轨迹源名 → 解析函数。``make_dense_instance(source=...)`` 据此选真实轨迹文件。
 REAL_TRAJECTORY_SOURCES = {
     "tdrive": _tdrive_source,
     "geolife": _geolife_source,
+    "porto": _porto_source,
 }
 
 #: gMission / EverySender 快照目录（worker–task 匹配型，归一化坐标、无轨迹）。
@@ -168,6 +187,28 @@ def make_mapus_instance(setting_name: str, index: int = 0, source: str = "synthe
             "GeoLife 文件已落盘（%s），但 agentsense 尚未对它做轨迹加载；"
             "在 agentsense/data/instances.py::make_instance 中追加与 tdrive"
             "对称的分支后可用于 E0.1 的第二份真实轨迹" % GEOLIFE_PATH)
+    elif source == "porto":
+        # Porto 当前为 OD-only 镜像（每行程只有源点/目标点，无中间 GPS 点），
+        # 无法还原真实移动时长，故 d_trip 由 steps_for 估计。必须显式标注
+        # duration=estimated，避免被读成轨迹级实测复现。
+        path = _porto_source()
+        if path is None:
+            raise FileNotFoundError(
+                "请求了真实轨迹源 'porto'，但本机缺失 %r；拒绝回退合成数据"
+                "（空结果必须是异常，见 docs/e0_1_data_access_plan.md §3.4/§10）"
+                % PORTO_PATH)
+        workers = porto_workers(setting, rng, path=path)
+        base = Instance(setting_name=setting.name, index=index,
+                        grid=(setting.grid_x, setting.grid_y), n_slots=setting.n_slots,
+                        budget=float(setting.total_budget), workers=workers, seed=seed,
+                        meta={"dataset": dataset, "scale": scale,
+                              "source": "porto(real, OD-only)",
+                              "trip_duration": "estimated_from_distance",
+                              "slot_minutes": setting.slot_min,
+                              "horizon_minutes": setting.horizon_min,
+                              "cells_per_step": int(setting.cells_per_step),
+                              "cells_per_step_source": "porto_measured"})
+        used_source = "porto(real, OD-only)"
     elif source == "gmission":
         raise NotImplementedError(
             "gMission 是 worker–task 匹配快照（归一化坐标、整数秒、无日期/时区），"
@@ -175,7 +216,7 @@ def make_mapus_instance(setting_name: str, index: int = 0, source: str = "synthe
             "(data/gmission/load_gmission.py)")
     else:
         raise ValueError("未知的数据来源 source=%r（可选 'synthetic' / 'tdrive' / "
-                         "'geolife' / 'gmission'）" % (source,))
+                         "'geolife' / 'porto' / 'gmission'）" % (source,))
     if base is None:
         workers = mapus_workers(setting, rng)
         base = Instance(setting_name=setting.name, index=index,

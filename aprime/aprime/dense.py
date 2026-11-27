@@ -20,7 +20,7 @@ import random
 from typing import Optional
 
 from agentsense.config import SETTINGS
-from agentsense.data.instances import tdrive_workers
+from agentsense.data.instances import tdrive_workers, porto_workers
 from agentsense.env.model import Instance
 
 from mapus.data.instances import (
@@ -69,8 +69,14 @@ def make_dense_instance(dataset: str = "tdrive", scale: str = "small",
             raise FileNotFoundError(
                 "source=%r 但对应的真实轨迹文件不存在；请设环境变量或改用 "
                 "source='synthetic'" % source)
-        workers = tdrive_workers(setting, rng, path=path)
-        worker_src = "%s(real)" % source
+        if source == "porto":
+            # Porto 为 OD-only 镜像（每行程只有源点/目标点，无中间 GPS 点），
+            # d_trip 由 steps_for 估计，须在 meta 中标注 duration=estimated。
+            workers = porto_workers(setting, rng, path=path)
+            worker_src = "porto(real, OD-only)"
+        else:
+            workers = tdrive_workers(setting, rng, path=path)
+            worker_src = "%s(real)" % source
     else:
         workers = mapus_workers(setting, rng, slack=slack)
         worker_src = f"synthetic(slack={slack})"
@@ -95,6 +101,7 @@ def make_dense_instance(dataset: str = "tdrive", scale: str = "small",
             "horizon_minutes": setting.horizon_min,
             "cells_per_step": int(setting.cells_per_step),
             "cells_per_step_source": ("tdrive_measured" if dataset == "tdrive"
+                                      else "porto_measured" if dataset == "porto"
                                       else "proxy(tdrive @same grid/slot)"),
             "density_workers_per_cell": round(n_workers / (setting.grid_x * setting.grid_y), 3),
             "urban_source": urban_source,

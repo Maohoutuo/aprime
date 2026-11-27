@@ -147,9 +147,15 @@ def poison(pool: List[Candidate], by_w: Dict[str, List[Candidate]], eta: float,
 
 
 def _gen_llm_pool(selector: MenuSelector, rec: dict, args) -> tuple:
-    """让真实 LLM 在每位参与者的全池菜单上选 k 条，返回候选与审计记录。"""
+    """让真实 LLM 在每位参与者的全池菜单上选 k 条，返回候选与审计记录。
+
+    除补齐条数外，这里还记录 ``hit_unpadded``：**模型自己选出的那几条**里是否
+    含该参与者的 OPT 路线。补齐是按满意度降序填的，容易顺带把 OPT 路线带进来，
+    只用总命中率会把"补齐的功劳"记到模型头上。
+    """
     pool: List[Candidate] = []
     audit: List[dict] = []
+    opt_routes = rec.get("opt_routes") or {}
     for wid, menu in rec["by_w"].items():
         if len(menu) <= args.k:
             pool.extend(menu)
@@ -158,7 +164,14 @@ def _gen_llm_pool(selector: MenuSelector, rec: dict, args) -> tuple:
         row: dict = {"seed": rec["seed"], "wid": wid, "theta": args.theta}
         picked = selector.select_candidates(
             wid, menu, args.k, theta=args.theta,
-            fallback=fallback, record=row, style=args.prompt_style)
+            fallback=fallback, record=row, style=args.prompt_style,
+            pad=not args.no_pad)
+        # 纯 LLM 命中：只看模型自选（补齐前）的 picks
+        tgt = opt_routes.get(wid)
+        if tgt is not None:
+            own = [menu[i] for i in row.get("llm_picks", []) if 0 <= i < len(menu)]
+            row["hit_unpadded"] = any(
+                abs(c.sat - tgt.sat) < 1e-12 and c.cells == tgt.cells for c in own)
         pool.extend(picked)
         audit.append(row)
     return pool, audit
@@ -202,6 +215,10 @@ def main() -> None:
     ap.add_argument("--prompt-style", choices=("coverage", "diverse"), default="coverage",
                     help="coverage=覆盖最大化优先（与命中率指标一致，默认）；"
                          "diverse=多样性/均衡（早期版本，指标不一致，仅作对照）")
+    ap.add_argument("--no-pad", action="store_true",
+                    help="禁止 fallback 补齐：只评模型自选的候选集合。"
+                         "补齐按满意度降序填，会把 OPT 路线顺带塞进来，"
+                         "使命中率混入启发式的功劳；做模型间比较时应开启本项")
     args = ap.parse_args()
 
     eps_grid = [float(x) for x in args.eps_grid.split(",") if x]
@@ -317,6 +334,17 @@ def main() -> None:
                     "hit_rate": round(hits / tot, 4) if tot else 0.0,
                     "n_selected": n_sel,
                 })
+                if mode == "llm":
+                    # 纯 LLM 命中率：只在模型自选条数已够 k（无需补齐）的选择上统计
+                    clean = [a for a in audit
+                             if (a.get("n_padded") or 0) == 0 and "hit_unpadded" in a]
+                    n_hit = sum(1 for a in clean if a["hit_unpadded"])
+                    rows[-1]["hit_rate_unpadded"] = (
+                        round(n_hit / len(clean), 4) if clean else None)
+                    rows[-1]["n_unpadded_hits"] = n_hit
+                    rows[-1]["n_unpadded_sel"] = len(clean)
+                    rows[-1]["n_padded_sel"] = sum(
+                        1 for a in audit if (a.get("n_padded") or 0) > 0)
 
     # ---------------- E4.3：污染 η → 近似比 ----------------
     # 基线池统一用 topk_sat（"一个还不错的生成器"），再施加污染
@@ -404,9 +432,20 @@ def main() -> None:
             "provider": args.provider,
             "model": model_name,
             "prompt_style": args.prompt_style,
+            "no_pad": bool(args.no_pad),
             "stats": selector.stats,
+            "failure_rate": round(
+                selector.stats["failures"] / max(selector.stats["calls"], 1), 4),
+            "n_parse_retries_total": sum(
+                max(0, r.get("llm_attempts", 1) - 1) for r in llm_audit),
             "n_selections": len(llm_audit),
             "n_padded_total": sum(r.get("n_padded", 0) for r in llm_audit),
+            "underfill_rate": (round(
+                sum(1 for r in llm_audit if (r.get("k_shortfall") or 0) > 0)
+                / max(len(llm_audit), 1), 4)),
+            "mean_k_returned": (round(
+                sum(args.k - (r.get("k_shortfall") or 0) for r in llm_audit)
+                / max(len(llm_audit), 1), 3)),
             "n_unparsed": sum(1 for r in llm_audit if not r.get("llm_ok")),
             "audit": llm_audit,
         }

@@ -33,7 +33,7 @@ def _rng(seed: int) -> random.Random:
 
 def instance_seed(setting: Setting, index: int) -> int:
     """固定 seed，保证任何机器上重建同一批实例。"""
-    base = {"tdrive": 1_000_000, "grab": 2_000_000}[setting.dataset]
+    base = {"tdrive": 1_000_000, "grab": 2_000_000, "porto": 3_000_000}[setting.dataset]
     scale = {"small": 0, "medium": 100, "large": 200}[setting.scale]
     return base + scale + index * 7919
 
@@ -269,6 +269,117 @@ def tdrive_workers(
                               t_start=t_start, t_end=t_start + win - 1, speed=cps))
     if len(workers) < setting.n_workers:
         raise ValueError("采样到的工作者数量不足")
+    return workers
+
+
+# --------------------------------------------------------------------------- Porto Taxi（OD 级，仅起终点）
+def _load_porto_trips(
+    path: str,
+    bbox: Tuple[float, float, float, float],
+    grid: Tuple[int, int],
+    slot_min: int,
+) -> List[Tuple[Cell, Cell, int]]:
+    """把 Porto 归一文件（``tid,ts,lon,lat``，两行一组：源点/目标点，时间戳相同）
+    转成出行段 ``(origin_cell, dest_cell, slot)``。
+
+    注意：这里的 ``d_trip`` 不是实测的，而是由 ``steps_for(origin, dest, cps)``
+    估计的最小步数——因为当前 Porto 镜像只有 OD，没有中间 GPS 点，无法
+    还原真实移动时长。全部使用前必须在 provenance 里标注
+    ``porto(real, OD-only, duration=estimated)``。
+    """
+    lon0, lat0, lon1, lat1 = bbox
+    nx, ny = grid
+    trips: List[Tuple[Cell, Cell, int]] = []
+    cur_tid: Optional[str] = None
+    cur_ts: Optional[str] = None
+    pts: List[Tuple[int, int]] = []  # 当前行程的（x, y）
+    opener = gzip.open if path.endswith(".gz") else open
+    with opener(path, "rt", encoding="utf-8", errors="ignore") as fh:
+        header = True
+        for line in fh:
+            if header:
+                header = False
+                continue
+            parts = line.strip().split(",")
+            if len(parts) < 4:
+                continue
+            tid, ts, lon_s, lat_s = parts[0], parts[1], parts[2], parts[3]
+            try:
+                lon_v, lat_v = float(lon_s), float(lat_s)
+            except ValueError:
+                continue
+            if not (lon0 <= lon_v <= lon1 and lat0 <= lat_v <= lat1):
+                continue
+            # 按同一 (tid, ts) 配对：前一行源点、后一行目标点
+            if tid != cur_tid or ts != cur_ts:
+                if len(pts) == 2 and cur_tid is not None:
+                    x0, y0 = pts[0]
+                    x1, y1 = pts[1]
+                    dt = datetime.strptime(cur_ts, "%Y-%m-%d %H:%M:%S")
+                    slot = (dt.hour * 60 + dt.minute) // slot_min
+                    trips.append(((min(x0, nx - 1), min(y0, ny - 1)),
+                                  (min(x1, nx - 1), min(y1, ny - 1)), slot))
+                cur_tid, cur_ts, pts = tid, ts, []
+            x = min(int((lon_v - lon0) / (lon1 - lon0) * nx), nx - 1)
+            y = min(int((lat_v - lat0) / (lat1 - lat0) * ny), ny - 1)
+            pts.append((x, y))
+        if len(pts) == 2:
+            x0, y0 = pts[0]
+            x1, y1 = pts[1]
+            dt = datetime.strptime(cur_ts, "%Y-%m-%d %H:%M:%S")
+            slot = (dt.hour * 60 + dt.minute) // slot_min
+            trips.append(((min(x0, nx - 1), min(y0, ny - 1)),
+                          (min(x1, nx - 1), min(y1, ny - 1)), slot))
+    return trips
+
+
+def porto_workers(
+    setting: Setting,
+    rng: random.Random,
+    path: Optional[str] = None,
+    bbox: Optional[Tuple[float, float, float, float]] = None,
+    theta: float = 0.55,
+    min_slack: Optional[float] = None,
+) -> List[Worker]:
+    """从 Porto OD 行程中构造参与者；行程时长由距离估计（非实测）。
+
+    语义与 ``tdrive_workers`` 保持一致：``win = ceil(d_trip*(1+theta))+1``，
+    ``slack = 1 - d_trip/win-1``，用 theta 控制申报弹性。差异在于 d_trip
+    是按起终点曼哈顿距离除以 cps 估计的，而非从轨迹中实测，故在 provenance
+    中须标注 ``duration=estimated``。
+    """
+    if not path:
+        raise FileNotFoundError("Porto 数据路径未提供")
+    cps = max(1, int(setting.cells_per_step))
+    bbox = tuple(bbox) if bbox is not None else tuple(setting.bbox)
+    trips = _load_porto_trips(path, bbox=bbox, grid=(setting.grid_x, setting.grid_y),
+                              slot_min=setting.slot_min)
+    if len(trips) < setting.n_workers:
+        raise ValueError(f"Porto 可用 OD 行程不足：{len(trips)} < {setting.n_workers}")
+    rng.shuffle(trips)
+
+    T = setting.n_slots
+    floor = min_slack if min_slack is not None else 0.0
+    workers: List[Worker] = []
+    for i, (origin, dest, t_start) in enumerate(trips):
+        if len(workers) >= setting.n_workers:
+            break
+        d_trip = steps_for(origin, dest, cps)
+        if d_trip <= 0:
+            continue
+        win = int(math.ceil(d_trip * (1.0 + theta))) + 1
+        if win > T:
+            continue
+        span = win - 1
+        slack = 1.0 - d_trip / span
+        if slack < floor:
+            continue
+        # 把原始行程的 slot 做为窗口起点偏移，再向前移动以容纳 slack
+        start = min(t_start, T - win)
+        workers.append(Worker(wid=f"t{i:03d}", origin=origin, dest=dest,
+                              t_start=start, t_end=start + win - 1, speed=cps))
+    if len(workers) < setting.n_workers:
+        raise ValueError("Porto 采样到的工作者数量不足")
     return workers
 
 

@@ -76,7 +76,7 @@
 | # | 数据集 | 规模 / 采样 | 可达性 | 可替代 Grab-Posisi 的哪半边 | 许可 |
 |---|---|---|---|---|---|
 | **A1** | **GeoLife 1.3**（MSRA） | 182 用户 / 17,621 条轨迹 / **91% 为 1–5 s 或 5–10 m 稠密采样** / 1.2M km / 2007-04–2012-08 北京 / 298.7 MB | **HTTP 200（直链）** | **稠密快照这一半，最强**；自带 11 类出行方式标签（walk/bus/car/subway/…），可替代 mode detection 用途 | MS 学术使用 |
-| **A2** | **Porto Taxi**（ECML/PKDD 2015，UCI #339） | 442 辆出租 / 1.7M 行程 / **15 s 采样** / POLYLINE 全轨迹 | **HTTP 200（UCI 静态 ZIP）** | **"叫车场景"这一半**：`CALL_TYPE`（A/B/C 三种叫车渠道）、`TIMESTAMP`、`ORIGIN/DEST`、`MISSING_DATA`，语义上最接近 worker–task | 公开研究用 |
+| **A2** | **Porto Taxi**（ECML/PKDD 2015，UCI #339；当前采用 Figshare OD 镜像） | 442 辆出租 / 1,710,671 行程 / Figshare 文件 165.3 MiB / OD + 时间戳 | **已获得**：Figshare 直链约 6.2 MB/s；MD5 已核验；CC BY 4.0 | **出租车移动性/OD 这一半**；`taxi_id`、`timestamp`、起终点；当前镜像不含完整 POLYLINE、`CALL_TYPE` 或 `ORIGIN_CALL/STAND` | CC BY 4.0 |
 | **A3** | **CrowdSenSim 卢森堡**（本次下载的 VM） | 2000 agents / 1 天 / **分钟级** / OSM 路网 | 已在本地 | 真实路网 + 稠密位置流；**人群是模拟的**（见 §5） | GPLv3（代码） |
 | A4 | **T-Drive** | 8,560 车 / 214 万点 / 15 min | 已在库 | 已作为真实轨迹主源（通路实测可用） | 需引用 Yuan et al. 2010 |
 | A5 | DiDi GAIA / 成都 DiDi | OD 级 | 申请制 | 只能补 OD，补不了快照 | 申请制 |
@@ -88,7 +88,12 @@ A1 / A2 直链（均实测 200）：
 curl.exe -L -o "D:\composition\data\geolife\Geolife Trajectories 1.3.zip" `
   "https://download.microsoft.com/download/f/4/8/f4894aa5-fdbc-481e-9285-d5f8c4c4f039/Geolife%20Trajectories%201.3.zip"
 
-# A2 Porto Taxi（UCI #339）
+# A2 Porto Taxi：优先用 Figshare OD 镜像（实测 6.2 MB/s、26 s 完成、CC BY 4.0）
+curl.exe -L -o "D:\composition\data\porto\porto_trajectories_all.csv" `
+  "https://ndownloader.figshare.com/files/22677902"
+# 校验：MD5 应为 a8c566a265bc3d1d59ff4140b44bce14
+
+# A2 备选：UCI 原始 ZIP（含完整 POLYLINE；本机实测限速 19.4 KB/s 且不支持 Range）
 curl.exe -L -o "D:\composition\data\porto\uci339.zip" `
   "https://archive.ics.uci.edu/static/public/339/taxi+service+trajectory+prediction+challenge+ecml+pkdd+2015.zip"
 ```

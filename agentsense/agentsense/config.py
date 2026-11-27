@@ -71,6 +71,17 @@ SETTINGS = {
                                 cells_per_step=4),
     ("grab", "large"): Setting("grab_large", "grab", "large", 45, 32, 16, 100, 160, 5,
                                cells_per_step=8),
+    # Porto Taxi（ECML/PKDD 2015，Figshare 镜像 CC BY 4.0；bbox 为 Porto 市区核心，
+    # cells_per_step 由 data/porto/measure_porto_cps.py 实测：8x8→2，16x16→3，32x32→5）。
+    ("porto", "small"): Setting("porto_small", "porto", "small", 20, 8, 8, 40, 120, 15,
+                                cells_per_step=2,
+                                bbox=(-8.7300, 41.0000, -8.4200, 41.4000)),
+    ("porto", "medium"): Setting("porto_medium", "porto", "medium", 40, 16, 16, 60, 240, 15,
+                                 cells_per_step=3,
+                                 bbox=(-8.7300, 41.0000, -8.4200, 41.4000)),
+    ("porto", "large"): Setting("porto_large", "porto", "large", 60, 32, 32, 100, 360, 15,
+                                cells_per_step=5,
+                                bbox=(-8.7300, 41.0000, -8.4200, 41.4000)),
 }
 
 # 论文默认参数
