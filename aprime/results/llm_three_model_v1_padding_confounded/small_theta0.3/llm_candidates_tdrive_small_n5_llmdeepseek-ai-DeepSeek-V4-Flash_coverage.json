@@ -1,0 +1,2058 @@
+{
+  "note": "真实 LLM 调用（provider=siliconflow, model=deepseek-ai/DeepSeek-V4-Flash, prompt=coverage）。候选池由 LLM 在编号菜单上选择生成，命中率与近似比均为实测。",
+  "mode": "llm",
+  "source": "synthetic",
+  "min_cand": 0,
+  "dataset": "tdrive",
+  "scale": "small",
+  "n_workers": 20,
+  "n_workers_retained": 20,
+  "n_workers_dropped": 0,
+  "k_full": 8,
+  "k": 4,
+  "budget_steps": 40.0,
+  "theta": 0.3,
+  "seeds": 5,
+  "rows": [
+    {
+      "exp": "E4.2",
+      "mode": "full",
+      "eps": 0.0,
+      "eta": 0.0,
+      "theta": 0.3,
+      "seed": 0,
+      "k": 4,
+      "cov": 38,
+      "opt": 40,
+      "ratio": 0.95,
+      "hit_rate": 1.0,
+      "n_selected": 6
+    },
+    {
+      "exp": "E4.2",
+      "mode": "full",
+      "eps": 0.0,
+      "eta": 0.0,
+      "theta": 0.3,
+      "seed": 1,
+      "k": 4,
+      "cov": 37,
+      "opt": 40,
+      "ratio": 0.925,
+      "hit_rate": 1.0,
+      "n_selected": 6
+    },
+    {
+      "exp": "E4.2",
+      "mode": "full",
+      "eps": 0.0,
+      "eta": 0.0,
+      "theta": 0.3,
+      "seed": 2,
+      "k": 4,
+      "cov": 38,
+      "opt": 40,
+      "ratio": 0.95,
+      "hit_rate": 1.0,
+      "n_selected": 7
+    },
+    {
+      "exp": "E4.2",
+      "mode": "full",
+      "eps": 0.0,
+      "eta": 0.0,
+      "theta": 0.3,
+      "seed": 3,
+      "k": 4,
+      "cov": 37,
+      "opt": 40,
+      "ratio": 0.925,
+      "hit_rate": 1.0,
+      "n_selected": 6
+    },
+    {
+      "exp": "E4.2",
+      "mode": "full",
+      "eps": 0.0,
+      "eta": 0.0,
+      "theta": 0.3,
+      "seed": 4,
+      "k": 4,
+      "cov": 37,
+      "opt": 40,
+      "ratio": 0.925,
+      "hit_rate": 1.0,
+      "n_selected": 6
+    },
+    {
+      "exp": "E4.2",
+      "mode": "llm",
+      "eps": 0.0,
+      "eta": 0.0,
+      "theta": 0.3,
+      "seed": 0,
+      "k": 4,
+      "cov": 38,
+      "opt": 40,
+      "ratio": 0.95,
+      "hit_rate": 0.8333,
+      "n_selected": 6
+    },
+    {
+      "exp": "E4.2",
+      "mode": "llm",
+      "eps": 0.0,
+      "eta": 0.0,
+      "theta": 0.3,
+      "seed": 1,
+      "k": 4,
+      "cov": 37,
+      "opt": 40,
+      "ratio": 0.925,
+      "hit_rate": 0.5714,
+      "n_selected": 6
+    },
+    {
+      "exp": "E4.2",
+      "mode": "llm",
+      "eps": 0.0,
+      "eta": 0.0,
+      "theta": 0.3,
+      "seed": 2,
+      "k": 4,
+      "cov": 37,
+      "opt": 40,
+      "ratio": 0.925,
+      "hit_rate": 0.8333,
+      "n_selected": 6
+    },
+    {
+      "exp": "E4.2",
+      "mode": "llm",
+      "eps": 0.0,
+      "eta": 0.0,
+      "theta": 0.3,
+      "seed": 3,
+      "k": 4,
+      "cov": 35,
+      "opt": 40,
+      "ratio": 0.875,
+      "hit_rate": 0.5,
+      "n_selected": 6
+    },
+    {
+      "exp": "E4.2",
+      "mode": "llm",
+      "eps": 0.0,
+      "eta": 0.0,
+      "theta": 0.3,
+      "seed": 4,
+      "k": 4,
+      "cov": 37,
+      "opt": 40,
+      "ratio": 0.925,
+      "hit_rate": 0.6667,
+      "n_selected": 6
+    }
+  ],
+  "llm": {
+    "provider": "siliconflow",
+    "model": "deepseek-ai/DeepSeek-V4-Flash",
+    "prompt_style": "coverage",
+    "stats": {
+      "calls": 80,
+      "cache_hits": 20,
+      "failures": 0,
+      "prompt_tokens": 29197,
+      "completion_tokens": 1134,
+      "latency_ms": 105312.39999999997,
+      "prompt_tokens_cached": 7236,
+      "completion_tokens_cached": 285
+    },
+    "failure_rate": 0.0,
+    "n_parse_retries_total": 0,
+    "n_selections": 100,
+    "n_padded_total": 27,
+    "n_unparsed": 0,
+    "audit": [
+      {
+        "seed": 0,
+        "wid": "w000",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": true,
+        "llm_picks": [
+          0,
+          3,
+          5,
+          6
+        ],
+        "n_padded": 0,
+        "llm_attempts": 0,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 0.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 0,
+        "wid": "w001",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": true,
+        "llm_picks": [
+          0,
+          3,
+          5,
+          1
+        ],
+        "n_padded": 0,
+        "llm_attempts": 0,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 0.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 0,
+        "wid": "w002",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": true,
+        "llm_picks": [
+          0,
+          5,
+          3,
+          1
+        ],
+        "n_padded": 0,
+        "llm_attempts": 0,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 0.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 0,
+        "wid": "w003",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": true,
+        "llm_picks": [
+          1,
+          3,
+          0,
+          4
+        ],
+        "n_padded": 0,
+        "llm_attempts": 0,
+        "prompt_tokens": 302,
+        "completion_tokens": 15,
+        "latency_ms": 0.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 0,
+        "wid": "w004",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": true,
+        "llm_picks": [
+          0,
+          4,
+          6,
+          5
+        ],
+        "n_padded": 0,
+        "llm_attempts": 0,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 0.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 0,
+        "wid": "w005",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": true,
+        "llm_picks": [
+          0,
+          1,
+          5,
+          7
+        ],
+        "n_padded": 0,
+        "llm_attempts": 0,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 0.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 0,
+        "wid": "w006",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": true,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 0,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 0.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 0,
+        "wid": "w007",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": true,
+        "llm_picks": [
+          0,
+          1,
+          4,
+          2
+        ],
+        "n_padded": 0,
+        "llm_attempts": 0,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 0.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 0,
+        "wid": "w008",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": true,
+        "llm_picks": [
+          0,
+          1,
+          4,
+          5
+        ],
+        "n_padded": 0,
+        "llm_attempts": 0,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 0.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 0,
+        "wid": "w009",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": true,
+        "llm_picks": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "n_padded": 0,
+        "llm_attempts": 0,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 0.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 0,
+        "wid": "w010",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": true,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 0,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 0.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 0,
+        "wid": "w011",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": true,
+        "llm_picks": [
+          0,
+          2,
+          6
+        ],
+        "n_padded": 1,
+        "llm_attempts": 0,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 0.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 0,
+        "wid": "w012",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": true,
+        "llm_picks": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "n_padded": 0,
+        "llm_attempts": 0,
+        "prompt_tokens": 348,
+        "completion_tokens": 15,
+        "latency_ms": 0.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 0,
+        "wid": "w013",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": true,
+        "llm_picks": [
+          0,
+          4,
+          2,
+          5
+        ],
+        "n_padded": 0,
+        "llm_attempts": 0,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 0.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 0,
+        "wid": "w014",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": true,
+        "llm_picks": [
+          0,
+          6,
+          3,
+          1
+        ],
+        "n_padded": 0,
+        "llm_attempts": 0,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 0.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 0,
+        "wid": "w015",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": true,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 0,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 0.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 0,
+        "wid": "w016",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": true,
+        "llm_picks": [
+          1,
+          3,
+          2,
+          5
+        ],
+        "n_padded": 0,
+        "llm_attempts": 0,
+        "prompt_tokens": 325,
+        "completion_tokens": 15,
+        "latency_ms": 0.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 0,
+        "wid": "w017",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": true,
+        "llm_picks": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "n_padded": 0,
+        "llm_attempts": 0,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 0.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 0,
+        "wid": "w018",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": true,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 0,
+        "prompt_tokens": 325,
+        "completion_tokens": 12,
+        "latency_ms": 0.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 0,
+        "wid": "w019",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": true,
+        "llm_picks": [
+          0,
+          6,
+          2,
+          3
+        ],
+        "n_padded": 0,
+        "llm_attempts": 0,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 0.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 1,
+        "wid": "w000",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 1436.9,
+        "llm_error": ""
+      },
+      {
+        "seed": 1,
+        "wid": "w001",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          1,
+          2,
+          6,
+          3
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 654.4,
+        "llm_error": ""
+      },
+      {
+        "seed": 1,
+        "wid": "w002",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          4,
+          1,
+          5
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 536.9,
+        "llm_error": ""
+      },
+      {
+        "seed": 1,
+        "wid": "w003",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 1354.2,
+        "llm_error": ""
+      },
+      {
+        "seed": 1,
+        "wid": "w004",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          1,
+          4,
+          2,
+          0
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 655.1,
+        "llm_error": ""
+      },
+      {
+        "seed": 1,
+        "wid": "w005",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 576.8,
+        "llm_error": ""
+      },
+      {
+        "seed": 1,
+        "wid": "w006",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          7,
+          4,
+          5
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 2570.1,
+        "llm_error": ""
+      },
+      {
+        "seed": 1,
+        "wid": "w007",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          6
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 1443.1,
+        "llm_error": ""
+      },
+      {
+        "seed": 1,
+        "wid": "w008",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          7,
+          1,
+          5
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 1337.1,
+        "llm_error": ""
+      },
+      {
+        "seed": 1,
+        "wid": "w009",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 956.6,
+        "llm_error": ""
+      },
+      {
+        "seed": 1,
+        "wid": "w010",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          6,
+          2,
+          7
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 539.6,
+        "llm_error": ""
+      },
+      {
+        "seed": 1,
+        "wid": "w011",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          1,
+          3,
+          4,
+          2
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 302,
+        "completion_tokens": 15,
+        "latency_ms": 2853.1,
+        "llm_error": ""
+      },
+      {
+        "seed": 1,
+        "wid": "w012",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          1,
+          2,
+          5,
+          6
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 665.6,
+        "llm_error": ""
+      },
+      {
+        "seed": 1,
+        "wid": "w013",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 504.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 1,
+        "wid": "w014",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          1,
+          2,
+          4,
+          3
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 661.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 1,
+        "wid": "w015",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          5,
+          3,
+          6
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 670.4,
+        "llm_error": ""
+      },
+      {
+        "seed": 1,
+        "wid": "w016",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 711.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 1,
+        "wid": "w017",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          4,
+          1,
+          2,
+          5
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 348,
+        "completion_tokens": 15,
+        "latency_ms": 722.5,
+        "llm_error": ""
+      },
+      {
+        "seed": 1,
+        "wid": "w018",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 325,
+        "completion_tokens": 15,
+        "latency_ms": 893.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 1,
+        "wid": "w019",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          1,
+          4,
+          6
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 553.7,
+        "llm_error": ""
+      },
+      {
+        "seed": 2,
+        "wid": "w000",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          1,
+          2,
+          7
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 559.6,
+        "llm_error": ""
+      },
+      {
+        "seed": 2,
+        "wid": "w001",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          1,
+          4,
+          5
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 662.6,
+        "llm_error": ""
+      },
+      {
+        "seed": 2,
+        "wid": "w002",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          1,
+          3,
+          7,
+          2
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 1140.6,
+        "llm_error": ""
+      },
+      {
+        "seed": 2,
+        "wid": "w003",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          1,
+          2,
+          4,
+          0
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 302,
+        "completion_tokens": 15,
+        "latency_ms": 1165.7,
+        "llm_error": ""
+      },
+      {
+        "seed": 2,
+        "wid": "w004",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          4,
+          6,
+          1
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 619.5,
+        "llm_error": ""
+      },
+      {
+        "seed": 2,
+        "wid": "w005",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 4884.4,
+        "llm_error": ""
+      },
+      {
+        "seed": 2,
+        "wid": "w006",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          1,
+          4,
+          3,
+          2
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 348,
+        "completion_tokens": 15,
+        "latency_ms": 1298.6,
+        "llm_error": ""
+      },
+      {
+        "seed": 2,
+        "wid": "w007",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          2,
+          1,
+          0,
+          4
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 302,
+        "completion_tokens": 15,
+        "latency_ms": 1242.7,
+        "llm_error": ""
+      },
+      {
+        "seed": 2,
+        "wid": "w008",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          4,
+          2,
+          7
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 1266.2,
+        "llm_error": ""
+      },
+      {
+        "seed": 2,
+        "wid": "w009",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 638.5,
+        "llm_error": ""
+      },
+      {
+        "seed": 2,
+        "wid": "w010",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 584.9,
+        "llm_error": ""
+      },
+      {
+        "seed": 2,
+        "wid": "w011",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          6,
+          7
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 697.6,
+        "llm_error": ""
+      },
+      {
+        "seed": 2,
+        "wid": "w012",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 1419.2,
+        "llm_error": ""
+      },
+      {
+        "seed": 2,
+        "wid": "w013",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 1335.7,
+        "llm_error": ""
+      },
+      {
+        "seed": 2,
+        "wid": "w014",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          1,
+          0,
+          4,
+          2
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 325,
+        "completion_tokens": 15,
+        "latency_ms": 2046.2,
+        "llm_error": ""
+      },
+      {
+        "seed": 2,
+        "wid": "w015",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 1510.5,
+        "llm_error": ""
+      },
+      {
+        "seed": 2,
+        "wid": "w016",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 986.1,
+        "llm_error": ""
+      },
+      {
+        "seed": 2,
+        "wid": "w017",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 762.2,
+        "llm_error": ""
+      },
+      {
+        "seed": 2,
+        "wid": "w018",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 524.8,
+        "llm_error": ""
+      },
+      {
+        "seed": 2,
+        "wid": "w019",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          2,
+          5,
+          1,
+          0
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 1262.2,
+        "llm_error": ""
+      },
+      {
+        "seed": 3,
+        "wid": "w000",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          4,
+          7,
+          1
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 1338.8,
+        "llm_error": ""
+      },
+      {
+        "seed": 3,
+        "wid": "w001",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 1237.7,
+        "llm_error": ""
+      },
+      {
+        "seed": 3,
+        "wid": "w002",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 568.3,
+        "llm_error": ""
+      },
+      {
+        "seed": 3,
+        "wid": "w003",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 883.2,
+        "llm_error": ""
+      },
+      {
+        "seed": 3,
+        "wid": "w004",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 1523.2,
+        "llm_error": ""
+      },
+      {
+        "seed": 3,
+        "wid": "w005",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 681.2,
+        "llm_error": ""
+      },
+      {
+        "seed": 3,
+        "wid": "w006",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 1145.7,
+        "llm_error": ""
+      },
+      {
+        "seed": 3,
+        "wid": "w007",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          1,
+          0,
+          2,
+          5
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 348,
+        "completion_tokens": 15,
+        "latency_ms": 959.7,
+        "llm_error": ""
+      },
+      {
+        "seed": 3,
+        "wid": "w008",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          3,
+          1,
+          4
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 1314.6,
+        "llm_error": ""
+      },
+      {
+        "seed": 3,
+        "wid": "w009",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          1,
+          2,
+          6
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 1710.3,
+        "llm_error": ""
+      },
+      {
+        "seed": 3,
+        "wid": "w010",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 627.1,
+        "llm_error": ""
+      },
+      {
+        "seed": 3,
+        "wid": "w011",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          5,
+          6,
+          7
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 1492.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 3,
+        "wid": "w012",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          7,
+          1,
+          2
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 594.8,
+        "llm_error": ""
+      },
+      {
+        "seed": 3,
+        "wid": "w013",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 1370.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 3,
+        "wid": "w014",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 1957.2,
+        "llm_error": ""
+      },
+      {
+        "seed": 3,
+        "wid": "w015",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          4,
+          6,
+          1
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 768.9,
+        "llm_error": ""
+      },
+      {
+        "seed": 3,
+        "wid": "w016",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          1,
+          3,
+          5
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 1211.1,
+        "llm_error": ""
+      },
+      {
+        "seed": 3,
+        "wid": "w017",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 15313.9,
+        "llm_error": ""
+      },
+      {
+        "seed": 3,
+        "wid": "w018",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          1,
+          2,
+          6
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 1208.9,
+        "llm_error": ""
+      },
+      {
+        "seed": 3,
+        "wid": "w019",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 1630.4,
+        "llm_error": ""
+      },
+      {
+        "seed": 4,
+        "wid": "w000",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          4
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 610.5,
+        "llm_error": ""
+      },
+      {
+        "seed": 4,
+        "wid": "w001",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          1,
+          0,
+          2,
+          5
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 325,
+        "completion_tokens": 15,
+        "latency_ms": 558.9,
+        "llm_error": ""
+      },
+      {
+        "seed": 4,
+        "wid": "w002",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          5,
+          1,
+          6
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 659.2,
+        "llm_error": ""
+      },
+      {
+        "seed": 4,
+        "wid": "w003",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          4,
+          5,
+          7
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 668.6,
+        "llm_error": ""
+      },
+      {
+        "seed": 4,
+        "wid": "w004",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          7,
+          1,
+          2
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 1567.5,
+        "llm_error": ""
+      },
+      {
+        "seed": 4,
+        "wid": "w005",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 557.3,
+        "llm_error": ""
+      },
+      {
+        "seed": 4,
+        "wid": "w006",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 3975.8,
+        "llm_error": ""
+      },
+      {
+        "seed": 4,
+        "wid": "w007",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          7,
+          1,
+          6
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 1352.0,
+        "llm_error": ""
+      },
+      {
+        "seed": 4,
+        "wid": "w008",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 1299.5,
+        "llm_error": ""
+      },
+      {
+        "seed": 4,
+        "wid": "w009",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          1,
+          2,
+          0,
+          5
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 1315.8,
+        "llm_error": ""
+      },
+      {
+        "seed": 4,
+        "wid": "w010",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          1,
+          4,
+          2
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 1308.7,
+        "llm_error": ""
+      },
+      {
+        "seed": 4,
+        "wid": "w011",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          1,
+          6
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 571.5,
+        "llm_error": ""
+      },
+      {
+        "seed": 4,
+        "wid": "w012",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          3,
+          6,
+          7
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 689.3,
+        "llm_error": ""
+      },
+      {
+        "seed": 4,
+        "wid": "w013",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 624.9,
+        "llm_error": ""
+      },
+      {
+        "seed": 4,
+        "wid": "w014",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          7,
+          4,
+          1
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 590.6,
+        "llm_error": ""
+      },
+      {
+        "seed": 4,
+        "wid": "w015",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          2,
+          5
+        ],
+        "n_padded": 1,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 12,
+        "latency_ms": 691.9,
+        "llm_error": ""
+      },
+      {
+        "seed": 4,
+        "wid": "w016",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 947.4,
+        "llm_error": ""
+      },
+      {
+        "seed": 4,
+        "wid": "w017",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          0,
+          1,
+          3,
+          6
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 371,
+        "completion_tokens": 15,
+        "latency_ms": 1227.3,
+        "llm_error": ""
+      },
+      {
+        "seed": 4,
+        "wid": "w018",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          1,
+          2,
+          0,
+          4
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 348,
+        "completion_tokens": 15,
+        "latency_ms": 2258.7,
+        "llm_error": ""
+      },
+      {
+        "seed": 4,
+        "wid": "w019",
+        "theta": 0.3,
+        "llm_ok": true,
+        "llm_cached": false,
+        "llm_picks": [
+          2,
+          1,
+          0,
+          3
+        ],
+        "n_padded": 0,
+        "llm_attempts": 1,
+        "prompt_tokens": 325,
+        "completion_tokens": 15,
+        "latency_ms": 1397.1,
+        "llm_error": ""
+      }
+    ],
+    "tokens": {
+      "live": 30331,
+      "from_cache": 7521,
+      "total": 37852
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# 候选生成器质量 → 近似比（E4.2/E4.3，tdrive/small）
+
+参与者 20、全池 k_full=8、生成器 |C_u|=4、步数预算 40、θ=0.3、1 个种子。
+
+
+
+> **口径声明**：真实 LLM 调用（provider=siliconflow, model=deepseek-ai/DeepSeek-V4-Flash, prompt=coverage）。候选池由 LLM 在编号菜单上选择生成，命中率与近似比均为实测。
+
+| `full` | - | 1.000 | **0.950** |
+| `llm` | - | 0.833 | **0.950** |

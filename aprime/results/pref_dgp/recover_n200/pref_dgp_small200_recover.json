@@ -1,0 +1,113 @@
+{
+  "generator": "latent_class_dirichlet",
+  "class_means_source": "mapus.profiles.ARCHETYPES（手写，非观测）",
+  "class_shares": "uniform",
+  "shares": {
+    "eco_enthusiast": 0.2,
+    "city_dweller": 0.2,
+    "industrial_worker": 0.2,
+    "community_helper": 0.2,
+    "explorer": 0.2
+  },
+  "kappa_grid": [
+    1.0,
+    2.0,
+    5.0,
+    10.0,
+    25.0,
+    50.0,
+    100.0,
+    200.0,
+    500.0
+  ],
+  "dataset": "tdrive",
+  "scale": "small",
+  "n_workers": 200,
+  "seeds": 10,
+  "thetas": [
+    0.0,
+    0.3,
+    0.6
+  ],
+  "budget": 80.0,
+  "disclaimer": "合成数据。无问卷/访谈/众包采集，无伦理审批。不得表述为真实用户偏好或调查标定结果。",
+  "recovery": [
+    {
+      "kappa": 1.0,
+      "phi_cos": 0.3133,
+      "top1_share": 0.7291,
+      "entropy_norm": 0.3638,
+      "tv_mean": 0.7371
+    },
+    {
+      "kappa": 2.0,
+      "phi_cos": 0.3911,
+      "top1_share": 0.6234,
+      "entropy_norm": 0.5008,
+      "tv_mean": 0.6663
+    },
+    {
+      "kappa": 5.0,
+      "phi_cos": 0.5022,
+      "top1_share": 0.5125,
+      "entropy_norm": 0.6539,
+      "tv_mean": 0.5607
+    },
+    {
+      "kappa": 10.0,
+      "phi_cos": 0.5906,
+      "top1_share": 0.4467,
+      "entropy_norm": 0.7385,
+      "tv_mean": 0.4807
+    },
+    {
+      "kappa": 25.0,
+      "phi_cos": 0.656,
+      "top1_share": 0.4069,
+      "entropy_norm": 0.7967,
+      "tv_mean": 0.4157
+    },
+    {
+      "kappa": 50.0,
+      "phi_cos": 0.6876,
+      "top1_share": 0.3881,
+      "entropy_norm": 0.8192,
+      "tv_mean": 0.3837
+    },
+    {
+      "kappa": 100.0,
+      "phi_cos": 0.7052,
+      "top1_share": 0.3748,
+      "entropy_norm": 0.8341,
+      "tv_mean": 0.3615
+    },
+    {
+      "kappa": 200.0,
+      "phi_cos": 0.7146,
+      "top1_share": 0.367,
+      "entropy_norm": 0.8406,
+      "tv_mean": 0.3492
+    },
+    {
+      "kappa": 500.0,
+      "phi_cos": 0.7205,
+      "top1_share": 0.3608,
+      "entropy_norm": 0.8448,
+      "tv_mean": 0.3397
+    }
+  ],
+  "recovery_checks": {
+    "phi_strictly_increasing_in_kappa": true,
+    "tv_strictly_decreasing_in_kappa": true,
+    "spearman_rho_kappa_phi": 1.0,
+    "spearman_rho_kappa_tv": -1.0,
+    "phi_range": [
+      0.3133,
+      0.7205
+    ],
+    "tv_range": [
+      0.3397,
+      0.7371
+    ]
+  }
+}
