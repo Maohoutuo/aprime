@@ -45,6 +45,51 @@ w3 & \{A,B\} & 4 \\
 该实例上筛查三个必要条件全部通过，但枚举证明不可行：选 w1+w2 成本 $4>3$；选 w3 只能同时顶一个名额，另一组缺 1。因此重叠分组下必须使用精确搜索/MILP。
 \end{proof}
 
+\begin{proposition}[重叠配额覆盖的对数近似]
+\label{prop:overlap-greedy}
+设群体下界为 $L_g\ge 0$，群体成员可重叠，且所有参与者 $u$ 至少有一条满足满意度阈值的路线。令 $c_u$ 为参与者 $u$ 最便宜合法路线的非负成本，$S$ 为所选参与者集合，并定义
+\begin{equation}
+ f(S)=\sum_{g\in\mathcal G}\min\{L_g,|S\cap G_g|\},\qquad
+ Q=\sum_{g\in\mathcal G}L_g.
+\end{equation}
+若存在满足全部下界的集合，则按每一步最大化边际增益/成本
+\begin{equation}
+ \frac{f(S\cup\{u\})-f(S)}{c_u}
+\end{equation}
+选取尚未选择的参与者，直到 $f(S)=Q$，所得解 $S_{\mathrm{gr}}$ 满足标准加权子模集合覆盖界
+\begin{equation}
+ \sum_{u\in S_{\mathrm{gr}}}c_u\le (1+\ln Q)\,\mathrm{OPT},
+\end{equation}
+其中 $\mathrm{OPT}$ 是满足所有群体下界的最小总成本。该界是对数近似，并非与 $Q$ 无关的常数近似。
+\end{proposition}
+
+\begin{proof}[证明要点]
+每个群体的截断计数 $\min\{L_g,|S\cap G_g|\}$ 是单调子模函数，其非负和 $f$ 仍单调子模；$f$ 为整数值且目标为 $Q$。将每个参与者视为一个集合覆盖元素、其合法最低路线成本作为权重，即得到加权子模集合覆盖，标准边际增益/成本贪心界给出 $1+\ln Q$。由于配额效用只取决于参与者而不取决于具体路线，选定参与者后使用其最便宜合法路线即可。
+\end{proof}
+
+\begin{remark}
+命题只保证贪心解的\textbf{成本近似}，不保证固定预算 $B$ 下的\textbf{完备可行性判定}。若 $\mathrm{OPT}\le B$ 而贪心成本大于 $B$，贪心会产生假阴性；因此它不能代替 exact/MILP 可行性诊断。一般集合覆盖是 $L_g=1$ 的特例，故不能在无额外结构条件下宣称与 $Q$ 无关的常数近似（除非 $\mathrm{P}=\mathrm{NP}$）。
+\end{remark}
+
+\begin{proposition}[有界重叠下的常数近似]
+\label{prop:bounded-delta}
+设所有群体下界 $L_g=1$，每位参与者至多属于 $\Delta$ 个受约束群体，单预算、每人至多选一条路线、无上界与多资源约束。则边际增益/成本贪心给出的解满足
+\begin{equation}
+\sum_{u\in S_{\mathrm{gr}}}c_u
+\le H_\Delta\cdot\mathrm{OPT},\qquad
+H_\Delta=1+\tfrac12+\cdots+\tfrac1\Delta ,
+\end{equation}
+即与 $Q$ 无关的常数近似（$\Delta$ 固定时）。
+\end{proposition}
+
+\begin{proof}[证明要点]
+$L_g=1$ 时所选集合至多使各组计数从 0 变 1，故上式每个群体的贡献是“被覆盖/未覆盖”的 0-1 指示，$f(S)=|\bigcup_{u\in S}\{g:\ g\in G_u\}|$，目标 $Q=|\mathcal G|$。限制“每位参与者至多属于 $\Delta$ 个群体”即每个集合大小不超过 $\Delta$，问题成为集合大小有界的加权集合覆盖。对集合大小上界 $\Delta$ 的实例，边际增益/成本贪心的经典分析给出 $H_\Delta$ 比例界。$\Delta=1$ 时退化为划分结构，与命题~\ref{prop:partition}一致。
+\end{proof}
+
+\begin{remark}
+$H_\Delta$ 是\textbf{条件性}常数界：一旦允许 $\Delta$ 随规模增长，$H_\Delta\to\ln\Delta$，退化为一般集合覆盖的对数行为，故不能把它写成一般重叠结构的常数近似。另外，对 LP 放松直接做阈值舍入（取 $x_u\ge 1/\Delta$）\textbf{不保证}覆盖全部群体；实验在 $\Delta=3$ 上已观察到漏覆盖实例（\S\ref{subsec:bounded-delta}），因此阈值舍入不能单独充当可行性恢复手段。
+\end{remark}
+
 \begin{proposition}[重叠结构下可行性判定是 NP-hard]
 \label{prop:nphard}
 取所有路线成本为 1、每组下界 $L_g=1$、上界不设、预算为 $k$。“是否存在满足全部下界的可行解”等价于“用 $\le k$ 个参与者覆盖全部群体”，即集合覆盖判定问题（参与者是集合、群体是元素）。集合覆盖为 NP-complete，故重叠结构下的可行性判定是 NP-hard。
@@ -110,6 +155,8 @@ w3 & \{A,B\} & 4 \\
 \midrule
 \ref{prop:partition} & 划分实例闭式 vs 枚举 0 不一致；多资源/重叠被拒绝进入闭式 & \texttt{tests/test\_quota\_prop1.py} \\
 \ref{prop:overlap} & 3 人最小反例；重叠分组下必要条件不充分 & \texttt{tests/test\_quota\_multi.py}、本文档 \\
+\ref{prop:overlap-greedy} & 950 实例：对数界违反 0；预算 $=\mathrm{OPT}$ 时假阴性 32.0\% & \texttt{results/overlap\_budget\_boundary.md} \\
+\ref{prop:bounded-delta} & 6 个 $\Delta$ 各 200 实例：$H_\Delta$ 违反 0；阈值舍入漏覆盖 2 例 & \texttt{results/overlap\_bounded\_delta\_*.md} \\
 \ref{prop:nphard} & 集合覆盖归约（文献级结论，不做实证） & 本文档 \\
 \ref{prop:twostage} & P2 中可行实例 QG floor OK $=1.00$，覆盖 $\approx$ GQC & \texttt{results/pareto\_quota\_tdrive.md} \\
 \ref{prop:kappa} & $\kappa_{\mathrm{eff}}<1$ 的比例与“全额下界不可行”完全一致 & \texttt{results/gqc\_diagnosis.md}、\texttt{results/pareto\_quota\_tdrive.md} \\

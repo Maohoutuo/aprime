@@ -81,6 +81,7 @@ git checkout -b exp/theory-v2 archive-v1
 | **重叠固定预算边界（合成）** | `run_overlap_budget_boundary.py` | `A/results/overlap_budget_boundary.{json,md}` | **3 组配置，合计 950 实例** | **关键边界**：预算设为 exact OPT 时贪心假阴性率 17.7%/36.0%/43.5%；对数界违反 0；贪心不是预算内可行性完备判定器 |
 | **重叠近似（真实轨迹）** | `run_overlap_real.py` | `A/results/overlap_real.{json,md}` | **T-Drive 10 格（θ=0.3/0.6，各 5）** | 假阴性率 0.0；greedy/OPT 均值 1.0；真实轨迹但偏好合成，capability×空间半区重叠标签 |
 | **对数界紧性搜索** | `run_overlap_tightness_search.py` | `A/results/overlap_tightness_search.{json,md}` | **6 个 Q，各 1000 搜索实例** | **未找到紧例**：ratio 1.50–1.67，未随 Q 增长；不构成更强上界或紧性结论 |
+| **有界重叠 HΔ 常数近似** | `run_overlap_bounded_delta.py` | `A/results/overlap_bounded_delta_{singleton,nosingleton}.md` | **Δ=1–8，各 200 实例，Q=12** | **受限常数界**：每位参与者≤Δ 个群体、每组下界 1 时贪心不超 HΔ·OPT，HΔ 违反 0；LP 阈值 τ=1/Δ 实际出现漏覆盖（Δ=3 时 1/200），不保证可行性恢复 |
 
 ### D. 公平性与配额
 
@@ -220,28 +221,21 @@ LLM 相关需要 `.env` 里的 `SILICONFLOW_API_KEY`；模板见 `agentsense/.en
 | 1 | **帕雷托最小松弛证书** | `results/pareto_relaxation.{json,md}` + 命题 | **已完成（archive-v2）** |
 | 2 | **多资源预算下的 $\kappa_{\mathrm{eff}}$** | `results/multi_resource_kappa.{json,md}` | **已完成（archive-v3）** |
 | 3 | **动态增量诊断** | `results/incremental_diagnosis.{json,md}` | **已完成（archive-v4）** |
-| 4 | 重叠结构近似算法 | `results/overlap_approx.{json,md}` + 对数保证 | **已完成（archive-v5）** |
+| 4 | 重叠结构近似算法 | `results/overlap_approx.{json,md}` + 对数保证 + 有界重叠 HΔ 常数界 | **已完成（archive-v8）** |
 
-### 方向 A 的边界与更难尝试（archive-v7）
+### 方向 A 的边界与更难尝试（archive-v8）
 
-`results/overlap_approx.{json,md}` 中的基础结论仍有效：`f(S)=Σ_g min(L_g,|S∩g|)`
-单调子模，标准贪心给出 `(1+ln Q)·OPT` 对数界；它不自动提供固定预算下的完备判定。
+`results/overlap_approx.{json,md}` 中的基础结论仍有效：`f(S)=Σ_g min(L_g,|S∩g|)` 单调子模，标准贪心给出 `(1+ln Q)·OPT` 对数界；它不自动提供固定预算下的完备判定。
 
-**固定预算结果** `results/overlap_budget_boundary.{json,md}`：预算设为 exact OPT，三组共 950 例，
-贪心假阴性率 **17.7% / 36.0% / 43.5%**；对数界违反 0 次。结论：exact/MILP 仍需负责可行性，
-贪心只负责构造近似方案。
+**固定预算结果** `results/overlap_budget_boundary.{json,md}`：预算设为 exact OPT，三组共 950 例，贪心假阴性率 **17.7% / 36.0% / 43.5%**；对数界违反 0 次。结论：exact/MILP 仍需负责可行性，贪心只负责构造近似方案。
 
-**真实轨迹结果** `results/overlap_real.{json,md}`：T-Drive 真实轨迹、合成偏好，capability ×
-空间半区重叠标签，10 格中假阴性 0，greedy/OPT=1.0。仅为该轨迹和几何分组的结果，不能外推真实公平性。
+**真实轨迹结果** `results/overlap_real.{json,md}`：T-Drive 真实轨迹、合成偏好，capability × 空间半区重叠标签，10 格中假阴性 0，greedy/OPT=1.0。仅为该轨迹和几何分组的结果，不能外推真实公平性。
 
-**最坏例搜索** `results/overlap_tightness_search.{json,md}`：Q=4/6/8/10/12/16，各 1000 个
-weighted-set-cover 随机实例，最好 greedy/OPT 依次 **1.667/1.500/1.667/1.667/1.625/1.571**；
-没有随 Q 增长，也未接近 `1+ln Q`。这是**搜索失败/边界证据**，不证明结构拥有更强上界，
-也不支持紧性主张。当前只尝试了随机搜索，尚未构造经典加权集合覆盖的显式谐波紧例。
+**对数界紧性搜索** `results/overlap_tightness_search.{json,md}`：Q=4/6/8/10/12/16，各 1000 个 weighted-set-cover 随机实例，最好 greedy/OPT 依次 **1.667/1.500/1.667/1.667/1.625/1.571**；没有随 Q 增长，也未接近 `1+ln Q`。这是**搜索失败/边界证据**，不证明结构拥有更强上界，也不支持紧性主张。
 
-**下一理论路线评估**：一般 set cover 是该模型的特例（所有 `L_g=1`），因此无额外限制时，
-除非 `P=NP`，不应期待与 Q 无关的常数近似。常数近似需要限制重叠度/集合大小/配额，或加入
-可证明的 LP 舍入条件；这会是另一个带条件的命题，不得与当前一般性对数界混写。
+**有界重叠 HΔ 常数界** `results/overlap_bounded_delta_*.md`：L_g=1、每位参与者≤Δ 个群体、单预算，Δ=1/2/3/4/6/8 各 200 实例，Q=12。贪心在所有实例中 cost ≤ H_Δ·OPT（HΔ 违反 0）；但 HΔ 经验值远低（比值均值约 1.00–1.09），实例偏容易，**不说明界紧**。LP 阈值舍入 τ=1/Δ 实际出现漏覆盖（无单体集合构造下，Δ=3 时 1/200），直接说明该舍入不能单独恢复可行解。
+
+**诚实边界**：得到的是条件性常数界（需 Δ 固定、L_g=1）和对数界，不是无条件常数近似；上界（`upper`）与多资源预算明确不支持（抛 `ValueError`）；固定预算下贪心可有假阴性，不能替代 exact/MILP 判定。
 
 **新实验的硬性要求**（从现在起适用）：
 

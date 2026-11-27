@@ -29,7 +29,7 @@
 \maketitle
 
 \begin{abstract}
-面向群体公平的空间众包个性化任务选择，在可行性层面存在一个被忽视的二分：同一个“公平配额没满足”的指标，既可能来自“配额本身在该预算下买不起”（定义层不可行），也可能来自“问题可解但方法没做到”（算法层失败）。二者混报会系统性低估方法在真正可解实例上的表现。本文先建立可行性理论：证明当群体构成\textbf{划分}时可行性可在 $O(n\log n)$ 内闭式判定并自带见证解（命题~\ref{prop:partition}）；证明群体\textbf{重叠}时必要条件不再充分（命题~\ref{prop:overlap}）且判定是 NP-hard（命题~\ref{prop:nphard}）；给出满足下界的\textbf{两阶段贪心}完备性（命题~\ref{prop:twostage}）与\textbf{预算感知配额} $\kappa_{\mathrm{eff}}$ 的精确计算（命题~\ref{prop:kappa}）。在此基础上，把“公平配额—覆盖—可行率”的取舍做在真实 T-Drive 数据上：硬比例配额在 $\theta=0.9$ 时几乎不可行，松配额反而因取整把公平搞反；两阶段贪心在可行实例上硬下界违约率为 $0$、覆盖接近软配额方法。分区预算实验进一步表明把多资源预算折成单一总量会把 $11.1\%$ 的不可行实例误判为可行，故诊断必须以 MILP 为后端并输出可复核的不可行证书。我们将真实 T-Drive 参与者放大到 $480$ 人，诊断仍在毫秒级。
+面向群体公平的空间众包个性化任务选择，在可行性层面存在一个被忽视的二分：同一个“公平配额没满足”的指标，既可能来自“配额本身在该预算下买不起”（定义层不可行），也可能来自“问题可解但方法没做到”（算法层失败）。二者混报会系统性低估方法在真正可解实例上的表现。本文先建立可行性理论：证明当群体构成\textbf{划分}时可行性可在 $O(n\log n)$ 内闭式判定并自带见证解（命题~\ref{prop:partition}）；证明群体\textbf{重叠}时必要条件不再充分（命题~\ref{prop:overlap}）且判定是 NP-hard（命题~\ref{prop:nphard}）；给出满足下界的\textbf{两阶段贪心}完备性（命题~\ref{prop:twostage}）与\textbf{预算感知配额} $\kappa_{\mathrm{eff}}$ 的精确计算（命题~\ref{prop:kappa}）。在此基础上，把“公平配额—覆盖—可行率”的取舍做在真实 T-Drive 数据上：硬比例配额在 $\theta=0.9$ 时几乎不可行，松配额反而因取整把公平搞反；两阶段贪心在可行实例上硬下界违约率为 $0$、覆盖接近软配额方法。分区预算实验进一步表明把多资源预算折成单一总量会把 $11.1\%$ 的不可行实例误判为可行，故诊断必须以 MILP 为后端并输出可复核的不可行证书。对重叠群体下界，本文给出边际增益/成本贪心的 $(1+\ln Q)$ 对数近似成本保证；但固定预算实验显示，在预算恰为 exact 最低成本的 928 个可行合成实例中，贪心有 32.0\% 假阴性，因此不能代替 exact/MILP 可行性判定。有限搜索未找到接近该对数界的紧例，不据此主张界紧。若把问题限制在“每位参与者至多属于 $\Delta$ 个群体且每组下界为 1”的受限子类，贪心改为 $H_\Delta$ 的常数近似（命题~\ref{prop:bounded-delta}），但这不成立于一般重叠结构；真实 T-Drive 参与者规模实验达到 $480$ 人，诊断均值 $0.12$~s。
 
 \vspace{0.6em}
 \noindent\textbf{关键词：} 群体公平；个性化任务选择；可行性诊断；预算感知配额；空间众包
@@ -48,7 +48,7 @@
 
 \textbf{命题~\ref{prop:twostage}的覆盖保证须分预算口径。} 当预留损耗 $\Delta=0$ 时，增量阶段的界取决于预算口径：\emph{基数}口径下可行域是划分拟阵的截断，纯增益贪心保证 $1/2$ 的增量保留（**不是**均匀拟阵的 $1-1/e$）；\emph{步数}口径下是背包，简单密度贪心**无常数保证**（附录构造性反例比值可任意趋 $0$），要 $(1-1/e)$ 须改用 Sviridenko 型枚举贪心。本文实现为简单密度贪心，故步数口径只报告经验比值（QG/精确解覆盖比最小 $0.89$），作为经验而非定理陈述。
 
-\textbf{重叠结构仍需 MILP。} 命题~\ref{prop:partition}的闭式判定不能推广到重叠分组（命题~\ref{prop:nphard}），此时诊断以后端 MILP 为主，并以逐资源/逐维度证书区分“定义层不可行”与“算法失败”。
+\textbf{重叠结构仍需 MILP。} 命题~\ref{prop:partition}的闭式判定不能推广到重叠分组（命题~\ref{prop:nphard}）。命题~\ref{prop:overlap-greedy}的 $(1+\ln Q)$ 界是满足群体下界的\emph{最小成本覆盖近似保证}，并非给定预算 $B$ 的可行性判定保证；实验中 exact 可行但贪心成本超过 $B=\mathrm{OPT}$ 的比例为 32.0\%。因此重叠分组的预算可行性诊断仍以后端 MILP/精确搜索为准，贪心只用于构造近似方案。有限随机搜索未找到接近 $1+\ln Q$ 的实例，不能视为紧性证据。
 
 \begin{thebibliography}{9}
 \bibitem{tdrive} Yuan J., Zheng Y., Zhang C., Xie W., Xie X., Sun G., Huang Y. T-Drive: Driving Directions Based on Taxi Trajectories. In \emph{Proceedings of the 18th SIGSPATIAL International Conference on Advances in Geographic Information Systems (ACM SIGSPATIAL GIS '10)}, pp. 99--108, 2010. DOI: \href{https://doi.org/10.1145/1869790.1869807}{10.1145/1869790.1869807}.

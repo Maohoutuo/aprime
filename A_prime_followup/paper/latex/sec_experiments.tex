@@ -15,6 +15,8 @@
 
 \textbf{指标}。覆盖率、名额偏差（名额份额与人数份额的 L1 距离，越小越公平）、可行率、\texttt{floor\_ok}、配额可行率、耗时。
 
+\textbf{实验对算法的定位。} 方向 A 的贪心针对重叠群体下界构造近似成本方案，其理论保证见命题~\ref{prop:overlap-greedy}。该保证不可解释为固定预算下的完备可行性判定：精确可行的实例上，若贪心成本超过预算，仍会产生假阴性；重叠可行性判断仍由 exact/MILP 后端负责。
+
 \subsection{可行性诊断验证（任务二）}
 
 \texttt{results/feasibility\_diagnostics.{json,md}}，共 302 个小实例（手工构造 8 + 随机 300，跳过 6 个规格非法实例），其中可行 154、快速筛查判不可行 144、需精确搜索才判不可行 4。
@@ -33,6 +35,62 @@ MILP 后端对照同一 oracle & 不一致 0 \\
 \end{center}
 
 手工冲突实例（选）：缺人组（阈值降幅 $0.3$、下界削减 1）、超预算组（预算增量 $2.0$）、阈值过严组（阈值降幅 $0.1$）、组合冲突组（预算增量 $1.0$）、重叠分组组合冲突（预算增量 $1.0$、下界削减 1）。每例均给出三种单维度最小松弛建议，且按建议改动后确实可行。
+
+\subsection{重叠配额贪心：近似成本与固定预算边界}
+\label{subsec:overlap-greedy}
+
+命题~\ref{prop:overlap-greedy}给出的是\textbf{最小成本覆盖}的对数近似界，而不是预算可行性判定保证。为直接区分两者，\texttt{results/overlap\_budget\_boundary.md} 对每个合成实例先用 MILP 求精确最小成本 $\mathrm{OPT}$，再设预算 $B=\mathrm{OPT}$。此时 exact 必然判可行；若贪心成本大于 $B$，则记为固定预算假阴性。
+
+\begin{center}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{rrrrrrrr}
+\toprule
+参与者数 $n$ & 群体数 & 重叠概率 & 实例数 & exact 可行 & 贪心假阴性 & 假阴性率 & 界违反 \\
+\midrule
+14 & 4 & 0.45 & 300 & 300 & 53 & 17.67\% & 0 \\
+12 & 6 & 0.35 & 400 & 389 & 140 & 35.99\% & 0 \\
+18 & 8 & 0.25 & 250 & 239 & 104 & 43.51\% & 0 \\
+\midrule
+合计 & -- & -- & 950 & 928 & 297 & 32.00\% & 0 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+在 928 个 exact 可行实例中，297 个（32.00\%）贪心方案成本高于 $\mathrm{OPT}=B$，因此贪心若单独用于预算判定会误报不可行。三个配置的 greedy/OPT 均值为 1.053、1.067、1.076，最大值分别为 1.667、1.571、1.467；所有实例均未违反 $1+\ln Q$ 界。这里的假阴性率是指定合成生成过程下的结果，不是实际业务误判率。
+
+\paragraph{真实轨迹派生重叠标签。} 另在 T-Drive 轨迹上构造 capability 档与空间东西半区的交叉重叠群体（每组下界 1），满意度/偏好仍为合成。10 个格（$\theta=0.3,0.6$，各 5 实例）中，预算设为 MILP 精确 OPT，贪心假阴性为 0，greedy/OPT 均为 1.0。该结果只适用于这组轨迹与几何分组定义；东西半区不是社会群体，不能作为真实偏好公平性的验证。
+
+\paragraph{对数界紧性搜索。} 对 $Q\in\{4,6,8,10,12,16\}$ 各搜索 1000 个加权集合覆盖嵌入实例，并用 MILP 计算 OPT。各 $Q$ 搜到的最佳 greedy/OPT 为 1.667、1.500、1.667、1.667、1.625、1.571，未显示随 $Q$ 增长，也未接近 $1+\ln Q$。这是有限随机搜索的\textbf{未找到紧例}，不能据此证明更强近似界；本文不把它表述为紧性证据。详见 \texttt{results/overlap\_tightness\_search.md}。
+
+\paragraph{结论与算法使用边界。} 重叠配额下该贪心可作满足下界的近似成本构造方法；固定预算是否可行则必须由 exact/MILP 判定。实验结果不支持将贪心作为完整可行性诊断器，也没有提供对数界紧性的实证证明。
+
+\paragraph{结论与算法使用边界。} 重叠配额下该贪心可作满足下界的近似成本构造方法；固定预算是否可行则必须由 exact/MILP 判定。实验结果不支持将贪心作为完整可行性诊断器，也没有提供对数界紧性的实证证明。
+
+\subsection{有界重叠：$H_\Delta$ 常数近似与 LP 舍入审计}
+\label{subsec:bounded-delta}
+
+命题~\ref{prop:bounded-delta}给出了有界重叠下的条件性常数近似：每位参与者最多属于 $\Delta$ 个群体、每组下界 1 时，贪心成本不超过 $H_\Delta\cdot\mathrm{OPT}$。本实验专门验证该受限子类，并审计 LP 阈值舍入是否可直接恢复可行解。
+
+两种构造方式：一是每组都加入单体集合，LP 容易取整数解；二是仅用多集合成员覆盖（无单体），LP 更可能出现分数解，用于更严苛的阈值舍入审计。每组 $Q=12$ 个群体、40 名参与者，各 $\Delta$ 搜 200 个随机实例，用 MILP 求 $\mathrm{OPT}$。
+
+\begin{center}
+\small
+\begin{tabular}{rrrrrrr}
+\toprule
+$\Delta$ & $H_\Delta$ & 实例数 & greedy/OPT 均值 & greedy/OPT 最大 & $H_\Delta$ 违反 & 阈值舍入漏覆盖 \\
+\midrule
+1 & 1.000 & 200 & 1.0000 & 1.0000 & 0 & 0 \\
+2 & 1.500 & 200 & 1.0380 & 1.1875 & 0 & 0 \\
+3 & 1.833 & 200 & 1.0667 & 1.3333 & 0 & 1 \\
+4 & 2.083 & 200 & 1.0731 & 1.4615 & 0 & 0 \\
+6 & 2.450 & 200 & 1.0716 & 1.5000 & 0 & 0 \\
+8 & 2.718 & 200 & 1.0595 & 1.5000 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+表中为“每组加入单体集合”的构造（\texttt{results/overlap\_bounded\_delta\_singleton.md}）。另做的“仅多集合覆盖、无单体集合”构造（\texttt{overlap\_bounded\_delta\_nosingleton.md}）在 $\Delta=3$ 上同样出现 1/200 漏覆盖，$\Delta=8$ 时 greedy/OPT 最大达 2.000。核心结论：所有实例的 greedy/OPT 均远小于 $H_\Delta$ 且未出现 $H_\Delta$ 违反；但阈值舍入确有漏覆盖实例，直接说明取 $x_u\ge1/\Delta$ 不保证覆盖全部群体。
 
 \subsection{GQC 四象限与配额压缩}
 
