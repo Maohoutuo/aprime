@@ -77,6 +77,7 @@ git checkout -b exp/theory-v2 archive-v1
 | Porto 跨数据集 | 同上 `--dataset porto` | `A/results/real_scale_feasibility_porto.{json,md}` | 60–240 人 | 正面（OD-only 口径）：72 格中 71 格 ≤0.014 s，**1 格离群 4.75 s** |
 | Porto 可行性 | `run_real_feasibility.py` | `A/results/real_porto_feasibility.{json,md}` | — | 正面 |
 | **规模压力（合成）** | `run_scale_stress.py` | `A/results/scale_stress.{json,md}` | **1000/2000/5000 人，各 3 实例** | **负面（诚实）**：诊断 0.90→1.44→**8.77 s**（约 $O(n^{1.9})$）；构建 80→165→468 s 才是瓶颈；内存 172→468→**2209 MB** |
+| **重叠近似（合成）** | `run_overlap_approx.py` | `A/results/overlap_approx.{json,md}` | **300–400 实例，n=10–20，g=3–6** | **正面但不常数**：贪心对可行实例失败 0 次；经验比均值 1.04–1.06、最大 1.50–1.67（相对 MILP 精确 OPT）；对数保证 `1+ln Q`，不是常数；max-group 下界最差 5.0，偏松 |
 
 ### D. 公平性与配额
 
@@ -213,10 +214,24 @@ LLM 相关需要 `.env` 里的 `SILICONFLOW_API_KEY`；模板见 `agentsense/.en
 
 | 优先级 | 方向 | 目标产物 | 状态 |
 |---|---|---|---|
-| 1 | **帕雷托最小松弛证书**：把三维松弛 $(\Delta_B,\Delta_\theta,\Delta_L)$ 的帕雷托前沿算出来，替代当前"三种单维最小松弛" | `results/pareto_relaxation.{json,md,png}` + 命题 | 未开始 |
-| 2 | **多资源预算下的 $\kappa_{\mathrm{eff}}$**：向量预算 $\vec C$ 下的可行比例区间与帕雷托前沿 | `results/multi_resource_kappa.{json,md}` + 命题 | 未开始 |
-| 3 | **动态增量诊断**：参与者增删时 $O(\log n)$/$O(\sqrt n)$ 维护可行性与 $\kappa_{\mathrm{eff}}$ | 增量结构与摊还分析 + 对比实验 | 未开始 |
-| 4 | 重叠结构近似算法（高风险） | 常数近似 + 紧性反例 | 暂缓 |
+| 1 | **帕雷托最小松弛证书** | `results/pareto_relaxation.{json,md}` + 命题 | **已完成（archive-v2）** |
+| 2 | **多资源预算下的 $\kappa_{\mathrm{eff}}$** | `results/multi_resource_kappa.{json,md}` | **已完成（archive-v3）** |
+| 3 | **动态增量诊断** | `results/incremental_diagnosis.{json,md}` | **已完成（archive-v4）** |
+| 4 | 重叠结构近似算法 | `results/overlap_approx.{json,md}` + 对数保证 | **已完成（archive-v5）** |
+
+### 方向 A 的结论（archive-v5）
+
+`results/overlap_approx.{json,md}`。对重叠下界覆盖，`f(S)=Σ_g min(L_g,|S∩g|)`
+单调子模，目标 `Q=Σ_g L_g`，因此标准子模集合覆盖贪心适用：
+**成本 ≤ (1+ln Q)·OPT**（Wolsey 界，对数而非常数）。
+
+四组实验（300/400/300/250 实例，n=10–20，g=3–6）：
+* 可行实例上**贪心失败 0 次**（枚举 oracle 判定）；
+* 相对 MILP 精确 OPT 的**经验比均值 1.04–1.06、最大 1.50–1.67**；
+* 相对 max-group 下界最差达 **5.0**——该下界很松，不能用来宣称近似质量。
+
+**诚实边界**：得到的是**对数**保证而非常数近似；上界（`upper`）与多资源预算
+明确不支持（抛 `ValueError`）；经验比的最大值只有下界意义，不是上界定理。
 
 **新实验的硬性要求**（从现在起适用）：
 
