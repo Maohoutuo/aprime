@@ -77,7 +77,9 @@ git checkout -b exp/theory-v2 archive-v1
 | Porto 跨数据集 | 同上 `--dataset porto` | `A/results/real_scale_feasibility_porto.{json,md}` | 60–240 人 | 正面（OD-only 口径）：72 格中 71 格 ≤0.014 s，**1 格离群 4.75 s** |
 | Porto 可行性 | `run_real_feasibility.py` | `A/results/real_porto_feasibility.{json,md}` | — | 正面 |
 | **规模压力（合成）** | `run_scale_stress.py` | `A/results/scale_stress.{json,md}` | **1000/2000/5000 人，各 3 实例** | **负面（诚实）**：诊断 0.90→1.44→**8.77 s**（约 $O(n^{1.9})$）；构建 80→165→468 s 才是瓶颈；内存 172→468→**2209 MB** |
-| **重叠近似（合成）** | `run_overlap_approx.py` | `A/results/overlap_approx.{json,md}` | **300–400 实例，n=10–20，g=3–6** | **正面但不常数**：贪心对可行实例失败 0 次；经验比均值 1.04–1.06、最大 1.50–1.67（相对 MILP 精确 OPT）；对数保证 `1+ln Q`，不是常数；max-group 下界最差 5.0，偏松 |
+| **重叠近似（合成）** | `run_overlap_approx.py` | `A/results/overlap_approx.{json,md}` | **1250 实例，n=10–20，g=3–6** | **正面但非常数**：贪心对可行实例失败 0 次；经验比均值 1.043、最大 1.667（相对 MILP 精确 OPT）；对数保证 `1+ln Q`，不是常数；max-group 下界最差 5.0，偏松 |
+| **重叠固定预算边界（合成）** | `run_overlap_budget_boundary.py` | `A/results/overlap_budget_boundary.{json,md}` | **3 组配置，合计 950 实例** | **关键边界**：预算设为 exact OPT 时贪心假阴性率 17.7%/36.0%/43.5%；对数界违反 0；贪心不是预算内可行性完备判定器 |
+| **重叠近似（真实轨迹）** | `run_overlap_real.py` | `A/results/overlap_real.{json,md}` | **T-Drive 10 格（θ=0.3/0.6，各 5）** | 假阴性率 0.0；greedy/OPT 均值 1.0；真实轨迹但偏好合成，capability×空间半区重叠标签 |
 
 ### D. 公平性与配额
 
@@ -219,19 +221,30 @@ LLM 相关需要 `.env` 里的 `SILICONFLOW_API_KEY`；模板见 `agentsense/.en
 | 3 | **动态增量诊断** | `results/incremental_diagnosis.{json,md}` | **已完成（archive-v4）** |
 | 4 | 重叠结构近似算法 | `results/overlap_approx.{json,md}` + 对数保证 | **已完成（archive-v5）** |
 
-### 方向 A 的结论（archive-v5）
+### 方向 A 的结论（archive-v6）
 
-`results/overlap_approx.{json,md}`。对重叠下界覆盖，`f(S)=Σ_g min(L_g,|S∩g|)`
+`results/overlap_approx.{json,md}`：对重叠下界覆盖，`f(S)=Σ_g min(L_g,|S∩g|)`
 单调子模，目标 `Q=Σ_g L_g`，因此标准子模集合覆盖贪心适用：
 **成本 ≤ (1+ln Q)·OPT**（Wolsey 界，对数而非常数）。
 
-四组实验（300/400/300/250 实例，n=10–20，g=3–6）：
-* 可行实例上**贪心失败 0 次**（枚举 oracle 判定）；
-* 相对 MILP 精确 OPT 的**经验比均值 1.04–1.06、最大 1.50–1.67**；
-* 相对 max-group 下界最差达 **5.0**——该下界很松，不能用来宣称近似质量。
+* 1250 实例（n=10–20，g=3–6）：可行实例上**贪心失败 0 次**；
+* 相对 MILP 精确 OPT 的**经验比均值 1.043、最大 1.667**；
+* max-group 下界最差达 **5.0**，偏松，不能单独宣称近似质量。
+
+`results/overlap_budget_boundary.{json,md}`：预算设为 exact OPT，这是固定预算可行性问题：
+
+* 950 实例（三组 n/g/p 配置）：**贪心假阴性率 17.7% / 36.0% / 43.5%**；
+* 对数界违反：**0 次**，即实现符合 `1+ln(Q)`；
+* 结论：贪心不是固定预算下的完备可行性判定器；必须先用 exact/MILP 判可行性。
+
+`results/overlap_real.{json,md}`：T-Drive 真实轨迹，合成偏好，capability 档 × 空间东西半区重叠标签：
+
+* 10 格（θ=0.3/0.6，各 5 实例）：假阴性率 **0.0**，greedy/OPT 均值 **1.0**；
+* 口径限制：GPS 轨迹真实，满意度合成；东西半区是几何分区，不是社会群体。
 
 **诚实边界**：得到的是**对数**保证而非常数近似；上界（`upper`）与多资源预算
-明确不支持（抛 `ValueError`）；经验比的最大值只有下界意义，不是上界定理。
+明确不支持（抛 `ValueError`）；经验比的最大值只有下界意义，不是上界定理；固定预算下贪心可有
+假阴性，不能替代 exact/MILP 判定。
 
 **新实验的硬性要求**（从现在起适用）：
 

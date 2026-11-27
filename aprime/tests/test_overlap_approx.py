@@ -61,8 +61,49 @@ def test_overlap_greedy_marks_budget_overrun_infeasible():
     problem.cfg.budget = 2.0
     groups = {"w0": ("a",), "w1": ("a",), "w2": ("b",)}
     result = greedy_overlap_cover(problem, QuotaSpec(lower={"a": 1, "b": 1}), groups)
-    assert result.cost > problem.budget
+    assert result.cost > problem.cfg.budget
     assert not result.feasible
+
+
+def test_capped_group_coverage_is_submodular():
+    groups = {"w0": ("a", "b"), "w1": ("a",), "w2": ("b",)}
+    lower = {"a": 1, "b": 2}
+
+    def utility(wids):
+        return sum(min(lower[g], sum(g in groups[w] for w in wids))
+                   for g in lower)
+
+    # Exhaustively verify diminishing returns for all A subseteq B and x outside B.
+    universe = set(groups)
+    for a_mask in range(1 << len(universe)):
+        A = {w for i, w in enumerate(sorted(universe)) if a_mask & (1 << i)}
+        for b_mask in range(1 << len(universe)):
+            B = {w for i, w in enumerate(sorted(universe)) if b_mask & (1 << i)}
+            if not A.issubset(B):
+                continue
+            for x in universe - B:
+                assert utility(A | {x}) - utility(A) >= utility(B | {x}) - utility(B)
+
+
+def test_exact_min_cost_matches_greedy_on_shared_cover():
+    from aprime.solvers.overlap_approx import exact_min_cost
+
+    problem = _problem()
+    groups = {"w0": ("a", "b"), "w1": ("a",), "w2": ("b",)}
+    spec = QuotaSpec(lower={"a": 1, "b": 1})
+    exact_ok, exact_cost, _ = exact_min_cost(problem, spec, groups)
+    approx = greedy_overlap_cover(problem, spec, groups)
+    assert exact_ok and approx.feasible
+    assert approx.cost == exact_cost == 1.0
+
+
+def test_upper_quota_is_explicitly_unsupported():
+    import pytest
+
+    problem = _problem()
+    groups = {"w0": ("a", "b"), "w1": ("a",), "w2": ("b",)}
+    with pytest.raises(ValueError, match="lower quotas only"):
+        greedy_overlap_cover(problem, QuotaSpec(lower={"a": 1}, upper={"a": 1}), groups)
 
 
 def test_overlap_result_is_deterministic():

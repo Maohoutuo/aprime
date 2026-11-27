@@ -1,0 +1,399 @@
+{
+  "provenance": {
+    "kind": "real trajectory derived overlap experiment",
+    "trajectory": "T-Drive real GPS trajectories",
+    "preferences": "synthetic",
+    "grouping": "capability eligibility tier x spatial east/west from candidate cells",
+    "note": "overlapping group quotas, exact min cost by MILP; budget set to OPT"
+  },
+  "config": {
+    "dataset": "tdrive",
+    "scale": "small",
+    "n_workers": 60,
+    "k": 12,
+    "thetas": [
+      0.3,
+      0.6
+    ],
+    "instances": 5
+  },
+  "summary": {
+    "n_valid": 10,
+    "greedy_budget_false_negatives": 0,
+    "false_negative_rate": 0.0,
+    "ratio_mean": 1.0,
+    "ratio_max": 1.0
+  },
+  "rows": [
+    {
+      "theta": 0.3,
+      "instance": 0,
+      "dataset": "tdrive",
+      "scale": "small",
+      "n_workers": 60,
+      "n_groups": 4,
+      "groups": [
+        "cap:ample",
+        "cap:tight",
+        "cap:two",
+        "region:west"
+      ],
+      "lower": {
+        "cap:ample": 1,
+        "cap:tight": 1,
+        "cap:two": 1,
+        "region:west": 1
+      },
+      "exact_feasible": true,
+      "opt_cost": 9.0,
+      "opt_wids": [
+        "t044",
+        "t056",
+        "t059"
+      ],
+      "greedy_cost": 9.0,
+      "greedy_ratio": 1.0,
+      "greedy_feasible_at_opt_budget": true,
+      "budget_false_negative": false,
+      "greedy_selected": [
+        "t044",
+        "t056",
+        "t059"
+      ],
+      "provenance": "real T-Drive trajectories; synthetic preference scores; capability x spatial-half overlapping groups"
+    },
+    {
+      "theta": 0.3,
+      "instance": 1,
+      "dataset": "tdrive",
+      "scale": "small",
+      "n_workers": 58,
+      "n_groups": 4,
+      "groups": [
+        "cap:ample",
+        "cap:tight",
+        "cap:two",
+        "region:west"
+      ],
+      "lower": {
+        "cap:ample": 1,
+        "cap:tight": 1,
+        "cap:two": 1,
+        "region:west": 1
+      },
+      "exact_feasible": true,
+      "opt_cost": 9.0,
+      "opt_wids": [
+        "t014",
+        "t024",
+        "t050"
+      ],
+      "greedy_cost": 9.0,
+      "greedy_ratio": 1.0,
+      "greedy_feasible_at_opt_budget": true,
+      "budget_false_negative": false,
+      "greedy_selected": [
+        "t014",
+        "t024",
+        "t050"
+      ],
+      "provenance": "real T-Drive trajectories; synthetic preference scores; capability x spatial-half overlapping groups"
+    },
+    {
+      "theta": 0.3,
+      "instance": 2,
+      "dataset": "tdrive",
+      "scale": "small",
+      "n_workers": 58,
+      "n_groups": 4,
+      "groups": [
+        "cap:ample",
+        "cap:tight",
+        "cap:two",
+        "region:west"
+      ],
+      "lower": {
+        "cap:ample": 1,
+        "cap:tight": 1,
+        "cap:two": 1,
+        "region:west": 1
+      },
+      "exact_feasible": true,
+      "opt_cost": 9.0,
+      "opt_wids": [
+        "t014",
+        "t062",
+        "t063"
+      ],
+      "greedy_cost": 9.0,
+      "greedy_ratio": 1.0,
+      "greedy_feasible_at_opt_budget": true,
+      "budget_false_negative": false,
+      "greedy_selected": [
+        "t014",
+        "t062",
+        "t063"
+      ],
+      "provenance": "real T-Drive trajectories; synthetic preference scores; capability x spatial-half overlapping groups"
+    },
+    {
+      "theta": 0.3,
+      "instance": 3,
+      "dataset": "tdrive",
+      "scale": "small",
+      "n_workers": 60,
+      "n_groups": 4,
+      "groups": [
+        "cap:ample",
+        "cap:tight",
+        "cap:two",
+        "region:west"
+      ],
+      "lower": {
+        "cap:ample": 1,
+        "cap:tight": 1,
+        "cap:two": 1,
+        "region:west": 1
+      },
+      "exact_feasible": true,
+      "opt_cost": 9.0,
+      "opt_wids": [
+        "t036",
+        "t055",
+        "t058"
+      ],
+      "greedy_cost": 9.0,
+      "greedy_ratio": 1.0,
+      "greedy_feasible_at_opt_budget": true,
+      "budget_false_negative": false,
+      "greedy_selected": [
+        "t036",
+        "t055",
+        "t058"
+      ],
+      "provenance": "real T-Drive trajectories; synthetic preference scores; capability x spatial-half overlapping groups"
+    },
+    {
+      "theta": 0.3,
+      "instance": 4,
+      "dataset": "tdrive",
+      "scale": "small",
+      "n_workers": 56,
+      "n_groups": 4,
+      "groups": [
+        "cap:ample",
+        "cap:tight",
+        "cap:two",
+        "region:west"
+      ],
+      "lower": {
+        "cap:ample": 1,
+        "cap:tight": 1,
+        "cap:two": 1,
+        "region:west": 1
+      },
+      "exact_feasible": true,
+      "opt_cost": 9.0,
+      "opt_wids": [
+        "t021",
+        "t060",
+        "t061"
+      ],
+      "greedy_cost": 9.0,
+      "greedy_ratio": 1.0,
+      "greedy_feasible_at_opt_budget": true,
+      "budget_false_negative": false,
+      "greedy_selected": [
+        "t021",
+        "t060",
+        "t061"
+      ],
+      "provenance": "real T-Drive trajectories; synthetic preference scores; capability x spatial-half overlapping groups"
+    },
+    {
+      "theta": 0.6,
+      "instance": 0,
+      "dataset": "tdrive",
+      "scale": "small",
+      "n_workers": 56,
+      "n_groups": 4,
+      "groups": [
+        "cap:ample",
+        "cap:tight",
+        "cap:two",
+        "region:west"
+      ],
+      "lower": {
+        "cap:ample": 1,
+        "cap:tight": 1,
+        "cap:two": 1,
+        "region:west": 1
+      },
+      "exact_feasible": true,
+      "opt_cost": 9.0,
+      "opt_wids": [
+        "t044",
+        "t056",
+        "t059"
+      ],
+      "greedy_cost": 9.0,
+      "greedy_ratio": 1.0,
+      "greedy_feasible_at_opt_budget": true,
+      "budget_false_negative": false,
+      "greedy_selected": [
+        "t044",
+        "t056",
+        "t059"
+      ],
+      "provenance": "real T-Drive trajectories; synthetic preference scores; capability x spatial-half overlapping groups"
+    },
+    {
+      "theta": 0.6,
+      "instance": 1,
+      "dataset": "tdrive",
+      "scale": "small",
+      "n_workers": 54,
+      "n_groups": 4,
+      "groups": [
+        "cap:ample",
+        "cap:tight",
+        "cap:two",
+        "region:west"
+      ],
+      "lower": {
+        "cap:ample": 1,
+        "cap:tight": 1,
+        "cap:two": 1,
+        "region:west": 1
+      },
+      "exact_feasible": true,
+      "opt_cost": 9.0,
+      "opt_wids": [
+        "t004",
+        "t047",
+        "t050"
+      ],
+      "greedy_cost": 9.0,
+      "greedy_ratio": 1.0,
+      "greedy_feasible_at_opt_budget": true,
+      "budget_false_negative": false,
+      "greedy_selected": [
+        "t004",
+        "t047",
+        "t050"
+      ],
+      "provenance": "real T-Drive trajectories; synthetic preference scores; capability x spatial-half overlapping groups"
+    },
+    {
+      "theta": 0.6,
+      "instance": 2,
+      "dataset": "tdrive",
+      "scale": "small",
+      "n_workers": 53,
+      "n_groups": 4,
+      "groups": [
+        "cap:ample",
+        "cap:tight",
+        "cap:two",
+        "region:west"
+      ],
+      "lower": {
+        "cap:ample": 1,
+        "cap:tight": 1,
+        "cap:two": 1,
+        "region:west": 1
+      },
+      "exact_feasible": true,
+      "opt_cost": 9.0,
+      "opt_wids": [
+        "t014",
+        "t046",
+        "t062"
+      ],
+      "greedy_cost": 9.0,
+      "greedy_ratio": 1.0,
+      "greedy_feasible_at_opt_budget": true,
+      "budget_false_negative": false,
+      "greedy_selected": [
+        "t014",
+        "t046",
+        "t062"
+      ],
+      "provenance": "real T-Drive trajectories; synthetic preference scores; capability x spatial-half overlapping groups"
+    },
+    {
+      "theta": 0.6,
+      "instance": 3,
+      "dataset": "tdrive",
+      "scale": "small",
+      "n_workers": 55,
+      "n_groups": 4,
+      "groups": [
+        "cap:ample",
+        "cap:tight",
+        "cap:two",
+        "region:west"
+      ],
+      "lower": {
+        "cap:ample": 1,
+        "cap:tight": 1,
+        "cap:two": 1,
+        "region:west": 1
+      },
+      "exact_feasible": true,
+      "opt_cost": 9.0,
+      "opt_wids": [
+        "t009",
+        "t049",
+        "t055"
+      ],
+      "greedy_cost": 9.0,
+      "greedy_ratio": 1.0,
+      "greedy_feasible_at_opt_budget": true,
+      "budget_false_negative": false,
+      "greedy_selected": [
+        "t009",
+        "t049",
+        "t055"
+      ],
+      "provenance": "real T-Drive trajectories; synthetic preference scores; capability x spatial-half overlapping groups"
+    },
+    {
+      "theta": 0.6,
+      "instance": 4,
+      "dataset": "tdrive",
+      "scale": "small",
+      "n_workers": 49,
+      "n_groups": 4,
+      "groups": [
+        "cap:ample",
+        "cap:tight",
+        "cap:two",
+        "region:west"
+      ],
+      "lower": {
+        "cap:ample": 1,
+        "cap:tight": 1,
+        "cap:two": 1,
+        "region:west": 1
+      },
+      "exact_feasible": true,
+      "opt_cost": 9.0,
+      "opt_wids": [
+        "t018",
+        "t060",
+        "t061"
+      ],
+      "greedy_cost": 9.0,
+      "greedy_ratio": 1.0,
+      "greedy_feasible_at_opt_budget": true,
+      "budget_false_negative": false,
+      "greedy_selected": [
+        "t018",
+        "t060",
+        "t061"
+      ],
+      "provenance": "real T-Drive trajectories; synthetic preference scores; capability x spatial-half overlapping groups"
+    }
+  ]
+}
