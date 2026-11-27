@@ -1,0 +1,3306 @@
+{
+  "provenance": {
+    "dataset": "tdrive",
+    "participants": "real (T-Drive)",
+    "preferences": "synthetic",
+    "urban_attributes": "synthetic"
+  },
+  "config": {
+    "scales": [
+      "small",
+      "medium"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "thetas": [
+      0.0,
+      0.3,
+      0.6,
+      0.9
+    ],
+    "kappa": 0.8,
+    "n_workers": 8,
+    "k_cand": 8
+  },
+  "aggregate": {
+    "a_prime": {
+      "n_cells": 40,
+      "n_failed": 0,
+      "coverage": 39.775,
+      "gap": 0.0566,
+      "cfi_gap": 0.15,
+      "exclusion_gap": -0.0583,
+      "jain_feasible": 0.6662,
+      "floor_ok_rate": 0.45,
+      "feasible_rate": 1.0,
+      "mean_seconds": 9e-05
+    },
+    "gqc": {
+      "n_cells": 40,
+      "n_failed": 0,
+      "coverage": 40.55,
+      "gap": 0.0503,
+      "cfi_gap": 0.1477,
+      "exclusion_gap": -0.0583,
+      "jain_feasible": 0.6641,
+      "floor_ok_rate": 0.45,
+      "feasible_rate": 1.0,
+      "mean_seconds": 0.00101
+    },
+    "mscta": {
+      "n_cells": 40,
+      "n_failed": 0,
+      "coverage": 41.5,
+      "gap": 0.0943,
+      "cfi_gap": 0.1799,
+      "exclusion_gap": -0.1313,
+      "jain_feasible": 0.5161,
+      "floor_ok_rate": 0.325,
+      "feasible_rate": 0.275,
+      "mean_seconds": 0.00011
+    },
+    "caftca": {
+      "n_cells": 40,
+      "n_failed": 0,
+      "coverage": 42.8,
+      "gap": 0.069,
+      "cfi_gap": 0.1421,
+      "exclusion_gap": -0.0021,
+      "jain_feasible": 0.6523,
+      "floor_ok_rate": 0.4,
+      "feasible_rate": 0.525,
+      "mean_seconds": 0.01302
+    },
+    "prop_round_robin": {
+      "n_cells": 40,
+      "n_failed": 0,
+      "coverage": 38.925,
+      "gap": 0.0516,
+      "cfi_gap": 0.1494,
+      "exclusion_gap": 0.0063,
+      "jain_feasible": 0.6552,
+      "floor_ok_rate": 0.475,
+      "feasible_rate": 1.0,
+      "mean_seconds": 0.00031
+    },
+    "fair_greedy_quota": {
+      "n_cells": 40,
+      "n_failed": 0,
+      "coverage": 39.05,
+      "gap": 0.0526,
+      "cfi_gap": 0.1495,
+      "exclusion_gap": 0.0292,
+      "jain_feasible": 0.6519,
+      "floor_ok_rate": 0.475,
+      "feasible_rate": 1.0,
+      "mean_seconds": 0.00031
+    }
+  },
+  "rows": [
+    {
+      "scale": "small",
+      "seed": 0,
+      "theta": 0.0,
+      "n_eligible": 31,
+      "methods": {
+        "a_prime": {
+          "coverage": 32,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.1613,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6119,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 32,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.1613,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6119,
+          "seconds": 0.0013,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 33,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.1613,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6132,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 35,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0417,
+          "cfi_gap": 0.129,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7324,
+          "seconds": 0.0123,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 35,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0417,
+          "cfi_gap": 0.1613,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7296,
+          "seconds": 0.0004,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 35,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0417,
+          "cfi_gap": 0.1613,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7296,
+          "seconds": 0.0003,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "small",
+      "seed": 0,
+      "theta": 0.3,
+      "n_eligible": 31,
+      "methods": {
+        "a_prime": {
+          "coverage": 32,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.1613,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6119,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 32,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.1613,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6119,
+          "seconds": 0.001,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 33,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.1613,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6132,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 35,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0417,
+          "cfi_gap": 0.129,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7324,
+          "seconds": 0.0125,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 35,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0417,
+          "cfi_gap": 0.1613,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7296,
+          "seconds": 0.0003,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 35,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0417,
+          "cfi_gap": 0.1613,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7296,
+          "seconds": 0.0003,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "small",
+      "seed": 0,
+      "theta": 0.6,
+      "n_eligible": 29,
+      "methods": {
+        "a_prime": {
+          "coverage": 32,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.1724,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6119,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 32,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.1724,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6119,
+          "seconds": 0.0009,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 33,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.1724,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6132,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 35,
+          "n_selected": 6,
+          "feasible": false,
+          "floor_ok": true,
+          "gap": 0.0417,
+          "cfi_gap": 0.1379,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7324,
+          "seconds": 0.0127,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0417,
+          "cfi_gap": 0.1724,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.746,
+          "seconds": 0.0003,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0417,
+          "cfi_gap": 0.1724,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.746,
+          "seconds": 0.0003,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "small",
+      "seed": 0,
+      "theta": 0.9,
+      "n_eligible": 14,
+      "methods": {
+        "a_prime": {
+          "coverage": 27,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.1333,
+          "cfi_gap": 0.2143,
+          "exclusion_gap": -0.3333,
+          "jain_feasible": 0.8331,
+          "seconds": 0.0,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 27,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.1333,
+          "cfi_gap": 0.2143,
+          "exclusion_gap": -0.3333,
+          "jain_feasible": 0.8331,
+          "seconds": 0.0004,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 33,
+          "n_selected": 5,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.3333,
+          "cfi_gap": 0.2143,
+          "exclusion_gap": -0.6667,
+          "jain_feasible": 0.6516,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 35,
+          "n_selected": 6,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.3333,
+          "cfi_gap": 0.1429,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.6634,
+          "seconds": 0.0121,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 27,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.1333,
+          "cfi_gap": 0.2143,
+          "exclusion_gap": -0.3333,
+          "jain_feasible": 0.8303,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 27,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.1333,
+          "cfi_gap": 0.2143,
+          "exclusion_gap": -0.3333,
+          "jain_feasible": 0.8303,
+          "seconds": 0.0002,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "small",
+      "seed": 1,
+      "theta": 0.0,
+      "n_eligible": 31,
+      "methods": {
+        "a_prime": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.129,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7339,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.129,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7339,
+          "seconds": 0.001,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 31,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1613,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.5897,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.129,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7339,
+          "seconds": 0.014,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 31,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.0968,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.73,
+          "seconds": 0.0004,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 31,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.0968,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.73,
+          "seconds": 0.0003,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "small",
+      "seed": 1,
+      "theta": 0.3,
+      "n_eligible": 29,
+      "methods": {
+        "a_prime": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0417,
+          "cfi_gap": 0.1379,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7339,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0417,
+          "cfi_gap": 0.1379,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7339,
+          "seconds": 0.0012,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 31,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.1724,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.5897,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0417,
+          "cfi_gap": 0.1379,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7339,
+          "seconds": 0.0126,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 31,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0417,
+          "cfi_gap": 0.1034,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.73,
+          "seconds": 0.0003,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 31,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0417,
+          "cfi_gap": 0.1034,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.73,
+          "seconds": 0.0003,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "small",
+      "seed": 1,
+      "theta": 0.6,
+      "n_eligible": 24,
+      "methods": {
+        "a_prime": {
+          "coverage": 30,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.2083,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7409,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 30,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.2083,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7409,
+          "seconds": 0.0008,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 31,
+          "n_selected": 5,
+          "feasible": false,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.2083,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.5897,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": false,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.125,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7339,
+          "seconds": 0.0117,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 29,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.125,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.7434,
+          "seconds": 0.0003,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 29,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.125,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.7434,
+          "seconds": 0.0003,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "small",
+      "seed": 1,
+      "theta": 0.9,
+      "n_eligible": 7,
+      "methods": {
+        "a_prime": {
+          "coverage": 15,
+          "n_selected": 3,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.0952,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.9969,
+          "seconds": 0.0,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 16,
+          "n_selected": 3,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.0952,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 1.0,
+          "seconds": 0.0002,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 31,
+          "n_selected": 5,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.4667,
+          "cfi_gap": 0.2857,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.6629,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.3333,
+          "cfi_gap": 0.0952,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.9952,
+          "seconds": 0.0119,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 16,
+          "n_selected": 3,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.0952,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 1.0,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 15,
+          "n_selected": 3,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.0952,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.9969,
+          "seconds": 0.0001,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "small",
+      "seed": 2,
+      "theta": 0.0,
+      "n_eligible": 28,
+      "methods": {
+        "a_prime": {
+          "coverage": 34,
+          "n_selected": 7,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1071,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.8564,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 34,
+          "n_selected": 7,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1071,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.8564,
+          "seconds": 0.0014,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": false,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1429,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6055,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 34,
+          "n_selected": 7,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1071,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.8709,
+          "seconds": 0.0125,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 32,
+          "n_selected": 7,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1429,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.8172,
+          "seconds": 0.0004,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 32,
+          "n_selected": 7,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1429,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.8172,
+          "seconds": 0.0003,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "small",
+      "seed": 2,
+      "theta": 0.3,
+      "n_eligible": 27,
+      "methods": {
+        "a_prime": {
+          "coverage": 34,
+          "n_selected": 7,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0179,
+          "cfi_gap": 0.1111,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.8564,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 34,
+          "n_selected": 7,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0179,
+          "cfi_gap": 0.1111,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.8564,
+          "seconds": 0.001,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": false,
+          "floor_ok": true,
+          "gap": 0.0417,
+          "cfi_gap": 0.1481,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6055,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 34,
+          "n_selected": 7,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0179,
+          "cfi_gap": 0.1111,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.8709,
+          "seconds": 0.0126,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 31,
+          "n_selected": 7,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0179,
+          "cfi_gap": 0.1481,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.8733,
+          "seconds": 0.0003,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 31,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.1111,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7467,
+          "seconds": 0.0005,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "small",
+      "seed": 2,
+      "theta": 0.6,
+      "n_eligible": 25,
+      "methods": {
+        "a_prime": {
+          "coverage": 34,
+          "n_selected": 7,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.1029,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.8709,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 34,
+          "n_selected": 7,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.1029,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.8709,
+          "seconds": 0.0011,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": false,
+          "floor_ok": true,
+          "gap": 0.0833,
+          "cfi_gap": 0.16,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6055,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 34,
+          "n_selected": 7,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.1029,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.8709,
+          "seconds": 0.0127,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 30,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.12,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7484,
+          "seconds": 0.0003,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 31,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.12,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7467,
+          "seconds": 0.0003,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "small",
+      "seed": 2,
+      "theta": 0.9,
+      "n_eligible": 15,
+      "methods": {
+        "a_prime": {
+          "coverage": 26,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1667,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.9981,
+          "seconds": 0.0,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 28,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1667,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.9976,
+          "seconds": 0.0005,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.1667,
+          "cfi_gap": 0.2,
+          "exclusion_gap": -0.3333,
+          "jain_feasible": 0.4977,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 34,
+          "n_selected": 7,
+          "feasible": false,
+          "floor_ok": true,
+          "gap": 0.0714,
+          "cfi_gap": 0.1667,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.9961,
+          "seconds": 0.0143,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 28,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1667,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.9976,
+          "seconds": 0.0002,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 27,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1667,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.9979,
+          "seconds": 0.0002,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "small",
+      "seed": 3,
+      "theta": 0.0,
+      "n_eligible": 32,
+      "methods": {
+        "a_prime": {
+          "coverage": 32,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1562,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7387,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 35,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.0938,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.7362,
+          "seconds": 0.0016,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 35,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7258,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 34,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.0938,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.7277,
+          "seconds": 0.013,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1562,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7339,
+          "seconds": 0.0004,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1562,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7339,
+          "seconds": 0.0004,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "small",
+      "seed": 3,
+      "theta": 0.3,
+      "n_eligible": 31,
+      "methods": {
+        "a_prime": {
+          "coverage": 32,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.129,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7387,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 35,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.0968,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.7362,
+          "seconds": 0.0019,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 35,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.129,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7258,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 34,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.0968,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.7277,
+          "seconds": 0.0127,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.129,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7339,
+          "seconds": 0.0004,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.129,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7339,
+          "seconds": 0.0004,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "small",
+      "seed": 3,
+      "theta": 0.6,
+      "n_eligible": 26,
+      "methods": {
+        "a_prime": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0833,
+          "cfi_gap": 0.1154,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7458,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 34,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0833,
+          "cfi_gap": 0.1154,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7456,
+          "seconds": 0.0009,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 35,
+          "n_selected": 6,
+          "feasible": false,
+          "floor_ok": true,
+          "gap": 0.0833,
+          "cfi_gap": 0.1154,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7258,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 34,
+          "n_selected": 6,
+          "feasible": false,
+          "floor_ok": true,
+          "gap": 0.0833,
+          "cfi_gap": 0.1154,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.7277,
+          "seconds": 0.0131,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 32,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0833,
+          "cfi_gap": 0.1154,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.7446,
+          "seconds": 0.0003,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 32,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0833,
+          "cfi_gap": 0.1154,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.7446,
+          "seconds": 0.0003,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "small",
+      "seed": 3,
+      "theta": 0.9,
+      "n_eligible": 9,
+      "methods": {
+        "a_prime": {
+          "coverage": 25,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1333,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.9989,
+          "seconds": 0.0,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 26,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1333,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.9998,
+          "seconds": 0.0003,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 35,
+          "n_selected": 6,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.2333,
+          "cfi_gap": 0.1389,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.7966,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 34,
+          "n_selected": 6,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.2333,
+          "cfi_gap": 0.1389,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.7965,
+          "seconds": 0.0138,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 26,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1333,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.9998,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 26,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1333,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.998,
+          "seconds": 0.0001,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "small",
+      "seed": 4,
+      "theta": 0.0,
+      "n_eligible": 33,
+      "methods": {
+        "a_prime": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1212,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7153,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 37,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1212,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.6833,
+          "seconds": 0.0015,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 31,
+          "n_selected": 5,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1288,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.4624,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 36,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1212,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7456,
+          "seconds": 0.0123,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 35,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1212,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7451,
+          "seconds": 0.0006,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 35,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.1212,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7451,
+          "seconds": 0.0004,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "small",
+      "seed": 4,
+      "theta": 0.3,
+      "n_eligible": 32,
+      "methods": {
+        "a_prime": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.7153,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 37,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.6833,
+          "seconds": 0.0013,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 31,
+          "n_selected": 5,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1562,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.4624,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 36,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.7456,
+          "seconds": 0.0147,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 35,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.7451,
+          "seconds": 0.0004,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 35,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.7451,
+          "seconds": 0.0004,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "small",
+      "seed": 4,
+      "theta": 0.6,
+      "n_eligible": 29,
+      "methods": {
+        "a_prime": {
+          "coverage": 33,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0417,
+          "cfi_gap": 0.1379,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7382,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 35,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0417,
+          "cfi_gap": 0.1379,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7476,
+          "seconds": 0.0011,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 31,
+          "n_selected": 5,
+          "feasible": false,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.1466,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4624,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 36,
+          "n_selected": 6,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.0417,
+          "cfi_gap": 0.1379,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.7456,
+          "seconds": 0.0128,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 30,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.1379,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6246,
+          "seconds": 0.0003,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 30,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.1379,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6246,
+          "seconds": 0.0003,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "small",
+      "seed": 4,
+      "theta": 0.9,
+      "n_eligible": 14,
+      "methods": {
+        "a_prime": {
+          "coverage": 27,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0667,
+          "cfi_gap": 0.1429,
+          "exclusion_gap": 0.3333,
+          "jain_feasible": 0.8316,
+          "seconds": 0.0,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 28,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0667,
+          "cfi_gap": 0.1429,
+          "exclusion_gap": 0.3333,
+          "jain_feasible": 0.8317,
+          "seconds": 0.0005,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 31,
+          "n_selected": 5,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.3333,
+          "cfi_gap": 0.2143,
+          "exclusion_gap": -0.3333,
+          "jain_feasible": 0.4641,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 36,
+          "n_selected": 6,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.1667,
+          "cfi_gap": 0.2143,
+          "exclusion_gap": -0.3333,
+          "jain_feasible": 0.8275,
+          "seconds": 0.0129,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 24,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.1333,
+          "cfi_gap": 0.2143,
+          "exclusion_gap": -0.3333,
+          "jain_feasible": 0.8333,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 27,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0667,
+          "cfi_gap": 0.1429,
+          "exclusion_gap": 0.3333,
+          "jain_feasible": 0.8315,
+          "seconds": 0.0001,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "medium",
+      "seed": 0,
+      "theta": 0.0,
+      "n_eligible": 37,
+      "methods": {
+        "a_prime": {
+          "coverage": 58,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1351,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.6051,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 58,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1351,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.6051,
+          "seconds": 0.0012,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 55,
+          "n_selected": 4,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1982,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.3669,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 57,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1351,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.5955,
+          "seconds": 0.0134,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 57,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1351,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.5764,
+          "seconds": 0.0004,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 57,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1351,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.5764,
+          "seconds": 0.0005,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "medium",
+      "seed": 0,
+      "theta": 0.3,
+      "n_eligible": 36,
+      "methods": {
+        "a_prime": {
+          "coverage": 58,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1389,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.6051,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 58,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1389,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.6051,
+          "seconds": 0.0011,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 55,
+          "n_selected": 4,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1944,
+          "exclusion_gap": 0.75,
+          "jain_feasible": 0.3669,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 57,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1389,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.5955,
+          "seconds": 0.0137,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 57,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1389,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.5764,
+          "seconds": 0.0005,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 57,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1389,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.5764,
+          "seconds": 0.0004,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "medium",
+      "seed": 0,
+      "theta": 0.6,
+      "n_eligible": 29,
+      "methods": {
+        "a_prime": {
+          "coverage": 57,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.075,
+          "cfi_gap": 0.1724,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6118,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 57,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.075,
+          "cfi_gap": 0.1724,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6118,
+          "seconds": 0.001,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 55,
+          "n_selected": 4,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.1954,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.3669,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 57,
+          "n_selected": 5,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.075,
+          "cfi_gap": 0.1724,
+          "exclusion_gap": -0.75,
+          "jain_feasible": 0.5955,
+          "seconds": 0.0136,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 50,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.1466,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.4853,
+          "seconds": 0.0003,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 50,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.1466,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.4853,
+          "seconds": 0.0003,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "medium",
+      "seed": 0,
+      "theta": 0.9,
+      "n_eligible": 16,
+      "methods": {
+        "a_prime": {
+          "coverage": 49,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.1786,
+          "cfi_gap": 0.1875,
+          "exclusion_gap": 0.4167,
+          "jain_feasible": 0.5714,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 49,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.1786,
+          "cfi_gap": 0.1875,
+          "exclusion_gap": 0.4167,
+          "jain_feasible": 0.5714,
+          "seconds": 0.0009,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 55,
+          "n_selected": 4,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.1071,
+          "cfi_gap": 0.2708,
+          "exclusion_gap": -0.4167,
+          "jain_feasible": 0.4193,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 57,
+          "n_selected": 5,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.2857,
+          "cfi_gap": 0.25,
+          "exclusion_gap": -0.75,
+          "jain_feasible": 0.5409,
+          "seconds": 0.014,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 49,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.1786,
+          "cfi_gap": 0.1875,
+          "exclusion_gap": 0.4167,
+          "jain_feasible": 0.5714,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 49,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.1786,
+          "cfi_gap": 0.1875,
+          "exclusion_gap": 0.4167,
+          "jain_feasible": 0.5714,
+          "seconds": 0.0002,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "medium",
+      "seed": 1,
+      "theta": 0.0,
+      "n_eligible": 40,
+      "methods": {
+        "a_prime": {
+          "coverage": 47,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4694,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 50,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4564,
+          "seconds": 0.0013,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 50,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4564,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 50,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4564,
+          "seconds": 0.0126,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 48,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4578,
+          "seconds": 0.0004,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 48,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4578,
+          "seconds": 0.0004,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "medium",
+      "seed": 1,
+      "theta": 0.3,
+      "n_eligible": 40,
+      "methods": {
+        "a_prime": {
+          "coverage": 47,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4694,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 50,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4564,
+          "seconds": 0.0016,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 50,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4564,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 50,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4564,
+          "seconds": 0.0132,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 48,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4578,
+          "seconds": 0.0004,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 48,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4578,
+          "seconds": 0.0004,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "medium",
+      "seed": 1,
+      "theta": 0.6,
+      "n_eligible": 33,
+      "methods": {
+        "a_prime": {
+          "coverage": 47,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1515,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4915,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 47,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1515,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4915,
+          "seconds": 0.001,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 50,
+          "n_selected": 4,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1591,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4564,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 50,
+          "n_selected": 4,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1591,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4564,
+          "seconds": 0.013,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 47,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1515,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4915,
+          "seconds": 0.0003,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 47,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1515,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4915,
+          "seconds": 0.0003,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "medium",
+      "seed": 1,
+      "theta": 0.9,
+      "n_eligible": 22,
+      "methods": {
+        "a_prime": {
+          "coverage": 41,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.375,
+          "cfi_gap": 0.2045,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.4992,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 41,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.2045,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4992,
+          "seconds": 0.0006,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 50,
+          "n_selected": 4,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.1818,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4564,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 50,
+          "n_selected": 4,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.1818,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4564,
+          "seconds": 0.013,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 42,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.1818,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4992,
+          "seconds": 0.0002,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 42,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.1818,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4992,
+          "seconds": 0.0002,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "medium",
+      "seed": 2,
+      "theta": 0.0,
+      "n_eligible": 39,
+      "methods": {
+        "a_prime": {
+          "coverage": 47,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1474,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4867,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 47,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1474,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4867,
+          "seconds": 0.0011,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 54,
+          "n_selected": 5,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1474,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4867,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 49,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1282,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.5616,
+          "seconds": 0.013,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 47,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1474,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4868,
+          "seconds": 0.0004,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 47,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1474,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4868,
+          "seconds": 0.0004,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "medium",
+      "seed": 2,
+      "theta": 0.3,
+      "n_eligible": 36,
+      "methods": {
+        "a_prime": {
+          "coverage": 47,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1389,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4867,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 47,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1389,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4867,
+          "seconds": 0.001,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 54,
+          "n_selected": 5,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1389,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4867,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 49,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1389,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.5616,
+          "seconds": 0.0123,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 47,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1389,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4868,
+          "seconds": 0.0004,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 47,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1389,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4868,
+          "seconds": 0.0004,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "medium",
+      "seed": 2,
+      "theta": 0.6,
+      "n_eligible": 26,
+      "methods": {
+        "a_prime": {
+          "coverage": 47,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.1923,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4867,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 47,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.1923,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4867,
+          "seconds": 0.0007,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 54,
+          "n_selected": 5,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.175,
+          "cfi_gap": 0.1923,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4867,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 49,
+          "n_selected": 5,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.025,
+          "cfi_gap": 0.1923,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.5616,
+          "seconds": 0.0122,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 47,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.1923,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4868,
+          "seconds": 0.0002,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 47,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.1923,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4868,
+          "seconds": 0.0002,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "medium",
+      "seed": 2,
+      "theta": 0.9,
+      "n_eligible": 18,
+      "methods": {
+        "a_prime": {
+          "coverage": 43,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.2222,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4999,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 45,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.2222,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4999,
+          "seconds": 0.0007,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 54,
+          "n_selected": 5,
+          "feasible": false,
+          "floor_ok": true,
+          "gap": 0.125,
+          "cfi_gap": 0.2222,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4867,
+          "seconds": 0.0002,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 49,
+          "n_selected": 5,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.075,
+          "cfi_gap": 0.1111,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.5616,
+          "seconds": 0.0135,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 43,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.2222,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4999,
+          "seconds": 0.0002,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 43,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.2222,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4999,
+          "seconds": 0.0002,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "medium",
+      "seed": 3,
+      "theta": 0.0,
+      "n_eligible": 40,
+      "methods": {
+        "a_prime": {
+          "coverage": 50,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.5552,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 50,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.5552,
+          "seconds": 0.0011,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 43,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.457,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 44,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4698,
+          "seconds": 0.0136,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 48,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.5529,
+          "seconds": 0.0004,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 48,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.125,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.5529,
+          "seconds": 0.0004,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "medium",
+      "seed": 3,
+      "theta": 0.3,
+      "n_eligible": 37,
+      "methods": {
+        "a_prime": {
+          "coverage": 50,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1351,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.5552,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 50,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1351,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.5552,
+          "seconds": 0.0014,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 43,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1689,
+          "exclusion_gap": -1.0,
+          "jain_feasible": 0.457,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 44,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1689,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4698,
+          "seconds": 0.0139,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 48,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1351,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.5529,
+          "seconds": 0.0004,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 48,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1351,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.5529,
+          "seconds": 0.0004,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "medium",
+      "seed": 3,
+      "theta": 0.6,
+      "n_eligible": 33,
+      "methods": {
+        "a_prime": {
+          "coverage": 46,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.075,
+          "cfi_gap": 0.1515,
+          "exclusion_gap": -0.75,
+          "jain_feasible": 0.6146,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 46,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.075,
+          "cfi_gap": 0.1515,
+          "exclusion_gap": -0.75,
+          "jain_feasible": 0.6146,
+          "seconds": 0.0009,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 43,
+          "n_selected": 4,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.1894,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.457,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 44,
+          "n_selected": 4,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.1894,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.4698,
+          "seconds": 0.0143,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 40,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.1591,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4838,
+          "seconds": 0.0003,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 40,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.1591,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4838,
+          "seconds": 0.0003,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "medium",
+      "seed": 3,
+      "theta": 0.9,
+      "n_eligible": 20,
+      "methods": {
+        "a_prime": {
+          "coverage": 43,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.075,
+          "cfi_gap": 0.25,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6245,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 44,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.075,
+          "cfi_gap": 0.25,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6245,
+          "seconds": 0.0006,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 43,
+          "n_selected": 4,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.25,
+          "exclusion_gap": -0.5,
+          "jain_feasible": 0.457,
+          "seconds": 0.0002,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 44,
+          "n_selected": 4,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.25,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4698,
+          "seconds": 0.0139,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 37,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.25,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4996,
+          "seconds": 0.0002,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 37,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.25,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.4996,
+          "seconds": 0.0002,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "medium",
+      "seed": 4,
+      "theta": 0.0,
+      "n_eligible": 39,
+      "methods": {
+        "a_prime": {
+          "coverage": 52,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1282,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.5467,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 52,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1282,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.5467,
+          "seconds": 0.0013,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 50,
+          "n_selected": 4,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.2308,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.3653,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 56,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1282,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.5255,
+          "seconds": 0.0126,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 54,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1282,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.5465,
+          "seconds": 0.0004,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 54,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1282,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.5465,
+          "seconds": 0.0006,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "medium",
+      "seed": 4,
+      "theta": 0.3,
+      "n_eligible": 38,
+      "methods": {
+        "a_prime": {
+          "coverage": 52,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1316,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.5467,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 52,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1316,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.5467,
+          "seconds": 0.0015,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 50,
+          "n_selected": 4,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.2281,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.3653,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 56,
+          "n_selected": 5,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1316,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.5255,
+          "seconds": 0.0131,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 54,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1316,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.5465,
+          "seconds": 0.0004,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 54,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.0,
+          "cfi_gap": 0.1316,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.5465,
+          "seconds": 0.0004,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "medium",
+      "seed": 4,
+      "theta": 0.6,
+      "n_eligible": 30,
+      "methods": {
+        "a_prime": {
+          "coverage": 52,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.075,
+          "cfi_gap": 0.1667,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6177,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 52,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.075,
+          "cfi_gap": 0.1667,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6177,
+          "seconds": 0.001,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 50,
+          "n_selected": 4,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.2333,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.3653,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 56,
+          "n_selected": 5,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.075,
+          "cfi_gap": 0.1333,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.5255,
+          "seconds": 0.0121,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 46,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.15,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.49,
+          "seconds": 0.0003,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 46,
+          "n_selected": 4,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.125,
+          "cfi_gap": 0.15,
+          "exclusion_gap": 0.5,
+          "jain_feasible": 0.49,
+          "seconds": 0.0003,
+          "ok": true
+        }
+      }
+    },
+    {
+      "scale": "medium",
+      "seed": 4,
+      "theta": 0.9,
+      "n_eligible": 18,
+      "methods": {
+        "a_prime": {
+          "coverage": 48,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.15,
+          "cfi_gap": 0.1444,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6245,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "gqc": {
+          "coverage": 48,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": false,
+          "gap": 0.15,
+          "cfi_gap": 0.1444,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.6245,
+          "seconds": 0.0005,
+          "ok": true
+        },
+        "mscta": {
+          "coverage": 50,
+          "n_selected": 4,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.25,
+          "cfi_gap": 0.2778,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.3653,
+          "seconds": 0.0001,
+          "ok": true
+        },
+        "caftca": {
+          "coverage": 56,
+          "n_selected": 5,
+          "feasible": false,
+          "floor_ok": false,
+          "gap": 0.15,
+          "cfi_gap": 0.1444,
+          "exclusion_gap": 0.25,
+          "jain_feasible": 0.5255,
+          "seconds": 0.0126,
+          "ok": true
+        },
+        "prop_round_robin": {
+          "coverage": 42,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.1,
+          "cfi_gap": 0.1667,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.625,
+          "seconds": 0.0002,
+          "ok": true
+        },
+        "fair_greedy_quota": {
+          "coverage": 45,
+          "n_selected": 5,
+          "feasible": true,
+          "floor_ok": true,
+          "gap": 0.1,
+          "cfi_gap": 0.2778,
+          "exclusion_gap": -0.25,
+          "jain_feasible": 0.625,
+          "seconds": 0.0002,
+          "ok": true
+        }
+      }
+    }
+  ]
+}

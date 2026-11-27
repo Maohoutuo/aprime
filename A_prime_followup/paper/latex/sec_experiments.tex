@@ -196,6 +196,31 @@ least\_selected & 41.17 & 0.101 & 0.085 & 0.274 & 0.679 \\
 
 person\_share vs capability\_share：\texttt{exclusion\_gap} 均值差 $-0.148$（$p=7.6\times10^{-18}$, $\delta=-0.392$ medium）——能力份额规范把低能力组结构性挤出（0.230 vs 0.082）；\texttt{gqc\_gap} 差 $-0.050$、\texttt{cfi\_gap} 差 $+0.023$（均 medium 显著）。两个公平观互相冲突，\texttt{exclusion\_gap} 才是该看的公平方向。分组诊断：平均能力并列率 0.871、平均非空组数 2.93，逐组明细见 json；在 $\varphi\in\{0,0.95\}$ 下稳定。
 
+\subsection{外部公平排序基线（Celis 风格实例化）}
+
+为避免所有对照都来自本文自定义规则，新增一个公平排序方向的外部基线。Celis 等\cite{celis}研究的是带群体上下界的公平排序；本文在任务选择语境中实现其可比的贪心实例化：\texttt{fair\_greedy\_quota} 在每一步按覆盖增益/成本选择候选，并即时维护各组比例下界与上界；同时加入比例轮转（\texttt{prop\_round\_robin}）作为只按欠额优先、不做可行性诊断的简化基线。两者均不调用本文的闭式可行性筛查或 $\kappa_{\mathrm{eff}}$ 诊断，因此如果预算或合法池导致下界无法满足，记为基线自身未达标，而不改写成问题不可行。
+
+实验固定同一 T-Drive 候选池、$\kappa=0.8$、$k=8$，规模 small/medium，$5$ 个 seeds，$\theta\in\{0,0.3,0.6,0.9\}$，共 40 格；所有方法使用相同的合法候选、预算与评价指标。结果见 \texttt{results/lit\_baselines.\{json,md\}}。
+
+\begin{center}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+方法 & 覆盖 & gqc\_gap & cfi\_gap & exclusion\_gap & Jain & floor\_ok & 可行率 & 耗时(s) \\
+\midrule
+\Aprime{} & 39.775 & 0.0566 & 0.1500 & $-0.0583$ & 0.6662 & 0.450 & 1.000 & 0.00009 \\
+GQC & 40.550 & 0.0503 & 0.1477 & $-0.0583$ & 0.6641 & 0.450 & 1.000 & 0.00101 \\
+MSCTA & 41.500 & 0.0943 & 0.1799 & $-0.1313$ & 0.5161 & 0.325 & 0.275 & 0.00011 \\
+CAF-TCA & 42.800 & 0.0690 & 0.1421 & $-0.0021$ & 0.6523 & 0.400 & 0.525 & 0.01302 \\
+比例轮转 & 38.925 & 0.0516 & 0.1494 & $+0.0063$ & 0.6552 & 0.475 & 1.000 & 0.00031 \\
+公平配额贪心 & 39.050 & 0.0526 & 0.1495 & $+0.0292$ & 0.6519 & 0.475 & 1.000 & 0.00031 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+结果并不支持“公平基线在所有指标上同时优于本文方法”：公平配额贪心与比例轮转的 $\texttt{gqc\_gap}$ 接近 GQC，但覆盖较低；MSCTA 与 CAF-TCA 的覆盖较高，却分别出现较低的可行率（0.275/0.525）和较低的 $\texttt{floor\_ok}$；CAF-TCA 的 $\texttt{exclusion\_gap}$ 最接近 0，但代价是硬下界达标率仅 0.400。该结果支持本文的核心区分：覆盖、公平代理指标与定义层可行性不能用单一排名替代。
+
+口径限制：这里的“Celis 风格”是将其公平排序约束映射到本任务选择问题的透明贪心实例化，不声称复现原论文的全部排序算法或近似保证；原论文方法针对的排序问题与本文的空间覆盖、路线成本和每人至多一条约束并不完全相同。
+
 \subsection{公平结论的稳健性：分组口径 $\times$ 群体比例 $\times$ 异质度}
 
 上面的公平对照只在 \texttt{scheme=value}、一种分档比例、一种异质度下计算。为检验结论是否会随分档方式翻转，\texttt{results/fairness\_sensitivity\_tdrive.\{json,md\}} 在下列网格上重算：分组口径 $\in$ \{value, quantile, quantile\_tied, adaptive\}；quantile 系的分位切点 $\in\{(0.2,0.8),(0.3,0.7),(0.4,0.6)\}$；$\varphi\in\{0,0.95\}$；$\theta\in\{0,0.3\}$。共 256 格。
@@ -340,7 +365,7 @@ large & 12 & 328.5 & 99.33 & 0.990 & 1.336 & 0.00030 \\
 
 \subsection{LLM 候选生成器：三模型对比}
 
-\texttt{results/llm\_three\_model\_nopad/llm\_three\_model\_nopad\_analysis.\{json,md\}}：3 个模型（DeepSeek-V4-Flash、DeepSeek-V3.2、Qwen/Qwen3.8-27B，经 SiliconFlow 的 OpenAI 兼容接口）$\times$ 规模 small/medium $\times$ $\theta\in\{0,0.15,0.3,0.45,0.6\}$ $\times$ 10 种子 $\times$ 20 参与者，共 30 格，偏好为合成实例，$k=4$。
+\texttt{results/llm\_three\_model\_nopad/llm\_three\_model\_nopad\_analysis.\{json,md\}}：3 个模型（DeepSeek-V4-Flash、DeepSeek-V3.2、Qwen/Qwen3.8-27B，经 SiliconFlow 的 OpenAI 兼容接口）$\times$ 规模 small/medium $\times$ $\theta\in\{0,0.15,0.3,0.45,0.6\}$ $\times$ 30 种子 $\times$ 20 参与者，共 30 格，偏好为合成实例，$k=4$。
 
 \textbf{关闭 fallback 补齐。} 默认路径在 LLM 选不足 $k$ 条时按满意度降序补齐；补齐路线容易顺带把 OPT 路线塞进候选池，会把“启发式的功劳”计入模型，使模型间比较失真。本小节因此关闭补齐（\texttt{--no-pad}），只评模型自选集合，并同步披露“选不满率”与平均返回条数：V4-Flash 38.78\%（返回 2.954 条）、V3.2 36.05\%（2.671 条）、Qwen 25.92\%（2.965 条）。三者均普遍无法稳定填满 $k=4$，故命中率必须与返回条数并列报告。
 
