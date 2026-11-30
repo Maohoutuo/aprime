@@ -224,7 +224,7 @@ LLM 相关需要 `.env` 里的 `SILICONFLOW_API_KEY`；模板见 `agentsense/.en
 
 | 优先级 | 方向 | 目标产物 | 状态 |
 |---|---|---|---|
-| 1 | **帕雷托最小松弛证书** | `results/pareto_relaxation.{json,md}` + 命题 | **已完成（archive-v2）** |
+| 1 | **帕雷托最小松弛证书** | `results/pareto_relaxation.{json,md}` + `results/pareto_relaxation_4d.{json,md}` + 命题 | **已完成（archive-v2 + 4 维扩展 archive-v20）** |
 | 2 | **多资源预算下的 $\kappa_{\mathrm{eff}}$** | `results/multi_resource_kappa.{json,md}` + `results/multi_resource_kappa_scale.{json,md}` | **已完成（archive-v3 + 规模/资源维度扩展 archive-v18）** |
 | 3 | **动态增量诊断** | `results/incremental_diagnosis.{json,md}` + `results/incremental_diagnosis_scale.{json,md}` | **已完成（archive-v4 + 规模/序列扩展 archive-v19）** |
 | 4 | 重叠结构近似算法 | `results/overlap_approx.{json,md}` + 对数保证 + 有界重叠 HΔ 常数界 | **已完成（archive-v8）** |
@@ -274,6 +274,14 @@ LLM 相关需要 `.env` 里的 `SILICONFLOW_API_KEY`；模板见 `agentsense/.en
 * **判定严格一致**：全部 16 组可行性一致率 / κ_eff 一致率 = 100%，增量口径与全量 closed_form_feasible 判定结果完全等价。
 * **加速比随规模提升**：可行性判定加速比 n0=60 时 34-41×，n0=120 时 47-59×；κ_eff 二分加速比 n0=60 时 36-88×，n0=120 时 37-90×。
 * **增量耗时对规模不敏感**：全量可行性耗时随规模增大（约 0.00027s → 0.00052s），增量耗时几乎恒定（~0.00001s），说明增量口径在更大规模下优势更明显，适合动态流式场景。
+
+**方向 E：帕雷托最小松弛证书 4 维扩展（archive-v20）**
+
+`results/pareto_relaxation_4d.{json,md}`：在 3 维（预算 / 阈值 / 下界）基础上加入第 4 维**参与者池扩大倍数**（固定原预算与原下界，只增加参与者数量），对 A_budget_bound / B_headcount_bound 两类不可行实例求最小松弛倍数。
+
+* **第 4 维在此构造下无区分度**：全部 12 个实例的参与者池倍数均为 unfixable（放大到 8 倍仍不可行）。逐步诊断发现：B_headcount_bound 中扩大参与者池能满足 headcount，但最便宜 L 人的成本之和仍超预算（infeasible:budget），说明该构造下扩大参与者池无法单独修复不可行，预算瓶颈更刚性。
+* **3 维结论不变**：A_budget_bound 预算可修（1.67）、下界可修（1.50–1.62），阈值不可修；B_headcount_bound 仅下界可修（1.33–1.50），预算与阈值均不可修。
+* 诚实发现：不可行性诊断若只报“是/否”而不报原因，决策者可能误以为"招募更多人"能修，实际该构造下预算是核心瓶颈，需联合放宽预算+减名额。
 
 ### 方向 B：对数界 (1+ln Q) 紧性（archive-v16）
 

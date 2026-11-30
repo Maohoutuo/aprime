@@ -1,0 +1,408 @@
+{
+  "provenance": {
+    "kind": "pareto relaxation experiment (4 dimensions)",
+    "dataset": "tdrive",
+    "scale": "small",
+    "n_workers": 24,
+    "preferences": "synthetic",
+    "urban": "synthetic",
+    "note": "每个不可行实例给出四个方向的最小松弛倍数与可修性：预算/阈值/下界/参与者池；参与者池维度在固定原预算与原下界下二分，检验招募更多参与者能否独立修复不可行"
+  },
+  "config": {
+    "thetas": [
+      0.3,
+      0.6
+    ],
+    "instances": [
+      0,
+      1,
+      2
+    ],
+    "settings": [
+      {
+        "label": "A_budget_bound",
+        "lower_mult": 1.5,
+        "budget_tier": 0.6
+      },
+      {
+        "label": "B_headcount_bound",
+        "lower_mult": 3.0,
+        "budget_tier": 1.0
+      }
+    ],
+    "k": 12,
+    "bisect_hi": 8.0
+  },
+  "rows": [
+    {
+      "setting": "A_budget_bound",
+      "theta": 0.3,
+      "instance": 0,
+      "n_eligible": 95,
+      "failure_reason": "infeasible:budget",
+      "floors": {
+        "tight": 1,
+        "two": 3,
+        "ample": 13
+      },
+      "budget0": 45.6,
+      "need": 76.0,
+      "budget_mult": 1.667,
+      "budget_fixable": true,
+      "theta_mult": null,
+      "theta_fixable": false,
+      "lower_mult": 1.5,
+      "lower_fixable": true,
+      "n_pool_mult": null,
+      "n_pool_fixable": false,
+      "pareto_points": [
+        [
+          1.667,
+          null,
+          1.5,
+          null
+        ]
+      ],
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "setting": "A_budget_bound",
+      "theta": 0.3,
+      "instance": 1,
+      "n_eligible": 96,
+      "failure_reason": "infeasible:budget",
+      "floors": {
+        "two": 4,
+        "ample": 12
+      },
+      "budget0": 42.0,
+      "need": 70.0,
+      "budget_mult": 1.667,
+      "budget_fixable": true,
+      "theta_mult": null,
+      "theta_fixable": false,
+      "lower_mult": 1.5,
+      "lower_fixable": true,
+      "n_pool_mult": null,
+      "n_pool_fixable": false,
+      "pareto_points": [
+        [
+          1.667,
+          null,
+          1.5,
+          null
+        ]
+      ],
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "setting": "A_budget_bound",
+      "theta": 0.3,
+      "instance": 2,
+      "n_eligible": 98,
+      "failure_reason": "infeasible:budget",
+      "floors": {
+        "tight": 1,
+        "two": 1,
+        "ample": 13
+      },
+      "budget0": 40.8,
+      "need": 68.0,
+      "budget_mult": 1.667,
+      "budget_fixable": true,
+      "theta_mult": null,
+      "theta_fixable": false,
+      "lower_mult": 1.625,
+      "lower_fixable": true,
+      "n_pool_mult": null,
+      "n_pool_fixable": false,
+      "pareto_points": [
+        [
+          1.667,
+          null,
+          1.625,
+          null
+        ]
+      ],
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "setting": "A_budget_bound",
+      "theta": 0.6,
+      "instance": 0,
+      "n_eligible": 82,
+      "failure_reason": "infeasible:budget",
+      "floors": {
+        "tight": 1,
+        "two": 1,
+        "ample": 13
+      },
+      "budget0": 43.8,
+      "need": 73.0,
+      "budget_mult": 1.667,
+      "budget_fixable": true,
+      "theta_mult": null,
+      "theta_fixable": false,
+      "lower_mult": 1.625,
+      "lower_fixable": true,
+      "n_pool_mult": null,
+      "n_pool_fixable": false,
+      "pareto_points": [
+        [
+          1.667,
+          null,
+          1.625,
+          null
+        ]
+      ],
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "setting": "A_budget_bound",
+      "theta": 0.6,
+      "instance": 1,
+      "n_eligible": 81,
+      "failure_reason": "infeasible:budget",
+      "floors": {
+        "tight": 1,
+        "two": 3,
+        "ample": 10
+      },
+      "budget0": 36.0,
+      "need": 60.0,
+      "budget_mult": 1.667,
+      "budget_fixable": true,
+      "theta_mult": null,
+      "theta_fixable": false,
+      "lower_mult": 1.5,
+      "lower_fixable": true,
+      "n_pool_mult": null,
+      "n_pool_fixable": false,
+      "pareto_points": [
+        [
+          1.667,
+          null,
+          1.5,
+          null
+        ]
+      ],
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "setting": "A_budget_bound",
+      "theta": 0.6,
+      "instance": 2,
+      "n_eligible": 84,
+      "failure_reason": "infeasible:budget",
+      "floors": {
+        "tight": 3,
+        "two": 1,
+        "ample": 12
+      },
+      "budget0": 42.0,
+      "need": 70.0,
+      "budget_mult": 1.667,
+      "budget_fixable": true,
+      "theta_mult": null,
+      "theta_fixable": false,
+      "lower_mult": 1.5,
+      "lower_fixable": true,
+      "n_pool_mult": null,
+      "n_pool_fixable": false,
+      "pareto_points": [
+        [
+          1.667,
+          null,
+          1.5,
+          null
+        ]
+      ],
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "setting": "B_headcount_bound",
+      "theta": 0.3,
+      "instance": 0,
+      "n_eligible": 95,
+      "failure_reason": "infeasible:headcount(ample)",
+      "floors": {
+        "tight": 3,
+        "two": 6,
+        "ample": 27
+      },
+      "budget0": 116.0,
+      "need": 116.0,
+      "budget_mult": null,
+      "budget_fixable": false,
+      "theta_mult": null,
+      "theta_fixable": false,
+      "lower_mult": 1.421,
+      "lower_fixable": true,
+      "n_pool_mult": null,
+      "n_pool_fixable": false,
+      "pareto_points": [
+        [
+          null,
+          null,
+          1.421,
+          null
+        ]
+      ],
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "setting": "B_headcount_bound",
+      "theta": 0.3,
+      "instance": 1,
+      "n_eligible": 96,
+      "failure_reason": "infeasible:headcount(ample)",
+      "floors": {
+        "two": 9,
+        "ample": 24
+      },
+      "budget0": 108.0,
+      "need": 108.0,
+      "budget_mult": null,
+      "budget_fixable": false,
+      "theta_mult": null,
+      "theta_fixable": false,
+      "lower_mult": 1.333,
+      "lower_fixable": true,
+      "n_pool_mult": null,
+      "n_pool_fixable": false,
+      "pareto_points": [
+        [
+          null,
+          null,
+          1.333,
+          null
+        ]
+      ],
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "setting": "B_headcount_bound",
+      "theta": 0.3,
+      "instance": 2,
+      "n_eligible": 98,
+      "failure_reason": "infeasible:headcount(ample)",
+      "floors": {
+        "tight": 3,
+        "two": 3,
+        "ample": 27
+      },
+      "budget0": 118.0,
+      "need": 118.0,
+      "budget_mult": null,
+      "budget_fixable": false,
+      "theta_mult": null,
+      "theta_fixable": false,
+      "lower_mult": 1.421,
+      "lower_fixable": true,
+      "n_pool_mult": null,
+      "n_pool_fixable": false,
+      "pareto_points": [
+        [
+          null,
+          null,
+          1.421,
+          null
+        ]
+      ],
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "setting": "B_headcount_bound",
+      "theta": 0.6,
+      "instance": 0,
+      "n_eligible": 82,
+      "failure_reason": "infeasible:headcount(ample)",
+      "floors": {
+        "tight": 3,
+        "two": 3,
+        "ample": 27
+      },
+      "budget0": 110.0,
+      "need": 110.0,
+      "budget_mult": null,
+      "budget_fixable": false,
+      "theta_mult": null,
+      "theta_fixable": false,
+      "lower_mult": 1.5,
+      "lower_fixable": true,
+      "n_pool_mult": null,
+      "n_pool_fixable": false,
+      "pareto_points": [
+        [
+          null,
+          null,
+          1.5,
+          null
+        ]
+      ],
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "setting": "B_headcount_bound",
+      "theta": 0.6,
+      "instance": 1,
+      "n_eligible": 81,
+      "failure_reason": "infeasible:headcount(ample)",
+      "floors": {
+        "tight": 3,
+        "two": 6,
+        "ample": 21
+      },
+      "budget0": 102.0,
+      "need": 102.0,
+      "budget_mult": null,
+      "budget_fixable": false,
+      "theta_mult": null,
+      "theta_fixable": false,
+      "lower_mult": 1.4,
+      "lower_fixable": true,
+      "n_pool_mult": null,
+      "n_pool_fixable": false,
+      "pareto_points": [
+        [
+          null,
+          null,
+          1.4,
+          null
+        ]
+      ],
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    },
+    {
+      "setting": "B_headcount_bound",
+      "theta": 0.6,
+      "instance": 2,
+      "n_eligible": 84,
+      "failure_reason": "infeasible:headcount(ample)",
+      "floors": {
+        "tight": 6,
+        "two": 3,
+        "ample": 24
+      },
+      "budget0": 118.0,
+      "need": 118.0,
+      "budget_mult": null,
+      "budget_fixable": false,
+      "theta_mult": null,
+      "theta_fixable": false,
+      "lower_mult": 1.412,
+      "lower_fixable": true,
+      "n_pool_mult": null,
+      "n_pool_fixable": false,
+      "pareto_points": [
+        [
+          null,
+          null,
+          1.412,
+          null
+        ]
+      ],
+      "provenance": "tdrive real trajectories + synthetic preferences, scheme=value"
+    }
+  ]
+}
