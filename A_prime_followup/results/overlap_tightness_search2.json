@@ -1,0 +1,205 @@
+{
+  "provenance": {
+    "kind": "extended random tightness search for (1+ln Q) bound",
+    "participants": "synthetic weighted set-cover embedding",
+    "note": "search evidence only; no tightness theorem is claimed. No deterministic construction is used (hand-crafted ones degenerate to ratio 1)."
+  },
+  "config": {
+    "qs": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      16,
+      20,
+      24,
+      30
+    ],
+    "trials_per_q": 200,
+    "n_factor": 3,
+    "subset_prob": 0.25,
+    "max_cost": 12,
+    "add_singletons": true,
+    "seed": 7301
+  },
+  "runs": [
+    {
+      "q": 4,
+      "seed": 7301,
+      "trials": 200,
+      "valid": 200,
+      "best": {
+        "ratio": 1.6,
+        "greedy_cost": 8.0,
+        "opt_cost": 5.0,
+        "q": 4,
+        "H_q": 2.083333,
+        "one_plus_ln_q": 2.386294,
+        "gap_to_log_bound": 0.786294
+      },
+      "ratios_mean": 1.046948,
+      "ratios_max": 1.6
+    },
+    {
+      "q": 6,
+      "seed": 7302,
+      "trials": 200,
+      "valid": 200,
+      "best": {
+        "ratio": 1.444444,
+        "greedy_cost": 13.0,
+        "opt_cost": 9.0,
+        "q": 6,
+        "H_q": 2.45,
+        "one_plus_ln_q": 2.791759,
+        "gap_to_log_bound": 1.347315
+      },
+      "ratios_mean": 1.06883,
+      "ratios_max": 1.444444
+    },
+    {
+      "q": 8,
+      "seed": 7303,
+      "trials": 200,
+      "valid": 200,
+      "best": {
+        "ratio": 1.5,
+        "greedy_cost": 6.0,
+        "opt_cost": 4.0,
+        "q": 8,
+        "H_q": 2.717857,
+        "one_plus_ln_q": 3.079442,
+        "gap_to_log_bound": 1.579442
+      },
+      "ratios_mean": 1.071479,
+      "ratios_max": 1.5
+    },
+    {
+      "q": 10,
+      "seed": 7304,
+      "trials": 200,
+      "valid": 200,
+      "best": {
+        "ratio": 1.444444,
+        "greedy_cost": 13.0,
+        "opt_cost": 9.0,
+        "q": 10,
+        "H_q": 2.928968,
+        "one_plus_ln_q": 3.302585,
+        "gap_to_log_bound": 1.858141
+      },
+      "ratios_mean": 1.079756,
+      "ratios_max": 1.444444
+    },
+    {
+      "q": 12,
+      "seed": 7305,
+      "trials": 200,
+      "valid": 200,
+      "best": {
+        "ratio": 1.428571,
+        "greedy_cost": 10.0,
+        "opt_cost": 7.0,
+        "q": 12,
+        "H_q": 3.103211,
+        "one_plus_ln_q": 3.484907,
+        "gap_to_log_bound": 2.056335
+      },
+      "ratios_mean": 1.08444,
+      "ratios_max": 1.428571
+    },
+    {
+      "q": 16,
+      "seed": 7306,
+      "trials": 200,
+      "valid": 200,
+      "best": {
+        "ratio": 1.421053,
+        "greedy_cost": 27.0,
+        "opt_cost": 19.0,
+        "q": 16,
+        "H_q": 3.380729,
+        "one_plus_ln_q": 3.772589,
+        "gap_to_log_bound": 2.351536
+      },
+      "ratios_mean": 1.0973,
+      "ratios_max": 1.421053
+    },
+    {
+      "q": 20,
+      "seed": 7307,
+      "trials": 200,
+      "valid": 200,
+      "best": {
+        "ratio": 1.4,
+        "greedy_cost": 7.0,
+        "opt_cost": 5.0,
+        "q": 20,
+        "H_q": 3.59774,
+        "one_plus_ln_q": 3.995732,
+        "gap_to_log_bound": 2.595732
+      },
+      "ratios_mean": 1.099891,
+      "ratios_max": 1.4
+    },
+    {
+      "q": 24,
+      "seed": 7308,
+      "trials": 200,
+      "valid": 200,
+      "best": {
+        "ratio": 1.375,
+        "greedy_cost": 11.0,
+        "opt_cost": 8.0,
+        "q": 24,
+        "H_q": 3.775958,
+        "one_plus_ln_q": 4.178054,
+        "gap_to_log_bound": 2.803054
+      },
+      "ratios_mean": 1.091046,
+      "ratios_max": 1.375
+    },
+    {
+      "q": 30,
+      "seed": 7309,
+      "trials": 200,
+      "valid": 200,
+      "best": {
+        "ratio": 1.428571,
+        "greedy_cost": 10.0,
+        "opt_cost": 6.999999999999999,
+        "q": 30,
+        "H_q": 3.994987,
+        "one_plus_ln_q": 4.401197,
+        "gap_to_log_bound": 2.972626
+      },
+      "ratios_mean": 1.091952,
+      "ratios_max": 1.428571
+    }
+  ],
+  "summary": {
+    "qs": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      16,
+      20,
+      24,
+      30
+    ],
+    "trials_per_q": 200,
+    "n_factor": 3,
+    "subset_prob": 0.25,
+    "max_cost": 12,
+    "add_singletons": true,
+    "n_q": 9,
+    "n_valid": 9,
+    "max_ratio": 1.6,
+    "q_at_max": 4,
+    "mean_ratio_at_max_q": 1.046948,
+    "ratio_non_decreasing": false
+  }
+}
