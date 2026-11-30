@@ -92,24 +92,24 @@ $\Delta$ & $H_\Delta$ & 实例数 & greedy/OPT 均值 & greedy/OPT 最大 & $H_\
 
 表中为“每组加入单体集合”的构造（\texttt{results/overlap\_bounded\_delta\_singleton.md}）。另做的“仅多集合覆盖、无单体集合”构造（\texttt{overlap\_bounded\_delta\_nosingleton.md}）在 $\Delta=3$ 上同样出现 1/200 漏覆盖，$\Delta=8$ 时 greedy/OPT 最大达 2.000。核心结论：所有实例的 greedy/OPT 均远小于 $H_\Delta$ 且未出现 $H_\Delta$ 违反；但阈值舍入确有漏覆盖实例，直接说明取 $x_u\ge1/\Delta$ 不保证覆盖全部群体。
 
-\paragraph{LP 舍入的条件性常数近似。} 命题~\ref{prop:lp-rounding}给出两条可证明的界：双向有界（$\Gamma\le\Delta$）时阈值舍入即全覆盖且成本 $\le\Delta\cdot\mathrm{LP}^*$；仅有集合大小界时，阈值舍入加有界修补成本 $\le2\Delta\cdot\mathrm{LP}^*$。实验对 $\Delta=2,3,4,6,8$ 各 120 个实例（$Q=10$，40 人，MILP 求 $\mathrm{OPT}$）验证：
+\paragraph{LP 舍入的条件性常数近似。} 命题~\ref{prop:lp-rounding}给出三条可证明界：频率舍入（$\tau=1/\Gamma$）无耦合条件、全覆盖且成本 $\le\Gamma\cdot\mathrm{LP}^*$；双向有界（$\Gamma\le\Delta$）时阈值舍入全覆盖且成本 $\le\Delta\cdot\mathrm{LP}^*$；仅集合大小界时阈值舍入加有界修补成本 $\le2\Delta\cdot\mathrm{LP}^*$。实验用 $\Delta=2,3,4,6,8$ 各 120 实例（$Q=10$，40 人，MILP 求 $\mathrm{OPT}$）验证：
 
 \begin{center}
 \small
 \begin{tabular}{rrrrrr}
 \toprule
-$\Delta$ & 双向：阈值未覆盖 & 双向：保证违反 & 仅大小界：修补后未覆盖 & 仅大小界：保证违反 & 仅大小界：比值最大 \\
+$\Delta$ & 频率：未覆盖 & 频率：保证违反 & 频率：比值均值 & 频率：$\Gamma>\Delta$ 实例 & 双向：保证违反 \\
 \midrule
-2 & 0 & 0 & 0 & 0 & 1.375 \\
-3 & 0 & 0 & 0 & 0 & 2.100 \\
-4 & 0 & 0 & 0 & 0 & 2.375 \\
-6 & 0 & 0 & 0 & 0 & 2.500 \\
-8 & 0 & 0 & 0 & 0 & 3.400 \\
+2 & 0 & 0 & 1.0143 & 120 & 0 \\
+3 & 0 & 0 & 1.1072 & 120 & 0 \\
+4 & 0 & 0 & 1.2851 & 120 & 0 \\
+6 & 0 & 0 & 1.3488 & 120 & 0 \\
+8 & 0 & 0 & 1.5604 & 120 & 0 \\
 \bottomrule
 \end{tabular}
 \end{center}
 
-双向构造的阈值未覆盖数恒为 0，与命题~\ref{prop:lp-rounding}(1) 的证明一致；若不为 0 应视为实现或假设错误。仅大小界构造中修补后全部覆盖，且成本均未超过 $2\Delta\cdot\mathrm{LP}^*$。由于随机实例的 LP 常取整数解，修补路径触发率低，故另以固定实例作单元测试：$\Delta=3$、6 个群体，阈值舍入确实漏覆盖 $g_1$，修补后全覆盖且满足 $2\Delta$ 界。比值均值 1.01–1.48 远低于理论上界，只说明这些实例偏容易，不能据此宣称界紧或更优。
+频率舍入在全部 600 个实例中都满足 $\Gamma>\Delta$（即双向有界条件不成立），仍全覆盖且未出现保证违反，直接印证了定理 C：$\Gamma\le\Delta$ 并非阈值舍入覆盖的必要条件。比值均值 1.01–1.56 远低于 $\Gamma$ 界，只说明实例偏容易，不能据此宣称界紧或更优界。固定实例单元测试进一步覆盖了定理 B 的修补路径（$\Delta=3$、6 组，阈值确实漏覆盖 $g_1$，修补后全覆盖且满足 $2\Delta$ 界）。
 
 \subsection{GQC 四象限与配额压缩}
 

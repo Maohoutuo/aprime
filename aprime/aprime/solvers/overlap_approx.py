@@ -369,6 +369,8 @@ def lp_rounding_bounded(problem: SelectionProblem, spec: QuotaSpec,
     threshold_cost、threshold_uncovered、repaired_added、total_cost、
     covered、guarantee_factor、guarantee_value、within_guarantee。
     """
+    if any(spec.lower_of(g) != 1 for g in spec.groups):
+        raise ValueError("lp rounding bound assumes unit lower bound L_g=1")
     lp = _cover_lp(problem, spec, group_of, candidates)
     groups = lp["groups"]
     items, wids, x, lp_cost = lp["items"], lp["wids"], lp["x"], lp["lp_cost"]
@@ -424,6 +426,115 @@ def lp_rounding_bounded(problem: SelectionProblem, spec: QuotaSpec,
         if guarantee_value is not None else None,
         "within_guarantee": (total_cost <= guarantee_value + 1e-9)
         if guarantee_value is not None else None,
+    }
+
+
+def lp_rounding_frequency(problem: SelectionProblem, spec: QuotaSpec,
+                          group_of: Dict[str, object],
+                          candidates: Optional[Sequence[Candidate]] = None) -> dict:
+    """基于群体度的 LP 阈值舍入（经典 f-近似，无需集合大小与群体度耦合）。
+
+    记 ``Γ = max_g |{u: g ∈ G_u}|``（群体度上界），``L_g = 1``。取阈值
+    ``τ = 1/Γ``，选出 ``x_u ≥ τ`` 的参与者。
+
+    保证（无耦合条件）：**全覆盖**，且总成本 ``≤ Γ·LP* ≤ Γ·OPT``。
+
+    证明：若群体 ``g`` 未被覆盖，则覆盖它的所有 ``u`` 均满足 ``x_u < 1/Γ``，
+    故 ``Σ_{u∋g} x_u < deg(g)/Γ ≤ 1``，与 LP 约束 ``Σ_{u∋g} x_u ≥ 1`` 矛盾。
+    成本方面，对每个被选中的 ``u`` 有 ``c_u ≤ Γ·c_u·x_u``，求和即得。
+
+    此结论不要求 ``Γ ≤ Δ``（集合大小上界），因此对那些元素度远小于集合
+    大小的实例，其界远好于基于 ``Δ`` 的方法。不支持上界、多资源预算，
+    且要求全部下界为 1。
+    """
+    if any(spec.lower_of(g) != 1 for g in spec.groups):
+        raise ValueError("lp frequency rounding assumes unit lower bound L_g=1")
+    lp = _cover_lp(problem, spec, group_of, candidates)
+    groups = lp["groups"]
+    items, wids, x, lp_cost = lp["items"], lp["wids"], lp["x"], lp["lp_cost"]
+    if not wids or x is None:
+        return {"lp_cost": lp_cost, "gamma": 0, "tau": None,
+                "covered": False, "total_cost": None,
+                "uncovered": list(groups),
+                "guarantee_factor": None,
+                "guarantee_value": None,
+                "within_guarantee": None,
+                "lp_message": lp.get("message") if lp_cost is None else None}
+
+    group_degree = {g: sum(1 for w in wids if g in groups_of(group_of, w))
+                    for g in groups}
+    gamma = max(1, max(group_degree.values()) if group_degree else 0)
+    tau = 1.0 / gamma
+
+    picked = [w for i, w in enumerate(wids) if x[i] >= tau - 1e-12]
+    total_cost = sum(_unit(problem, items[w]) for w in picked)
+    covered_count, uncovered = _coverage(problem, spec, group_of, groups, picked)
+
+    guarantee_value = gamma * lp_cost if lp_cost is not None else None
+    return {
+        "lp_cost": round(lp_cost, 6) if lp_cost is not None else None,
+        "gamma": gamma, "tau": round(tau, 6),
+        "threshold_cost": round(total_cost, 6),
+        "total_cost": round(total_cost, 6),
+        "covered": not uncovered,
+        "covered_groups": covered_count,
+        "uncovered": uncovered,
+        "picked": picked,
+        "guarantee_factor": gamma,
+        "guarantee_value": round(guarantee_value, 6)
+        if guarantee_value is not None else None,
+        "within_guarantee": (total_cost <= guarantee_value + 1e-9)
+        if guarantee_value is not None else None,
+    }
+
+
+def lp_rounding_best(problem: SelectionProblem, spec: QuotaSpec,
+                     group_of: Dict[str, object],
+                     candidates: Optional[Sequence[Candidate]] = None) -> dict:
+    """在频率舍入（Δ 界）与阈值舍入+修补（2Δ 界）之间取较低成本可行解。
+
+    返回 ``min(Γ, 2Δ)·LP*`` 界的可验证上界实现，并附带两路结果。
+    """
+    if any(spec.lower_of(g) != 1 for g in spec.groups):
+        raise ValueError("LP rounding bound assumes unit lower bound L_g=1")
+    freq = lp_rounding_frequency(problem, spec, group_of, candidates)
+    rep = lp_rounding_bounded(problem, spec, group_of, candidates,
+                              repair=True)
+    lp_cost = freq["lp_cost"]
+    candidates_ = []
+    if freq["covered"]:
+        candidates_.append((freq["total_cost"], freq["guarantee_factor"],
+                            "frequency", freq))
+    if rep["covered"]:
+        candidates_.append((rep["total_cost"], rep["guarantee_factor"],
+                            "repair", rep))
+    if lp_cost is None:
+        return {"lp_cost": None, "covered": False, "chosen": None,
+                "total_cost": None, "guarantee_factor": None,
+                "guarantee_value": None, "within_guarantee": None,
+                "frequency": freq, "repair": rep}
+    bound_factor = min(
+        (freq["gamma"] if freq["covered"] else float("inf")),
+        (rep["guarantee_factor"] if rep["covered"] else float("inf")))
+    if not candidates_:
+        return {"lp_cost": round(lp_cost, 6), "covered": False,
+                "chosen": None, "total_cost": None,
+                "guarantee_factor": None,
+                "guarantee_value": None, "within_guarantee": None,
+                "bound_factor": bound_factor,
+                "frequency": freq, "repair": rep}
+    best_cost, best_factor, method, best_detail = min(
+        candidates_, key=lambda t: (t[0], t[1]))
+    guarantee_value = bound_factor * lp_cost
+    return {
+        "lp_cost": round(lp_cost, 6),
+        "covered": True, "chosen": method,
+        "total_cost": round(best_cost, 6),
+        "guarantee_factor": best_factor,
+        "guarantee_value": round(guarantee_value, 6),
+        "within_guarantee": best_cost <= guarantee_value + 1e-9,
+        "bound_factor": bound_factor,
+        "frequency": freq, "repair": rep,
     }
 
 

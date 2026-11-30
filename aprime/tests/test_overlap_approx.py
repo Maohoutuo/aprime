@@ -16,7 +16,9 @@ from aprime.solvers.overlap_approx import (  # noqa: E402
     exact_min_cost,
     greedy_bounded_overlap_cover,
     greedy_overlap_cover,
+    lp_rounding_best,
     lp_rounding_bounded,
+    lp_rounding_frequency,
     lp_threshold_audit,
 )
 
@@ -267,3 +269,60 @@ def test_lp_rounding_repair_is_monotone_in_coverage():
         assert fixed["covered"] is True
         assert fixed["total_cost"] >= raw["total_cost"] - 1e-9
         assert fixed["within_guarantee"] is True
+
+
+def test_lp_rounding_frequency_covers_without_coupling():
+    """Γ=5 > Δ=2 时频率舍入仍全覆盖，且成本 ≤ Γ·LP*（不需要 Γ ≤ Δ）。"""
+    cands = [_candidate(f"w{i}", i + 1) for i in range(5)]
+    problem = SelectionProblem(types.SimpleNamespace(budget=1e9), cands,
+                               APrimeConfig(theta=0.0, budget=1e9,
+                                            budget_kind="steps"))
+    groups = {f"w{i}": ("g0", "g1") for i in range(5)}
+    spec = QuotaSpec(lower={"g0": 1, "g1": 1})
+    out = lp_rounding_frequency(problem, spec, groups)
+    assert out["gamma"] == 5
+    assert out["covered"] is True
+    assert out["uncovered"] == []
+    assert out["guarantee_factor"] == 5
+    assert out["within_guarantee"] is True
+    # 旧的双向有界条件不成立，说明频率界确实不依赖该耦合
+    rep = lp_rounding_bounded(problem, spec, groups)
+    assert rep["bidirectional"] is False
+    assert rep["max_degree"] == 5 and rep["delta"] == 2
+
+
+def test_lp_rounding_frequency_rejects_non_unit_lower():
+    import pytest
+
+    problem = _problem()
+    groups = {"w0": ("a", "b"), "w1": ("a",), "w2": ("b",)}
+    with pytest.raises(ValueError, match="unit lower bound"):
+        lp_rounding_frequency(problem, QuotaSpec(lower={"a": 2, "b": 1}), groups)
+
+
+def test_lp_rounding_best_within_min_bound():
+    """min(Γ, 2Δ) 界：最优两路取小后仍满足保证且覆盖。"""
+    cands = [_candidate(f"w{i}", i + 2) for i in range(6)]
+    problem = SelectionProblem(types.SimpleNamespace(budget=1e9), cands,
+                               APrimeConfig(theta=0.0, budget=1e9,
+                                            budget_kind="steps"))
+    groups = {
+        "w0": ("g0", "g1", "g2"), "w1": ("g0", "g1"), "w2": ("g1", "g2"),
+        "w3": ("g0",), "w4": ("g2",), "w5": ("g0", "g1", "g2"),
+    }
+    spec = QuotaSpec(lower={"g0": 1, "g1": 1, "g2": 1})
+    out = lp_rounding_best(problem, spec, groups)
+    assert out["covered"] is True
+    assert out["within_guarantee"] is True
+    assert out["chosen"] in ("frequency", "repair")
+    assert out["guarantee_factor"] >= 1
+    assert out["bound_factor"] == min(
+        out["frequency"]["guarantee_factor"] if out["frequency"]["covered"]
+        else float("inf"),
+        out["repair"]["guarantee_factor"] if out["repair"]["covered"]
+        else float("inf"),
+    )
+    exact_ok, opt_cost, _ = exact_min_cost(problem, spec, groups)
+    assert exact_ok
+    assert out["total_cost"] <= out["bound_factor"] * out["lp_cost"] + 1e-9
+    assert opt_cost is not None and opt_cost > 0

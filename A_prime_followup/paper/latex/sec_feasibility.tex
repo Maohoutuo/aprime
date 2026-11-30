@@ -97,23 +97,25 @@ $H_\Delta$ 是\textbf{条件性}常数界：一旦允许 $\Delta$ 随规模增�
 \min\sum_u c_u x_u\quad\text{s.t.}\quad
 \sum_{u:\,g\in\mathcal G_u}x_u\ge 1\ \ (\forall g),\qquad 0\le x_u\le 1
 \end{equation}
-的最优值。则：
+的最优值。三条界互不依赖：
 \begin{enumerate}
-\item 若 $\Gamma\le\Delta$，阈值舍入（取 $x_u\ge 1/\Delta$）覆盖全部群体，且总成本 $\le\Delta\cdot\mathrm{LP}^*\le\Delta\cdot\mathrm{OPT}$；
-\item 若仅有 $\Delta$ 界，阈值舍入后对每个未覆盖群体补其最便宜的覆盖者，总成本 $\le 2\Delta\cdot\mathrm{LP}^*\le 2\Delta\cdot\mathrm{OPT}$。
+\item \textbf{频率舍入（无耦合条件）}：取 $\tau=1/\Gamma$ 做阈值舍入，\textbf{覆盖全部群体}，且成本 $\le\Gamma\cdot\mathrm{LP}^*\le\Gamma\cdot\mathrm{OPT}$；
+\item \textbf{双向有界}：若 $\Gamma\le\Delta$，取 $\tau=1/\Delta$ 的阈值舍入亦覆盖全部群体，成本 $\le\Delta\cdot\mathrm{LP}^*\le\Delta\cdot\mathrm{OPT}$；
+\item \textbf{仅有集合大小界}：取 $\tau=1/\Delta$ 阈值舍入后，对每个未覆盖群体补其最便宜的覆盖者，总成本 $\le 2\Delta\cdot\mathrm{LP}^*\le 2\Delta\cdot\mathrm{OPT}$。
 \end{enumerate}
+三者取成本较低者，即得 $\min\{\Gamma,\,2\Delta\}\cdot\mathrm{LP}^*$ 的可构造上界。
 \end{proposition}
 
 \begin{proof}[证明]
-(1) 反设群体 $g$ 未被覆盖，则所有覆盖 $g$ 的 $u$ 都满足 $x_u<1/\Delta$，于是
-$\sum_{u\ni g}x_u<\Gamma/\Delta\le 1$，与 LP 约束 $\sum_{u\ni g}x_u\ge1$ 矛盾。
-成本：对被选中的 $u$ 有 $c_u\le\Delta\,c_ux_u$，求和即得 $\le\Delta\cdot\mathrm{LP}^*$。
+(1) 反设群体 $g$ 未被覆盖，则所有覆盖 $g$ 的 $u$ 都满足 $x_u<1/\Gamma$，于是 $\sum_{u\ni g}x_u<\deg(g)/\Gamma\le 1$，与 LP 约束矛盾。成本：对被选中的 $u$ 有 $c_u\le\Gamma\,c_ux_u$，求和即得。\textbf{此条不需要 $\Gamma\le\Delta$}。
 
-(2) 设 $g$ 未被覆盖，$u^*$ 为覆盖 $g$ 的最小成本参与者，则 $c_{u^*}\le\sum_{u\ni g}c_ux_u$（因 $c_{u^*}\le c_u$ 且 $\sum_{u\ni g}x_u\ge1$）。每个 $u$ 至多被 $|\mathcal G_u|\le\Delta$ 个未覆盖群体计入，故修补成本 $\le\Delta\sum_u c_ux_u=\Delta\cdot\mathrm{LP}^*$；加上阈值部分 $\le\Delta\cdot\mathrm{LP}^*$，共 $\le2\Delta\cdot\mathrm{LP}^*$。
+(2) 同一论证在 $\Gamma\le\Delta$ 下改用阈值 $1/\Delta$：未覆盖则 $\sum_{u\ni g}x_u<\deg(g)/\Delta\le\Gamma/\Delta\le1$，仍矛盾；成本界同理。
+
+(3) 设 $g$ 未被覆盖，$u^*$ 为覆盖 $g$ 的最小成本参与者，则 $c_{u^*}\le\sum_{u\ni g}c_ux_u$（因 $c_{u^*}\le c_u$ 且 $\sum_{u\ni g}x_u\ge1$）。每个 $u$ 至多被 $|\mathcal G_u|\le\Delta$ 个未覆盖群体计入，故修补成本 $\le\Delta\cdot\mathrm{LP}^*$；加上阈值部分 $\le\Delta\cdot\mathrm{LP}^*$，共 $\le2\Delta\cdot\mathrm{LP}^*$。
 \end{proof}
 
 \begin{remark}
-两条都是\textbf{条件性}常数界：需要 $L_g=1$、单预算、每人一条路线；上界与多资源预算不在范围内。$2\Delta$ 只是上界而非紧界，实测比值远小于它，不能据此宣称更优界。
+(1) 是标准 $f$-近似的搬用，价值在于\textbf{去掉了} $\Gamma\le\Delta$ 这个耦合条件：实验中全部 600 个实例均满足 $\Gamma>\Delta$，频率舍入仍全覆盖。(2) 因而只是 (1) 在 $\Gamma\le\Delta$ 时的特例。三条都是\textbf{条件性}界：需 $L_g=1$、单预算、每人一条路线；上界与多资源预算不在范围内。$\Gamma$ 与 $2\Delta$ 均只是上界而非紧界，实测比值远低于它们，不能据此宣称更优界。
 \end{remark}
 
 \begin{proposition}[重叠结构下可行性判定是 NP-hard]
