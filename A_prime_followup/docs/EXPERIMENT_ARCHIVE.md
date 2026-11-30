@@ -84,6 +84,7 @@ git checkout -b exp/theory-v2 archive-v1
 | **有界重叠 HΔ 常数近似** | `run_overlap_bounded_delta.py` | `A/results/overlap_bounded_delta_{singleton,nosingleton}.md` | **Δ=1–8，各 200 实例，Q=12** | **受限常数界**：每位参与者≤Δ 个群体、每组下界 1 时贪心不超 HΔ·OPT，HΔ 违反 0；LP 阈值 τ=1/Δ 实际出现漏覆盖（Δ=3 时 1/200），不保证可行性恢复 |
 | **LP 舍入条件性常数近似** | `run_overlap_lp_rounding.py` | `A/results/overlap_lp_rounding*.md` | **Δ=2/3/4/6/8，各 120 实例** | **可证明**：频率舍入 τ=1/Γ 全覆盖且≤Γ·LP*（未覆盖恒 0、保证违反 0，比值均值 1.01–1.56）；双向有界（Γ≤Δ，后为特例）和仅大小界（修补后≤2Δ·LP*，保证违反 0）均验证通过；全部 600 实例均满足 Γ>Δ，说明 Γ≤Δ 并非覆盖必要条件，比值远低于界，不说明紧 |
 | **LP 舍入常数紧性** | `run_overlap_tightness_constants.py` | `A/results/overlap_tightness_constants.{json,md}` | **all-but-one k=3–12、三角形族 m=4–8、网格 k=2–4，+300 随机探针** | **界 1 可达**：all-but-one 族精确取等 cost=Γ·LP*（全部 1.0，LP 最优解唯一故与求解器无关）；**界 3 不紧**：2Δ·LP* 探针最大仅 1/3、该族恰 1/2 |
+| **条件性界真实数据校验** | `run_overlap_bound_real.py` | `A/results/overlap_bound_real.{json,md}` | **T-Drive 60 人，θ=0.3/0.6/0.9，各 5 实例，共 15** | **0 次违规**：Δ=2、Γ=24–60（全部 Γ>Δ，双向条件不成立），频率舍入仍全覆盖；三个界及 H_Δ 贪心均未被超越；经验比值均为 1.0（实例简单，不代表界紧，仅证立假设未被真实结构破坏） |
 
 ### D. 公平性与配额
 
@@ -180,7 +181,7 @@ git checkout -b exp/theory-v2 archive-v1
 ```powershell
 cd D:\composition
 
-# 测试门禁（158 项）
+# 测试门禁（179 项）
 py -3.14 -m pytest aprime\tests -q
 
 # 理论核验
@@ -225,7 +226,7 @@ LLM 相关需要 `.env` 里的 `SILICONFLOW_API_KEY`；模板见 `agentsense/.en
 | 3 | **动态增量诊断** | `results/incremental_diagnosis.{json,md}` | **已完成（archive-v4）** |
 | 4 | 重叠结构近似算法 | `results/overlap_approx.{json,md}` + 对数保证 + 有界重叠 HΔ 常数界 | **已完成（archive-v8）** |
 
-### 方向 A 的边界与更难尝试（archive-v11）
+### 方向 A 的边界与更难尝试（archive-v12）
 
 `results/overlap_approx.{json,md}` 中的基础结论仍有效：`f(S)=Σ_g min(L_g,|S∩g|)` 单调子模，标准贪心给出 `(1+ln Q)·OPT` 对数界；它不自动提供固定预算下的完备判定。
 
