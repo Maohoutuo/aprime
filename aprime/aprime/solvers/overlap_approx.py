@@ -232,30 +232,23 @@ def greedy_bounded_overlap_cover(problem: SelectionProblem, spec: QuotaSpec,
     )
 
 
-def lp_threshold_audit(problem: SelectionProblem, spec: QuotaSpec,
-                       group_of: Dict[str, object],
-                       candidates: Optional[Sequence[Candidate]] = None,
-                       tau: Optional[float] = None) -> dict:
-    """审计标准 LP 放松 + 阈值舍入是否覆盖全部群体（仅作审计，不承担近似保证）。
+def _cover_lp(problem: SelectionProblem, spec: QuotaSpec,
+              group_of: Dict[str, object],
+              candidates: Optional[Sequence[Candidate]] = None) -> dict:
+    """共享的覆盖 LP 构造与连续求解。
 
-    求解连续放松：
-        min sum_u c_u x_u
-        s.t. sum_{u in G_g} x_u >= L_g   for every group g
-             0 <= x_u <= 1
-    若 tau 为空，取 tau = 1 / max_w |groups_of(group_of, w)|（对单位下界情形的
-    常见直觉阈值）。舍入选取 x_u >= tau 的参与者，并检查各组覆盖数量。
-
-    返回 dict：lp_cost（LP 最优值）、rounded_cost、tau、
-    covered_groups、total_groups、uncovered_groups、ratio_to_lp。
-    注意：tau 舍入并不保证覆盖；有 uncovered_groups > 0 时，单纯阈值舍入
-    不能作为可行性恢复方法，需要额外修复或随机舍入论证。
+    min  sum_u c_u x_u
+    s.t. sum_{u in G_g} x_u >= L_g   (每个群体)
+         0 <= x_u <= 1
+    返回 dict：groups / items / wids / x / lp_cost / A / message。
+    每人只保留最便宜合法路线（路线身份不影响配额效用）。
     """
     import numpy as np
     from scipy.optimize import Bounds, LinearConstraint, milp
 
     spec.validate()
     if spec.mbudget is not None:
-        raise ValueError("lp threshold audit supports a single nonnegative route cost only")
+        raise ValueError("cover LP supports a single nonnegative route cost only")
     groups = list(spec.groups)
     pool = [c for c in (candidates if candidates is not None else problem.candidates)
             if problem.is_eligible(c)]
@@ -267,16 +260,13 @@ def lp_threshold_audit(problem: SelectionProblem, spec: QuotaSpec,
     wids = sorted(items)
     n = len(wids)
     if n == 0:
-        return {"lp_cost": 0.0, "rounded_cost": 0.0, "tau": None,
-                "covered_groups": 0, "total_groups": len(groups),
-                "uncovered_groups": len(groups), "ratio_to_lp": None,
-                "uncovered": list(groups)}
+        return {"groups": groups, "items": items, "wids": [], "x": [],
+                "lp_cost": None, "A": None}
 
     c_obj = np.array([_unit(problem, items[w]) for w in wids], dtype=float)
     idx = {w: i for i, w in enumerate(wids)}
     A = np.zeros((len(groups), n))
-    lo = []
-    hi = []
+    lo, hi = [], []
     for gi, g in enumerate(groups):
         for w in wids:
             if g in groups_of(group_of, w):
@@ -290,27 +280,60 @@ def lp_threshold_audit(problem: SelectionProblem, spec: QuotaSpec,
                bounds=Bounds(np.zeros(n), np.ones(n)),
                options={"presolve": True})
     if not res.success:
-        return {"lp_cost": None, "rounded_cost": None, "tau": None,
-                "covered_groups": None, "total_groups": len(groups),
-                "uncovered_groups": None, "ratio_to_lp": None,
-                "uncovered": list(groups), "lp_message": res.message}
-    x = res.x
-    lp_cost = float(res.fun)
+        return {"groups": groups, "items": items, "wids": wids, "x": None,
+                "lp_cost": None, "A": A, "message": res.message}
+    return {"groups": groups, "items": items, "wids": wids,
+            "x": res.x, "lp_cost": float(res.fun), "A": A}
 
-    max_overlap = max((len(groups_of(group_of, w)) for w in wids), default=1)
-    if tau is None:
-        tau = 1.0 / max_overlap
-    picked = [w for i, w in enumerate(wids) if x[i] >= tau - 1e-12]
 
-    chosen_set = set(picked)
+def _coverage(problem: SelectionProblem, spec: QuotaSpec,
+              group_of: Dict[str, object], groups: Sequence[str],
+              picked: Sequence[str]) -> Tuple[int, List[str]]:
+    chosen = set(picked)
     covered = 0
-    uncovered = []
+    uncovered: List[str] = []
     for g in groups:
-        cnt = sum(1 for w in wids if w in chosen_set and g in groups_of(group_of, w))
+        cnt = sum(1 for w in chosen if g in groups_of(group_of, w))
         if cnt >= spec.lower_of(g):
             covered += 1
         else:
             uncovered.append(g)
+    return covered, uncovered
+
+
+def lp_threshold_audit(problem: SelectionProblem, spec: QuotaSpec,
+                       group_of: Dict[str, object],
+                       candidates: Optional[Sequence[Candidate]] = None,
+                       tau: Optional[float] = None) -> dict:
+    """审计标准 LP 放松 + 阈值舍入是否覆盖全部群体（仅作审计，不承担近似保证）。
+
+    若 tau 为空，取 tau = 1 / max_w |groups_of(group_of, w)|。舍入选取
+    x_u >= tau 的参与者，并检查各组覆盖数量。
+
+    注意：单独阈值舍入**不保证**覆盖；`uncovered_groups > 0` 时不能把它当作
+    可行性恢复方法。带证明的版本见 `lp_rounding_bounded`。
+    """
+    lp = _cover_lp(problem, spec, group_of, candidates)
+    groups = lp["groups"]
+    items, wids, x, lp_cost = lp["items"], lp["wids"], lp["x"], lp["lp_cost"]
+    if not wids:
+        return {"lp_cost": 0.0, "rounded_cost": 0.0, "tau": None,
+                "covered_groups": 0, "total_groups": len(groups),
+                "uncovered_groups": len(groups), "ratio_to_lp": None,
+                "uncovered": list(groups)}
+    if x is None:
+        return {"lp_cost": None, "rounded_cost": None, "tau": None,
+                "covered_groups": None, "total_groups": len(groups),
+                "uncovered_groups": None, "ratio_to_lp": None,
+                "uncovered": list(groups), "lp_message": lp.get("message")}
+
+    set_sizes = [len(groups_of(group_of, w)) for w in wids]
+    max_overlap = max(set_sizes) if set_sizes else 1
+    if tau is None:
+        tau = 1.0 / max_overlap
+    picked = [w for i, w in enumerate(wids) if x[i] >= tau - 1e-12]
+
+    covered, uncovered = _coverage(problem, spec, group_of, groups, picked)
     rounded_cost = sum(_unit(problem, items[w]) for w in picked)
     ratio = rounded_cost / lp_cost if lp_cost not in (None, 0.0) else None
 
@@ -321,6 +344,87 @@ def lp_threshold_audit(problem: SelectionProblem, spec: QuotaSpec,
             if ratio is not None else None,
             "uncovered": uncovered,
             "picked": picked}
+
+
+def lp_rounding_bounded(problem: SelectionProblem, spec: QuotaSpec,
+                        group_of: Dict[str, object],
+                        candidates: Optional[Sequence[Candidate]] = None,
+                        repair: bool = True) -> dict:
+    """带证明的条件性 LP 舍入常数近似（集合大小 ≤ Δ）。
+
+    记 Δ = max_w |groups_of(group_of, w)|（每位参与者最多属于的群体数），
+    Γ = max_g |{w : g ∈ groups_of(w)}|（每个群体最多被多少参与者覆盖）。
+
+    定理 A（双向有界 Γ ≤ Δ）：令 τ=1/Δ，取 x_u ≥ τ 的参与者即覆盖全部群体。
+        证明：若群体 g 未被覆盖，则所有覆盖它的 u 都满足 x_u < 1/Δ，故
+        sum_{u∋g} x_u < Γ/Δ ≤ 1，与 LP 约束 sum_{u∋g} x_u ≥ L_g（此处 L_g=1）
+        矛盾。成本：对每个被选中的 u 有 c_u ≤ Δ·c_u·x_u，故总成本 ≤ Δ·LP*。
+
+    定理 B（仅有集合大小界，允许 Γ > Δ）：阈值舍入后对每个未覆盖群体补其
+        最便宜的覆盖者 u*。因为 c_{u*} ≤ sum_{u∋g} c_u·x_u（c_{u*} 是组内最小
+        成本，且 sum_{u∋g} x_u ≥ 1），而每个 u 至多被 |S_u| ≤ Δ 个未覆盖群体
+        选中，故修补成本 ≤ Δ·LP*；总成本 ≤ 2Δ·LP*。
+
+    返回 dict：lp_cost、delta、max_degree、bidirectional、tau、
+    threshold_cost、threshold_uncovered、repaired_added、total_cost、
+    covered、guarantee_factor、guarantee_value、within_guarantee。
+    """
+    lp = _cover_lp(problem, spec, group_of, candidates)
+    groups = lp["groups"]
+    items, wids, x, lp_cost = lp["items"], lp["wids"], lp["x"], lp["lp_cost"]
+    if not wids or x is None:
+        return {"lp_cost": lp_cost, "delta": 0, "max_degree": 0,
+                "bidirectional": False, "tau": None, "threshold_cost": None,
+                "threshold_uncovered": list(groups), "repaired_added": [],
+                "total_cost": None, "covered": False,
+                "guarantee_factor": None, "guarantee_value": None,
+                "within_guarantee": None}
+
+    set_sizes = [len(groups_of(group_of, w)) for w in wids]
+    delta = max(1, max(set_sizes))
+    group_degree = {g: sum(1 for w in wids if g in groups_of(group_of, w))
+                    for g in groups}
+    max_degree = max(group_degree.values()) if group_degree else 0
+    bidirectional = max_degree <= delta
+
+    tau = 1.0 / delta
+    picked = [w for i, w in enumerate(wids) if x[i] >= tau - 1e-12]
+    threshold_cost = sum(_unit(problem, items[w]) for w in picked)
+    _, uncovered = _coverage(problem, spec, group_of, groups, picked)
+
+    repaired: List[str] = []
+    if uncovered and repair:
+        chosen = set(picked)
+        # 每个未覆盖群体补一个最便宜的覆盖者；补完后重算覆盖，直到收敛。
+        for g in list(uncovered):
+            options = [w for w in wids if g in groups_of(group_of, w)]
+            if not options:
+                continue
+            best = min(options, key=lambda w: (_unit(problem, items[w]), w))
+            if best not in chosen:
+                chosen.add(best)
+                repaired.append(best)
+        picked = sorted(chosen)
+        _, uncovered = _coverage(problem, spec, group_of, groups, picked)
+
+    total_cost = sum(_unit(problem, items[w]) for w in picked)
+    factor = delta if bidirectional else 2 * delta
+    guarantee_value = factor * lp_cost if lp_cost is not None else None
+    return {
+        "lp_cost": round(lp_cost, 6) if lp_cost is not None else None,
+        "delta": delta, "max_degree": max_degree,
+        "bidirectional": bidirectional, "tau": round(tau, 6),
+        "threshold_cost": round(threshold_cost, 6),
+        "threshold_uncovered": uncovered,
+        "repaired_added": repaired,
+        "total_cost": round(total_cost, 6),
+        "covered": not uncovered,
+        "guarantee_factor": factor,
+        "guarantee_value": round(guarantee_value, 6)
+        if guarantee_value is not None else None,
+        "within_guarantee": (total_cost <= guarantee_value + 1e-9)
+        if guarantee_value is not None else None,
+    }
 
 
 def exact_min_cost(problem: SelectionProblem, spec: QuotaSpec,

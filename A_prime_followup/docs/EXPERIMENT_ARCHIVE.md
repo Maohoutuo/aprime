@@ -82,6 +82,7 @@ git checkout -b exp/theory-v2 archive-v1
 | **重叠近似（真实轨迹）** | `run_overlap_real.py` | `A/results/overlap_real.{json,md}` | **T-Drive 10 格（θ=0.3/0.6，各 5）** | 假阴性率 0.0；greedy/OPT 均值 1.0；真实轨迹但偏好合成，capability×空间半区重叠标签 |
 | **对数界紧性搜索** | `run_overlap_tightness_search.py` | `A/results/overlap_tightness_search.{json,md}` | **6 个 Q，各 1000 搜索实例** | **未找到紧例**：ratio 1.50–1.67，未随 Q 增长；不构成更强上界或紧性结论 |
 | **有界重叠 HΔ 常数近似** | `run_overlap_bounded_delta.py` | `A/results/overlap_bounded_delta_{singleton,nosingleton}.md` | **Δ=1–8，各 200 实例，Q=12** | **受限常数界**：每位参与者≤Δ 个群体、每组下界 1 时贪心不超 HΔ·OPT，HΔ 违反 0；LP 阈值 τ=1/Δ 实际出现漏覆盖（Δ=3 时 1/200），不保证可行性恢复 |
+| **LP 舍入条件性常数近似** | `run_overlap_lp_rounding.py` | `A/results/overlap_lp_rounding*.md` | **Δ=2/3/4/6/8，各 120 实例** | **可证明**：双向有界（Γ≤Δ）阈值舍入全覆盖且成本≤Δ·LP*（未覆盖恒 0、保证违反 0）；仅集合大小界时修补后全覆盖且≤2Δ·LP*（保证违反 0）；比值均值 1.01–1.48 远低于界，不说明紧 |
 
 ### D. 公平性与配额
 
@@ -223,7 +224,7 @@ LLM 相关需要 `.env` 里的 `SILICONFLOW_API_KEY`；模板见 `agentsense/.en
 | 3 | **动态增量诊断** | `results/incremental_diagnosis.{json,md}` | **已完成（archive-v4）** |
 | 4 | 重叠结构近似算法 | `results/overlap_approx.{json,md}` + 对数保证 + 有界重叠 HΔ 常数界 | **已完成（archive-v8）** |
 
-### 方向 A 的边界与更难尝试（archive-v8）
+### 方向 A 的边界与更难尝试（archive-v9）
 
 `results/overlap_approx.{json,md}` 中的基础结论仍有效：`f(S)=Σ_g min(L_g,|S∩g|)` 单调子模，标准贪心给出 `(1+ln Q)·OPT` 对数界；它不自动提供固定预算下的完备判定。
 
@@ -235,7 +236,14 @@ LLM 相关需要 `.env` 里的 `SILICONFLOW_API_KEY`；模板见 `agentsense/.en
 
 **有界重叠 HΔ 常数界** `results/overlap_bounded_delta_*.md`：L_g=1、每位参与者≤Δ 个群体、单预算，Δ=1/2/3/4/6/8 各 200 实例，Q=12。贪心在所有实例中 cost ≤ H_Δ·OPT（HΔ 违反 0）；但 HΔ 经验值远低（比值均值约 1.00–1.09），实例偏容易，**不说明界紧**。LP 阈值舍入 τ=1/Δ 实际出现漏覆盖（无单体集合构造下，Δ=3 时 1/200），直接说明该舍入不能单独恢复可行解。
 
-**诚实边界**：得到的是条件性常数界（需 Δ 固定、L_g=1）和对数界，不是无条件常数近似；上界（`upper`）与多资源预算明确不支持（抛 `ValueError`）；固定预算下贪心可有假阴性，不能替代 exact/MILP 判定。
+**LP 舍入条件性常数近似** `results/overlap_lp_rounding*.md`：在 `L_g=1`、单预算、每人一条路线下，记 Δ=max 集合大小、Γ=max 群体度、LP* 为覆盖 LP 最优值。
+
+* 定理 A（Γ ≤ Δ）：阈值 τ=1/Δ 舍入**覆盖全部群体**，成本 ≤ Δ·LP* ≤ Δ·OPT。证明：若某组未覆盖，则覆盖它的所有 u 都满足 x_u<1/Δ，故 Σx_u < Γ/Δ ≤ 1，与 LP 约束矛盾。
+* 定理 B（仅有 Δ 界）：阈值舍入 + 每个未覆盖组补最便宜覆盖者，成本 ≤ 2Δ·LP* ≤ 2Δ·OPT。证明：c_{u*} ≤ Σ_{u∋g} c_u x_u 且每个 u 至多被 |G_u| ≤ Δ 个未覆盖组计入。
+
+实验：Δ=2/3/4/6/8 各 120 实例，双向构造阈值未覆盖恒 0、保证违反 0；仅大小界构造修补后全覆盖、保证违反 0；比值均值 1.01–1.48，远低于理论上界，**不说明界紧**。由于随机实例 LP 常取整数解，另有固定实例单元测试覆盖修补路径（Δ=3、6 组，阈值确实漏覆盖 g1，修补后全覆盖）。
+
+**诚实边界**：得到的是条件性常数界（需 Δ 固定、L_g=1、单预算、每人一条路线）和对数界，不是无条件常数近似；上界（`upper`）与多资源预算明确不支持（抛 `ValueError`）；固定预算下贪心可有假阴性，不能替代 exact/MILP 判定。
 
 **新实验的硬性要求**（从现在起适用）：
 

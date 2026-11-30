@@ -87,7 +87,33 @@ $L_g=1$ 时所选集合至多使各组计数从 0 变 1，故上式每个群体�
 \end{proof}
 
 \begin{remark}
-$H_\Delta$ 是\textbf{条件性}常数界：一旦允许 $\Delta$ 随规模增长，$H_\Delta\to\ln\Delta$，退化为一般集合覆盖的对数行为，故不能把它写成一般重叠结构的常数近似。另外，对 LP 放松直接做阈值舍入（取 $x_u\ge 1/\Delta$）\textbf{不保证}覆盖全部群体；实验在 $\Delta=3$ 上已观察到漏覆盖实例（\S\ref{subsec:bounded-delta}），因此阈值舍入不能单独充当可行性恢复手段。
+$H_\Delta$ 是\textbf{条件性}常数界：一旦允许 $\Delta$ 随规模增长，$H_\Delta\to\ln\Delta$，退化为一般集合覆盖的对数行为，故不能把它写成一般重叠结构的常数近似。另外，对 LP 放松直接做阈值舍入（取 $x_u\ge 1/\Delta$）\textbf{不保证}覆盖全部群体；实验在 $\Delta=3$ 上已观察到漏覆盖实例（\S\ref{subsec:bounded-delta}）。但命题~\ref{prop:lp-rounding}说明：补上群体度上界，或对未覆盖群体做有界修补，即可恢复可证明的常数近似。
+\end{remark}
+
+\begin{proposition}[LP 舍入的条件性常数近似]
+\label{prop:lp-rounding}
+设 $L_g=1$、单预算、每人至多一条路线。记 $\Delta=\max_u|\mathcal G_u|$（集合大小上界），$\Gamma=\max_g|\{u: g\in\mathcal G_u\}|$（群体度上界），$\mathrm{LP}^*$ 为覆盖 LP 放松
+\begin{equation}
+\min\sum_u c_u x_u\quad\text{s.t.}\quad
+\sum_{u:\,g\in\mathcal G_u}x_u\ge 1\ \ (\forall g),\qquad 0\le x_u\le 1
+\end{equation}
+的最优值。则：
+\begin{enumerate}
+\item 若 $\Gamma\le\Delta$，阈值舍入（取 $x_u\ge 1/\Delta$）覆盖全部群体，且总成本 $\le\Delta\cdot\mathrm{LP}^*\le\Delta\cdot\mathrm{OPT}$；
+\item 若仅有 $\Delta$ 界，阈值舍入后对每个未覆盖群体补其最便宜的覆盖者，总成本 $\le 2\Delta\cdot\mathrm{LP}^*\le 2\Delta\cdot\mathrm{OPT}$。
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}[证明]
+(1) 反设群体 $g$ 未被覆盖，则所有覆盖 $g$ 的 $u$ 都满足 $x_u<1/\Delta$，于是
+$\sum_{u\ni g}x_u<\Gamma/\Delta\le 1$，与 LP 约束 $\sum_{u\ni g}x_u\ge1$ 矛盾。
+成本：对被选中的 $u$ 有 $c_u\le\Delta\,c_ux_u$，求和即得 $\le\Delta\cdot\mathrm{LP}^*$。
+
+(2) 设 $g$ 未被覆盖，$u^*$ 为覆盖 $g$ 的最小成本参与者，则 $c_{u^*}\le\sum_{u\ni g}c_ux_u$（因 $c_{u^*}\le c_u$ 且 $\sum_{u\ni g}x_u\ge1$）。每个 $u$ 至多被 $|\mathcal G_u|\le\Delta$ 个未覆盖群体计入，故修补成本 $\le\Delta\sum_u c_ux_u=\Delta\cdot\mathrm{LP}^*$；加上阈值部分 $\le\Delta\cdot\mathrm{LP}^*$，共 $\le2\Delta\cdot\mathrm{LP}^*$。
+\end{proof}
+
+\begin{remark}
+两条都是\textbf{条件性}常数界：需要 $L_g=1$、单预算、每人一条路线；上界与多资源预算不在范围内。$2\Delta$ 只是上界而非紧界，实测比值远小于它，不能据此宣称更优界。
 \end{remark}
 
 \begin{proposition}[重叠结构下可行性判定是 NP-hard]
@@ -157,6 +183,7 @@ $H_\Delta$ 是\textbf{条件性}常数界：一旦允许 $\Delta$ 随规模增�
 \ref{prop:overlap} & 3 人最小反例；重叠分组下必要条件不充分 & \texttt{tests/test\_quota\_multi.py}、本文档 \\
 \ref{prop:overlap-greedy} & 950 实例：对数界违反 0；预算 $=\mathrm{OPT}$ 时假阴性 32.0\% & \texttt{results/overlap\_budget\_boundary.md} \\
 \ref{prop:bounded-delta} & 6 个 $\Delta$ 各 200 实例：$H_\Delta$ 违反 0；阈值舍入漏覆盖 2 例 & \texttt{results/overlap\_bounded\_delta\_*.md} \\
+\ref{prop:lp-rounding} & 5 个 $\Delta$ 各 120 实例：双向未覆盖 0、保证违反 0；修补后全覆盖 & \texttt{results/overlap\_lp\_rounding*.md} \\
 \ref{prop:nphard} & 集合覆盖归约（文献级结论，不做实证） & 本文档 \\
 \ref{prop:twostage} & P2 中可行实例 QG floor OK $=1.00$，覆盖 $\approx$ GQC & \texttt{results/pareto\_quota\_tdrive.md} \\
 \ref{prop:kappa} & $\kappa_{\mathrm{eff}}<1$ 的比例与“全额下界不可行”完全一致 & \texttt{results/gqc\_diagnosis.md}、\texttt{results/pareto\_quota\_tdrive.md} \\

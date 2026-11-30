@@ -16,6 +16,7 @@ from aprime.solvers.overlap_approx import (  # noqa: E402
     exact_min_cost,
     greedy_bounded_overlap_cover,
     greedy_overlap_cover,
+    lp_rounding_bounded,
     lp_threshold_audit,
 )
 
@@ -170,3 +171,99 @@ def test_lp_threshold_report_is_deterministic():
     a = lp_threshold_audit(problem, spec, groups)
     b = lp_threshold_audit(problem, spec, groups)
     assert a == b
+
+
+def test_lp_rounding_theorem_a_bidirectional_covers_all():
+    """定理 A：Δ=2、群体度也为 2 的 4 环，阈值舍入必然全覆盖，成本 ≤ Δ·LP*。"""
+    cands = [_candidate(f"w{i}", 1) for i in range(4)]
+    problem = SelectionProblem(types.SimpleNamespace(budget=20.0), cands,
+                               APrimeConfig(theta=0.0, budget=20.0,
+                                            budget_kind="steps"))
+    groups = {"w0": ("g0", "g1"), "w1": ("g1", "g2"),
+              "w2": ("g2", "g3"), "w3": ("g3", "g0")}
+    spec = QuotaSpec(lower={f"g{i}": 1 for i in range(4)})
+    out = lp_rounding_bounded(problem, spec, groups)
+    assert out["bidirectional"] is True
+    assert out["delta"] == 2 and out["max_degree"] == 2
+    assert out["covered"] is True
+    assert out["repaired_added"] == []
+    assert out["guarantee_factor"] == 2
+    assert out["total_cost"] <= out["guarantee_value"] + 1e-9
+
+
+def test_lp_rounding_theorem_b_repair_covers_and_stays_in_bound():
+    """定理 B：集合大小 ≤ Δ 时，阈值舍入 + 修补必然全覆盖且成本 ≤ 2Δ·LP*。"""
+    cands = [_candidate("w0", 1), _candidate("w1", 2), _candidate("w2", 3)]
+    problem = SelectionProblem(types.SimpleNamespace(budget=20.0), cands,
+                               APrimeConfig(theta=0.0, budget=20.0,
+                                            budget_kind="steps"))
+    groups = {"w0": ("a", "b"), "w1": ("b",), "w2": ("c",)}
+    spec = QuotaSpec(lower={"a": 1, "b": 1, "c": 1})
+    out = lp_rounding_bounded(problem, spec, groups)
+    assert out["delta"] == 2
+    assert out["covered"] is True
+    assert out["within_guarantee"] is True
+    assert out["total_cost"] <= out["guarantee_value"] + 1e-9
+
+
+def test_lp_rounding_repair_fixes_threshold_failure():
+    """固定实例：阈值舍入确实漏覆盖 g1，修补后必须全覆盖且不超 2Δ·LP*。"""
+    group_of = {
+        "w0000": ("g0", "g4"), "w0001": ("g0", "g2", "g3"),
+        "w0002": ("g0", "g5"), "w0003": ("g3", "g4"),
+        "w0004": ("g0", "g4"), "w0005": ("g0", "g4"),
+        "w0006": ("g0", "g4"), "w0007": ("g1", "g3"),
+        "w0008": ("g1",), "w0009": ("g4",),
+        "w0010": ("g1", "g4", "g5"), "w0011": ("g0", "g2", "g5"),
+        "c0000": ("g0", "g1"), "c0001": ("g1", "g2"),
+        "c0002": ("g2", "g3"), "c0003": ("g3", "g4"),
+        "c0004": ("g4", "g5"), "c0005": ("g0", "g5"),
+    }
+    costs = {
+        "w0000": 5, "w0001": 9, "w0002": 4, "w0003": 4, "w0004": 5,
+        "w0005": 3, "w0006": 6, "w0007": 4, "w0008": 3, "w0009": 8,
+        "w0010": 1, "w0011": 1, "c0000": 1, "c0001": 1, "c0002": 7,
+        "c0003": 6, "c0004": 8, "c0005": 7,
+    }
+    cands = [_candidate(w, costs[w]) for w in sorted(group_of)]
+    problem = SelectionProblem(types.SimpleNamespace(budget=1e9), cands,
+                               APrimeConfig(theta=0.0, budget=1e9,
+                                            budget_kind="steps"))
+    spec = QuotaSpec(lower={f"g{i}": 1 for i in range(6)})
+    raw = lp_rounding_bounded(problem, spec, group_of, repair=False)
+    fixed = lp_rounding_bounded(problem, spec, group_of, repair=True)
+    assert raw["threshold_uncovered"] == ["g1"]
+    assert fixed["covered"] is True
+    assert fixed["repaired_added"]
+    assert fixed["delta"] == 3
+    assert fixed["guarantee_factor"] == 6
+    assert fixed["within_guarantee"] is True
+    assert fixed["total_cost"] >= raw["threshold_cost"] - 1e-9
+
+
+def test_lp_rounding_repair_is_monotone_in_coverage():
+    """关闭修补时可能留缺口；打开修补后必须覆盖，且不丢已覆盖群体。"""
+    import random
+
+    rng = random.Random(7)
+    for _ in range(30):
+        q, n = 6, 12
+        labels = [f"g{i}" for i in range(q)]
+        groups = {}
+        cands = []
+        for i in range(n):
+            size = rng.randint(1, 3)
+            groups[f"w{i}"] = tuple(sorted(rng.sample(labels, size)))
+            cands.append(_candidate(f"w{i}", rng.randint(1, 9)))
+        for j, g in enumerate(labels):
+            groups[f"c{j}"] = (g,)
+            cands.append(_candidate(f"c{j}", rng.randint(1, 9)))
+        problem = SelectionProblem(types.SimpleNamespace(budget=1e9), cands,
+                                   APrimeConfig(theta=0.0, budget=1e9,
+                                                budget_kind="steps"))
+        spec = QuotaSpec(lower={g: 1 for g in labels})
+        raw = lp_rounding_bounded(problem, spec, groups, repair=False)
+        fixed = lp_rounding_bounded(problem, spec, groups, repair=True)
+        assert fixed["covered"] is True
+        assert fixed["total_cost"] >= raw["total_cost"] - 1e-9
+        assert fixed["within_guarantee"] is True
