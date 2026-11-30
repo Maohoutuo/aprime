@@ -7,6 +7,8 @@ import os
 import sys
 import types
 
+import pytest
+
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from aprime.config import APrimeConfig  # noqa: E402
@@ -326,3 +328,67 @@ def test_lp_rounding_best_within_min_bound():
     assert exact_ok
     assert out["total_cost"] <= out["bound_factor"] * out["lp_cost"] + 1e-9
     assert opt_cost is not None and opt_cost > 0
+
+
+def _all_but_one(k):
+    """族 A：k 个集合 × k 个群体，S_j 覆盖除 g_j 外的全部群体。"""
+    labels = [f"g{i}" for i in range(k)]
+    group_of = {f"S{j:02d}": tuple(g for i, g in enumerate(labels) if i != j)
+                for j in range(k)}
+    cands = [_candidate(w, 1) for w in sorted(group_of)]
+    problem = SelectionProblem(types.SimpleNamespace(budget=1e9), cands,
+                               APrimeConfig(theta=0.0, budget=1e9,
+                                            budget_kind="steps"))
+    return problem, QuotaSpec(lower={g: 1 for g in labels}), group_of
+
+
+def test_frequency_bound_is_tight_on_all_but_one_family():
+    """族 A 的 LP 最优解唯一（对称），故频率舍入必然精确取等 cost == Γ·LP*。
+
+    这是与求解器无关的紧性证据：Γ·LP* 作为 LP* 的函数不可再改进。
+    注意返回的 lp_cost 已四舍五入到 6 位小数，故比较用 rel=1e-5。
+    """
+    for k in (3, 4, 5, 6):
+        problem, spec, group_of = _all_but_one(k)
+        out = lp_rounding_frequency(problem, spec, group_of)
+        assert out["gamma"] == k - 1
+        assert out["covered"] is True
+        assert out["lp_cost"] == pytest.approx(k / (k - 1), rel=1e-5)
+        assert out["total_cost"] == pytest.approx(k, rel=1e-9)
+        # 精确取等：cost == Γ · LP*
+        assert out["total_cost"] == pytest.approx(
+            out["gamma"] * out["lp_cost"], rel=1e-5)
+        so_ok, opt_cost, _ = exact_min_cost(problem, spec, group_of)
+        assert so_ok
+        assert opt_cost == pytest.approx(2.0, rel=1e-9)
+
+
+def test_frequency_bound_never_exceeded_across_families():
+    """界成立性检查：任何族上都不能出现 cost > Γ·LP*（否则是实现 bug）。"""
+    cases = []
+    for k in (3, 4, 6):
+        problem, spec, group_of = _all_but_one(k)
+        cases.append((problem, spec, group_of))
+    # 完全图三角形族：Δ=3，Γ 大，LP 有多个最优解
+    import itertools
+
+    for m in (4, 5, 6):
+        verts = [f"v{i}" for i in range(m)]
+        group_of = {f"T{idx:03d}": tuple(tri)
+                    for idx, tri in enumerate(itertools.combinations(verts, 3))}
+        cands = [_candidate(w, 1) for w in sorted(group_of)]
+        problem = SelectionProblem(types.SimpleNamespace(budget=1e9), cands,
+                                   APrimeConfig(theta=0.0, budget=1e9,
+                                                budget_kind="steps"))
+        spec = QuotaSpec(lower={v: 1 for v in verts})
+        cases.append((problem, spec, group_of))
+
+    for problem, spec, group_of in cases:
+        out = lp_rounding_frequency(problem, spec, group_of)
+        assert out["covered"] is True
+        assert out["total_cost"] <= out["gamma"] * out["lp_cost"] * (1 + 1e-5)
+        assert out["within_guarantee"] is True
+        rep = lp_rounding_bounded(problem, spec, group_of, repair=True)
+        assert rep["covered"] is True
+        assert rep["total_cost"] <= (
+            2 * rep["delta"] * rep["lp_cost"] * (1 + 1e-5))

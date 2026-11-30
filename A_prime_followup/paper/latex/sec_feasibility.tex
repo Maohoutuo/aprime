@@ -115,7 +115,18 @@ $H_\Delta$ 是\textbf{条件性}常数界：一旦允许 $\Delta$ 随规模增�
 \end{proof}
 
 \begin{remark}
-(1) 是标准 $f$-近似的搬用，价值在于\textbf{去掉了} $\Gamma\le\Delta$ 这个耦合条件：实验中全部 600 个实例均满足 $\Gamma>\Delta$，频率舍入仍全覆盖。(2) 因而只是 (1) 在 $\Gamma\le\Delta$ 时的特例。三条都是\textbf{条件性}界：需 $L_g=1$、单预算、每人一条路线；上界与多资源预算不在范围内。$\Gamma$ 与 $2\Delta$ 均只是上界而非紧界，实测比值远低于它们，不能据此宣称更优界。
+(1) 是标准 $f$-近似的搬用，价值在于\textbf{去掉了} $\Gamma\le\Delta$ 这个耦合条件：实验中全部 600 个实例均满足 $\Gamma>\Delta$，频率舍入仍全覆盖。(2) 因而只是 (1) 在 $\Gamma\le\Delta$ 时的特例。三条都是\textbf{条件性}界：需 $L_g=1$、单预算、每人一条路线；上界与多资源预算不在范围内。
+\end{remark}
+
+\begin{proposition}[界 1 可达，界 3 不紧]
+\label{prop:tightness}
+\textbf{(i) 可达性。} 取 ``all-but-one'' 族：$k$ 个集合 $S_j$ 覆盖除 $g_j$ 外的全部 $k$ 个群体，单位成本。该 LP 的最优解唯一（对全部约束求和得 $(k-1)\sum_j x_j\ge k$，对称解取等），故 $x_j\equiv1/(k-1)=\Gamma^{-1}$，频率舍入选中全部 $k$ 个集合，成本 $k=\Gamma\cdot\mathrm{LP}^*$。即界 1 的成本界被\textbf{精确取等}，作为 $\mathrm{LP}^*$ 的函数不可再改进；此时 $\Gamma=\Delta=k-1$ 而 $\mathrm{OPT}=2$。
+
+\textbf{(ii) 界 3 不紧。} 在上述族上，$\tau=1/\Delta$ 的修补路线成本亦为 $k=\Delta\cdot\mathrm{LP}^*$，只达 $2\Delta\cdot\mathrm{LP}^*$ 的 $1/2$；在随机探针（300 个实例）中，修补成本与 $2\Delta\cdot\mathrm{LP}^*$ 之比的最大值仅 $1/3$。故 $2\Delta$ 是粗界。
+\end{proposition}
+
+\begin{remark}
+必须区分两个口径：命题~\ref{prop:lp-rounding}给出的是\textbf{相对 $\mathrm{LP}^*$ 的成本界}，不是相对 $\mathrm{OPT}$ 的近似比。族 A 中成本/$\mathrm{OPT}=k/2$ 而 $\Gamma=k-1$，两者同阶但不等，不可混写。另外，“可达”指\textbf{存在}取等的最优 LP 解；实现能否达到取决于求解器返回哪个最优解——完全图三角形族存在多个最优解，返回整数解时舍入成本远低于 $\Gamma\cdot\mathrm{LP}^*$，这不是界不成立。
 \end{remark}
 
 \begin{proposition}[重叠结构下可行性判定是 NP-hard]
