@@ -1,0 +1,7116 @@
+{
+  "rows": [
+    {
+      "instance": 0,
+      "theta": 0.0,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 47.0,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 77,
+      "methods": {
+        "A_prime": {
+          "coverage": 39,
+          "gap": 0.05,
+          "n_selected": 10,
+          "cost": 45.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 39,
+          "gap": 0.05,
+          "n_selected": 10,
+          "cost": 45.0,
+          "seconds": 0.006,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 39,
+          "gap": 0.05,
+          "n_selected": 10,
+          "cost": 45.0,
+          "seconds": 0.0084,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 33,
+          "gap": 0.1778,
+          "n_selected": 9,
+          "cost": 47.0,
+          "seconds": 0.0027,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.0,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 47.0,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 77,
+      "methods": {
+        "A_prime": {
+          "coverage": 39,
+          "gap": 0.05,
+          "n_selected": 10,
+          "cost": 45.0,
+          "seconds": 0.0004,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 39,
+          "gap": 0.05,
+          "n_selected": 10,
+          "cost": 45.0,
+          "seconds": 0.0025,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 39,
+          "gap": 0.05,
+          "n_selected": 10,
+          "cost": 45.0,
+          "seconds": 0.0101,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 33,
+          "gap": 0.1778,
+          "n_selected": 9,
+          "cost": 47.0,
+          "seconds": 0.0027,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.0,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 47.0,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 77,
+      "methods": {
+        "A_prime": {
+          "coverage": 39,
+          "gap": 0.05,
+          "n_selected": 10,
+          "cost": 45.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 36,
+          "gap": 0.0591,
+          "n_selected": 11,
+          "cost": 47.0,
+          "seconds": 0.0027,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 36,
+          "gap": 0.0591,
+          "n_selected": 11,
+          "cost": 47.0,
+          "seconds": 0.0109,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 33,
+          "gap": 0.1778,
+          "n_selected": 9,
+          "cost": 47.0,
+          "seconds": 0.0025,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.0,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 70.5,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 77,
+      "methods": {
+        "A_prime": {
+          "coverage": 49,
+          "gap": 0.0167,
+          "n_selected": 15,
+          "cost": 69.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 45,
+          "gap": 0.0833,
+          "n_selected": 12,
+          "cost": 58.0,
+          "seconds": 0.0016,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 45,
+          "gap": 0.0833,
+          "n_selected": 12,
+          "cost": 58.0,
+          "seconds": 0.0057,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 44,
+          "gap": 0.1857,
+          "n_selected": 14,
+          "cost": 70.0,
+          "seconds": 0.0023,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.0,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 70.5,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 77,
+      "methods": {
+        "A_prime": {
+          "coverage": 49,
+          "gap": 0.0167,
+          "n_selected": 15,
+          "cost": 69.0,
+          "seconds": 0.0004,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 45,
+          "gap": 0.0833,
+          "n_selected": 12,
+          "cost": 58.0,
+          "seconds": 0.002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 45,
+          "gap": 0.0833,
+          "n_selected": 12,
+          "cost": 58.0,
+          "seconds": 0.009,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 44,
+          "gap": 0.1857,
+          "n_selected": 14,
+          "cost": 70.0,
+          "seconds": 0.0022,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.0,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 70.5,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 77,
+      "methods": {
+        "A_prime": {
+          "coverage": 49,
+          "gap": 0.0167,
+          "n_selected": 15,
+          "cost": 69.0,
+          "seconds": 0.0004,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 44,
+          "gap": 0.0167,
+          "n_selected": 12,
+          "cost": 56.0,
+          "seconds": 0.0026,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 44,
+          "gap": 0.0167,
+          "n_selected": 12,
+          "cost": 56.0,
+          "seconds": 0.0108,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 44,
+          "gap": 0.1857,
+          "n_selected": 14,
+          "cost": 70.0,
+          "seconds": 0.0022,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.45,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 43.0,
+      "need": 43.0,
+      "spec_feasible": true,
+      "n_eligible": 53,
+      "methods": {
+        "A_prime": {
+          "coverage": 39,
+          "gap": 0.1786,
+          "n_selected": 8,
+          "cost": 41.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 39,
+          "gap": 0.1786,
+          "n_selected": 8,
+          "cost": 41.0,
+          "seconds": 0.0011,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 39,
+          "gap": 0.1786,
+          "n_selected": 8,
+          "cost": 41.0,
+          "seconds": 0.0028,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 35,
+          "gap": 0.1786,
+          "n_selected": 8,
+          "cost": 41.0,
+          "seconds": 0.0019,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.45,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 43.0,
+      "need": 43.0,
+      "spec_feasible": true,
+      "n_eligible": 53,
+      "methods": {
+        "A_prime": {
+          "coverage": 39,
+          "gap": 0.1786,
+          "n_selected": 8,
+          "cost": 41.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 39,
+          "gap": 0.1786,
+          "n_selected": 8,
+          "cost": 41.0,
+          "seconds": 0.0011,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 39,
+          "gap": 0.1786,
+          "n_selected": 8,
+          "cost": 41.0,
+          "seconds": 0.003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 35,
+          "gap": 0.1786,
+          "n_selected": 8,
+          "cost": 41.0,
+          "seconds": 0.0021,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.45,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 43.0,
+      "need": 43.0,
+      "spec_feasible": true,
+      "n_eligible": 53,
+      "methods": {
+        "A_prime": {
+          "coverage": 39,
+          "gap": 0.1786,
+          "n_selected": 8,
+          "cost": 41.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 30,
+          "gap": 0.0286,
+          "n_selected": 10,
+          "cost": 43.0,
+          "seconds": 0.0015,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 30,
+          "gap": 0.0286,
+          "n_selected": 10,
+          "cost": 43.0,
+          "seconds": 0.0049,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 35,
+          "gap": 0.1786,
+          "n_selected": 8,
+          "cost": 41.0,
+          "seconds": 0.0019,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.45,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 64.5,
+      "need": 43.0,
+      "spec_feasible": true,
+      "n_eligible": 53,
+      "methods": {
+        "A_prime": {
+          "coverage": 44,
+          "gap": 0.1558,
+          "n_selected": 11,
+          "cost": 54.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 44,
+          "gap": 0.0952,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 44,
+          "gap": 0.0952,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0031,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 41,
+          "gap": 0.131,
+          "n_selected": 12,
+          "cost": 59.0,
+          "seconds": 0.0028,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.45,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 64.5,
+      "need": 43.0,
+      "spec_feasible": true,
+      "n_eligible": 53,
+      "methods": {
+        "A_prime": {
+          "coverage": 44,
+          "gap": 0.1558,
+          "n_selected": 11,
+          "cost": 54.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 44,
+          "gap": 0.0952,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0012,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 44,
+          "gap": 0.0952,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0037,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 41,
+          "gap": 0.131,
+          "n_selected": 12,
+          "cost": 59.0,
+          "seconds": 0.002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.45,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 64.5,
+      "need": 43.0,
+      "spec_feasible": true,
+      "n_eligible": 53,
+      "methods": {
+        "A_prime": {
+          "coverage": 44,
+          "gap": 0.1558,
+          "n_selected": 11,
+          "cost": 54.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 44,
+          "gap": 0.0952,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0023,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 44,
+          "gap": 0.0952,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0056,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 41,
+          "gap": 0.131,
+          "n_selected": 12,
+          "cost": 59.0,
+          "seconds": 0.0026,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.9,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 19.0,
+      "need": 19.0,
+      "spec_feasible": false,
+      "n_eligible": 12,
+      "methods": {
+        "A_prime": {
+          "coverage": 17,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 19.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 17,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 19.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 17,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 19.0,
+          "seconds": 0.0019,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.9,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 19.0,
+      "need": 19.0,
+      "spec_feasible": false,
+      "n_eligible": 12,
+      "methods": {
+        "A_prime": {
+          "coverage": 17,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 19.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 17,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 19.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0002,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 17,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 19.0,
+          "seconds": 0.0017,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.9,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 19.0,
+      "need": 19.0,
+      "spec_feasible": false,
+      "n_eligible": 12,
+      "methods": {
+        "A_prime": {
+          "coverage": 17,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 19.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 17,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 19.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 17,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 19.0,
+          "seconds": 0.0016,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.9,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 28.5,
+      "need": 19.0,
+      "spec_feasible": false,
+      "n_eligible": 12,
+      "methods": {
+        "A_prime": {
+          "coverage": 17,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 19.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 17,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 19.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 17,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 19.0,
+          "seconds": 0.002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.9,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 28.5,
+      "need": 19.0,
+      "spec_feasible": false,
+      "n_eligible": 12,
+      "methods": {
+        "A_prime": {
+          "coverage": 17,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 19.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 17,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 19.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0002,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 17,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 19.0,
+          "seconds": 0.0016,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 0,
+      "theta": 0.9,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 28.5,
+      "need": 19.0,
+      "spec_feasible": false,
+      "n_eligible": 12,
+      "methods": {
+        "A_prime": {
+          "coverage": 17,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 19.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 17,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 19.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 17,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 19.0,
+          "seconds": 0.0017,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.0,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 42.0,
+      "need": 42.0,
+      "spec_feasible": true,
+      "n_eligible": 70,
+      "methods": {
+        "A_prime": {
+          "coverage": 34,
+          "gap": 0.0827,
+          "n_selected": 7,
+          "cost": 40.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 34,
+          "gap": 0.0827,
+          "n_selected": 7,
+          "cost": 40.0,
+          "seconds": 0.0012,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 34,
+          "gap": 0.0827,
+          "n_selected": 7,
+          "cost": 40.0,
+          "seconds": 0.0041,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 30,
+          "gap": 0.0395,
+          "n_selected": 8,
+          "cost": 42.0,
+          "seconds": 0.0022,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.0,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 42.0,
+      "need": 42.0,
+      "spec_feasible": true,
+      "n_eligible": 70,
+      "methods": {
+        "A_prime": {
+          "coverage": 34,
+          "gap": 0.0827,
+          "n_selected": 7,
+          "cost": 40.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 34,
+          "gap": 0.0827,
+          "n_selected": 7,
+          "cost": 40.0,
+          "seconds": 0.0018,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 34,
+          "gap": 0.0827,
+          "n_selected": 7,
+          "cost": 40.0,
+          "seconds": 0.0063,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 30,
+          "gap": 0.0395,
+          "n_selected": 8,
+          "cost": 42.0,
+          "seconds": 0.0021,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.0,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 42.0,
+      "need": 42.0,
+      "spec_feasible": true,
+      "n_eligible": 70,
+      "methods": {
+        "A_prime": {
+          "coverage": 34,
+          "gap": 0.0827,
+          "n_selected": 7,
+          "cost": 40.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 30,
+          "gap": 0.0684,
+          "n_selected": 10,
+          "cost": 42.0,
+          "seconds": 0.0025,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 30,
+          "gap": 0.0684,
+          "n_selected": 10,
+          "cost": 42.0,
+          "seconds": 0.0086,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 30,
+          "gap": 0.0395,
+          "n_selected": 8,
+          "cost": 42.0,
+          "seconds": 0.0025,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.0,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 63.0,
+      "need": 42.0,
+      "spec_feasible": true,
+      "n_eligible": 70,
+      "methods": {
+        "A_prime": {
+          "coverage": 43,
+          "gap": 0.1184,
+          "n_selected": 12,
+          "cost": 63.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 43,
+          "gap": 0.1184,
+          "n_selected": 12,
+          "cost": 63.0,
+          "seconds": 0.0014,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 43,
+          "gap": 0.1184,
+          "n_selected": 12,
+          "cost": 63.0,
+          "seconds": 0.0037,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 35,
+          "gap": 0.0957,
+          "n_selected": 11,
+          "cost": 60.0,
+          "seconds": 0.002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.0,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 63.0,
+      "need": 42.0,
+      "spec_feasible": true,
+      "n_eligible": 70,
+      "methods": {
+        "A_prime": {
+          "coverage": 43,
+          "gap": 0.1184,
+          "n_selected": 12,
+          "cost": 63.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 43,
+          "gap": 0.1184,
+          "n_selected": 12,
+          "cost": 63.0,
+          "seconds": 0.0023,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 43,
+          "gap": 0.1184,
+          "n_selected": 12,
+          "cost": 63.0,
+          "seconds": 0.0068,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 35,
+          "gap": 0.0957,
+          "n_selected": 11,
+          "cost": 60.0,
+          "seconds": 0.0023,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.0,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 63.0,
+      "need": 42.0,
+      "spec_feasible": true,
+      "n_eligible": 70,
+      "methods": {
+        "A_prime": {
+          "coverage": 43,
+          "gap": 0.1184,
+          "n_selected": 12,
+          "cost": 63.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 43,
+          "gap": 0.1184,
+          "n_selected": 12,
+          "cost": 63.0,
+          "seconds": 0.0021,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 43,
+          "gap": 0.1184,
+          "n_selected": 12,
+          "cost": 63.0,
+          "seconds": 0.01,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 35,
+          "gap": 0.0957,
+          "n_selected": 11,
+          "cost": 60.0,
+          "seconds": 0.0023,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.45,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 43.0,
+      "need": 43.0,
+      "spec_feasible": true,
+      "n_eligible": 53,
+      "methods": {
+        "A_prime": {
+          "coverage": 36,
+          "gap": 0.2143,
+          "n_selected": 8,
+          "cost": 43.0,
+          "seconds": 0.0002,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "GQC": {
+          "coverage": 35,
+          "gap": 0.1071,
+          "n_selected": 8,
+          "cost": 43.0,
+          "seconds": 0.0014,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 35,
+          "gap": 0.1071,
+          "n_selected": 8,
+          "cost": 43.0,
+          "seconds": 0.0034,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 27,
+          "gap": 0.1071,
+          "n_selected": 8,
+          "cost": 41.0,
+          "seconds": 0.0023,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.45,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 43.0,
+      "need": 43.0,
+      "spec_feasible": true,
+      "n_eligible": 53,
+      "methods": {
+        "A_prime": {
+          "coverage": 36,
+          "gap": 0.2143,
+          "n_selected": 8,
+          "cost": 43.0,
+          "seconds": 0.0002,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "GQC": {
+          "coverage": 35,
+          "gap": 0.1071,
+          "n_selected": 8,
+          "cost": 43.0,
+          "seconds": 0.0012,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 35,
+          "gap": 0.1071,
+          "n_selected": 8,
+          "cost": 43.0,
+          "seconds": 0.0044,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 27,
+          "gap": 0.1071,
+          "n_selected": 8,
+          "cost": 41.0,
+          "seconds": 0.0019,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.45,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 43.0,
+      "need": 43.0,
+      "spec_feasible": true,
+      "n_eligible": 53,
+      "methods": {
+        "A_prime": {
+          "coverage": 36,
+          "gap": 0.2143,
+          "n_selected": 8,
+          "cost": 43.0,
+          "seconds": 0.0002,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "GQC": {
+          "coverage": 28,
+          "gap": 0.0571,
+          "n_selected": 10,
+          "cost": 43.0,
+          "seconds": 0.0018,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 28,
+          "gap": 0.0571,
+          "n_selected": 10,
+          "cost": 43.0,
+          "seconds": 0.0045,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 27,
+          "gap": 0.1071,
+          "n_selected": 8,
+          "cost": 41.0,
+          "seconds": 0.0024,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.45,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 64.5,
+      "need": 43.0,
+      "spec_feasible": true,
+      "n_eligible": 53,
+      "methods": {
+        "A_prime": {
+          "coverage": 41,
+          "gap": 0.0476,
+          "n_selected": 12,
+          "cost": 61.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 41,
+          "gap": 0.0476,
+          "n_selected": 12,
+          "cost": 61.0,
+          "seconds": 0.0011,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 41,
+          "gap": 0.0476,
+          "n_selected": 12,
+          "cost": 61.0,
+          "seconds": 0.0036,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 36,
+          "gap": 0.0604,
+          "n_selected": 13,
+          "cost": 64.0,
+          "seconds": 0.0019,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.45,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 64.5,
+      "need": 43.0,
+      "spec_feasible": true,
+      "n_eligible": 53,
+      "methods": {
+        "A_prime": {
+          "coverage": 41,
+          "gap": 0.0476,
+          "n_selected": 12,
+          "cost": 61.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 41,
+          "gap": 0.0476,
+          "n_selected": 12,
+          "cost": 61.0,
+          "seconds": 0.0015,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 41,
+          "gap": 0.0476,
+          "n_selected": 12,
+          "cost": 61.0,
+          "seconds": 0.0041,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 36,
+          "gap": 0.0604,
+          "n_selected": 13,
+          "cost": 64.0,
+          "seconds": 0.0021,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.45,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 64.5,
+      "need": 43.0,
+      "spec_feasible": true,
+      "n_eligible": 53,
+      "methods": {
+        "A_prime": {
+          "coverage": 41,
+          "gap": 0.0476,
+          "n_selected": 12,
+          "cost": 61.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 41,
+          "gap": 0.0476,
+          "n_selected": 12,
+          "cost": 61.0,
+          "seconds": 0.0017,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 41,
+          "gap": 0.0476,
+          "n_selected": 12,
+          "cost": 61.0,
+          "seconds": 0.0048,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 36,
+          "gap": 0.0604,
+          "n_selected": 13,
+          "cost": 64.0,
+          "seconds": 0.0019,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.9,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 8.0,
+      "need": 8.0,
+      "spec_feasible": false,
+      "n_eligible": 4,
+      "methods": {
+        "A_prime": {
+          "coverage": 8,
+          "gap": 0.0,
+          "n_selected": 2,
+          "cost": 8.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 8,
+          "gap": 0.0,
+          "n_selected": 2,
+          "cost": 8.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 8,
+          "gap": 0.0,
+          "n_selected": 2,
+          "cost": 8.0,
+          "seconds": 0.0017,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.9,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 8.0,
+      "need": 8.0,
+      "spec_feasible": false,
+      "n_eligible": 4,
+      "methods": {
+        "A_prime": {
+          "coverage": 8,
+          "gap": 0.0,
+          "n_selected": 2,
+          "cost": 8.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 8,
+          "gap": 0.0,
+          "n_selected": 2,
+          "cost": 8.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 8,
+          "gap": 0.0,
+          "n_selected": 2,
+          "cost": 8.0,
+          "seconds": 0.0016,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.9,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 8.0,
+      "need": 8.0,
+      "spec_feasible": false,
+      "n_eligible": 4,
+      "methods": {
+        "A_prime": {
+          "coverage": 8,
+          "gap": 0.0,
+          "n_selected": 2,
+          "cost": 8.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 8,
+          "gap": 0.0,
+          "n_selected": 2,
+          "cost": 8.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 8,
+          "gap": 0.0,
+          "n_selected": 2,
+          "cost": 8.0,
+          "seconds": 0.0016,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.9,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 12.0,
+      "need": 8.0,
+      "spec_feasible": false,
+      "n_eligible": 4,
+      "methods": {
+        "A_prime": {
+          "coverage": 8,
+          "gap": 0.0,
+          "n_selected": 2,
+          "cost": 8.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 8,
+          "gap": 0.0,
+          "n_selected": 2,
+          "cost": 8.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 8,
+          "gap": 0.0,
+          "n_selected": 2,
+          "cost": 8.0,
+          "seconds": 0.0017,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.9,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 12.0,
+      "need": 8.0,
+      "spec_feasible": false,
+      "n_eligible": 4,
+      "methods": {
+        "A_prime": {
+          "coverage": 8,
+          "gap": 0.0,
+          "n_selected": 2,
+          "cost": 8.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 8,
+          "gap": 0.0,
+          "n_selected": 2,
+          "cost": 8.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 8,
+          "gap": 0.0,
+          "n_selected": 2,
+          "cost": 8.0,
+          "seconds": 0.0016,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 1,
+      "theta": 0.9,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 12.0,
+      "need": 8.0,
+      "spec_feasible": false,
+      "n_eligible": 4,
+      "methods": {
+        "A_prime": {
+          "coverage": 8,
+          "gap": 0.0,
+          "n_selected": 2,
+          "cost": 8.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 8,
+          "gap": 0.0,
+          "n_selected": 2,
+          "cost": 8.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 8,
+          "gap": 0.0,
+          "n_selected": 2,
+          "cost": 8.0,
+          "seconds": 0.0017,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.0,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 42.0,
+      "need": 42.0,
+      "spec_feasible": true,
+      "n_eligible": 72,
+      "methods": {
+        "A_prime": {
+          "coverage": 37,
+          "gap": 0.2679,
+          "n_selected": 11,
+          "cost": 42.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 37,
+          "gap": 0.2679,
+          "n_selected": 11,
+          "cost": 42.0,
+          "seconds": 0.0017,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 37,
+          "gap": 0.2679,
+          "n_selected": 11,
+          "cost": 42.0,
+          "seconds": 0.0052,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 33,
+          "gap": 0.1184,
+          "n_selected": 8,
+          "cost": 42.0,
+          "seconds": 0.0027,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.0,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 42.0,
+      "need": 42.0,
+      "spec_feasible": true,
+      "n_eligible": 72,
+      "methods": {
+        "A_prime": {
+          "coverage": 37,
+          "gap": 0.2679,
+          "n_selected": 11,
+          "cost": 42.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 37,
+          "gap": 0.1316,
+          "n_selected": 10,
+          "cost": 42.0,
+          "seconds": 0.002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 37,
+          "gap": 0.1316,
+          "n_selected": 10,
+          "cost": 42.0,
+          "seconds": 0.0093,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 33,
+          "gap": 0.1184,
+          "n_selected": 8,
+          "cost": 42.0,
+          "seconds": 0.0024,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.0,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 42.0,
+      "need": 42.0,
+      "spec_feasible": true,
+      "n_eligible": 72,
+      "methods": {
+        "A_prime": {
+          "coverage": 37,
+          "gap": 0.2679,
+          "n_selected": 11,
+          "cost": 42.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 30,
+          "gap": 0.0684,
+          "n_selected": 10,
+          "cost": 42.0,
+          "seconds": 0.0023,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 30,
+          "gap": 0.0684,
+          "n_selected": 10,
+          "cost": 42.0,
+          "seconds": 0.0088,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 33,
+          "gap": 0.1184,
+          "n_selected": 8,
+          "cost": 42.0,
+          "seconds": 0.0025,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.0,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 63.0,
+      "need": 42.0,
+      "spec_feasible": true,
+      "n_eligible": 72,
+      "methods": {
+        "A_prime": {
+          "coverage": 47,
+          "gap": 0.1316,
+          "n_selected": 14,
+          "cost": 61.0,
+          "seconds": 0.0004,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 42,
+          "gap": 0.2149,
+          "n_selected": 12,
+          "cost": 49.0,
+          "seconds": 0.0018,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 42,
+          "gap": 0.2149,
+          "n_selected": 12,
+          "cost": 49.0,
+          "seconds": 0.0049,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 42,
+          "gap": 0.2018,
+          "n_selected": 12,
+          "cost": 63.0,
+          "seconds": 0.0022,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.0,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 63.0,
+      "need": 42.0,
+      "spec_feasible": true,
+      "n_eligible": 72,
+      "methods": {
+        "A_prime": {
+          "coverage": 47,
+          "gap": 0.1316,
+          "n_selected": 14,
+          "cost": 61.0,
+          "seconds": 0.0004,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 42,
+          "gap": 0.2149,
+          "n_selected": 12,
+          "cost": 49.0,
+          "seconds": 0.0021,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 42,
+          "gap": 0.2149,
+          "n_selected": 12,
+          "cost": 49.0,
+          "seconds": 0.0102,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 42,
+          "gap": 0.2018,
+          "n_selected": 12,
+          "cost": 63.0,
+          "seconds": 0.0021,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.0,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 63.0,
+      "need": 42.0,
+      "spec_feasible": true,
+      "n_eligible": 72,
+      "methods": {
+        "A_prime": {
+          "coverage": 47,
+          "gap": 0.1316,
+          "n_selected": 14,
+          "cost": 61.0,
+          "seconds": 0.0004,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 44,
+          "gap": 0.0482,
+          "n_selected": 12,
+          "cost": 54.0,
+          "seconds": 0.0025,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 44,
+          "gap": 0.0482,
+          "n_selected": 12,
+          "cost": 54.0,
+          "seconds": 0.0102,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 42,
+          "gap": 0.2018,
+          "n_selected": 12,
+          "cost": 63.0,
+          "seconds": 0.0021,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.45,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 40.0,
+      "need": 40.0,
+      "spec_feasible": true,
+      "n_eligible": 42,
+      "methods": {
+        "A_prime": {
+          "coverage": 32,
+          "gap": 0.2,
+          "n_selected": 9,
+          "cost": 39.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 32,
+          "gap": 0.2,
+          "n_selected": 9,
+          "cost": 39.0,
+          "seconds": 0.001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 32,
+          "gap": 0.2,
+          "n_selected": 9,
+          "cost": 39.0,
+          "seconds": 0.0021,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 29,
+          "gap": 0.4083,
+          "n_selected": 8,
+          "cost": 38.0,
+          "seconds": 0.002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.45,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 40.0,
+      "need": 40.0,
+      "spec_feasible": true,
+      "n_eligible": 42,
+      "methods": {
+        "A_prime": {
+          "coverage": 32,
+          "gap": 0.2,
+          "n_selected": 9,
+          "cost": 39.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 30,
+          "gap": 0.0333,
+          "n_selected": 10,
+          "cost": 39.0,
+          "seconds": 0.001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 30,
+          "gap": 0.0333,
+          "n_selected": 10,
+          "cost": 39.0,
+          "seconds": 0.0026,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 29,
+          "gap": 0.4083,
+          "n_selected": 8,
+          "cost": 38.0,
+          "seconds": 0.0019,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.45,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 40.0,
+      "need": 40.0,
+      "spec_feasible": true,
+      "n_eligible": 42,
+      "methods": {
+        "A_prime": {
+          "coverage": 32,
+          "gap": 0.2,
+          "n_selected": 9,
+          "cost": 39.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 28,
+          "gap": 0.0667,
+          "n_selected": 10,
+          "cost": 40.0,
+          "seconds": 0.0011,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "QG": {
+          "coverage": 28,
+          "gap": 0.0667,
+          "n_selected": 10,
+          "cost": 40.0,
+          "seconds": 0.0027,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 29,
+          "gap": 0.4083,
+          "n_selected": 8,
+          "cost": 38.0,
+          "seconds": 0.0022,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.45,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 60.0,
+      "need": 40.0,
+      "spec_feasible": true,
+      "n_eligible": 42,
+      "methods": {
+        "A_prime": {
+          "coverage": 36,
+          "gap": 0.1697,
+          "n_selected": 11,
+          "cost": 49.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 36,
+          "gap": 0.1167,
+          "n_selected": 12,
+          "cost": 52.0,
+          "seconds": 0.0009,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 36,
+          "gap": 0.1167,
+          "n_selected": 12,
+          "cost": 52.0,
+          "seconds": 0.002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 33,
+          "gap": 0.1697,
+          "n_selected": 11,
+          "cost": 52.0,
+          "seconds": 0.002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.45,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 60.0,
+      "need": 40.0,
+      "spec_feasible": true,
+      "n_eligible": 42,
+      "methods": {
+        "A_prime": {
+          "coverage": 36,
+          "gap": 0.1697,
+          "n_selected": 11,
+          "cost": 49.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 36,
+          "gap": 0.1167,
+          "n_selected": 12,
+          "cost": 52.0,
+          "seconds": 0.001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 36,
+          "gap": 0.1167,
+          "n_selected": 12,
+          "cost": 52.0,
+          "seconds": 0.0029,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 33,
+          "gap": 0.1697,
+          "n_selected": 11,
+          "cost": 52.0,
+          "seconds": 0.0019,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.45,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 60.0,
+      "need": 40.0,
+      "spec_feasible": true,
+      "n_eligible": 42,
+      "methods": {
+        "A_prime": {
+          "coverage": 36,
+          "gap": 0.1697,
+          "n_selected": 11,
+          "cost": 49.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 36,
+          "gap": 0.0333,
+          "n_selected": 12,
+          "cost": 55.0,
+          "seconds": 0.0012,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 36,
+          "gap": 0.0333,
+          "n_selected": 12,
+          "cost": 55.0,
+          "seconds": 0.0031,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 33,
+          "gap": 0.1697,
+          "n_selected": 11,
+          "cost": 52.0,
+          "seconds": 0.0019,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.9,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 17.0,
+      "need": 17.0,
+      "spec_feasible": false,
+      "n_eligible": 9,
+      "methods": {
+        "A_prime": {
+          "coverage": 15,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 17.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 15,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 17.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 15,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 17.0,
+          "seconds": 0.0018,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.9,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 17.0,
+      "need": 17.0,
+      "spec_feasible": false,
+      "n_eligible": 9,
+      "methods": {
+        "A_prime": {
+          "coverage": 15,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 17.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 15,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 17.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 15,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 17.0,
+          "seconds": 0.0016,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.9,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 17.0,
+      "need": 17.0,
+      "spec_feasible": false,
+      "n_eligible": 9,
+      "methods": {
+        "A_prime": {
+          "coverage": 15,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 17.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 15,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 17.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 15,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 17.0,
+          "seconds": 0.0016,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.9,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 25.5,
+      "need": 17.0,
+      "spec_feasible": false,
+      "n_eligible": 9,
+      "methods": {
+        "A_prime": {
+          "coverage": 15,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 17.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 15,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 17.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 15,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 17.0,
+          "seconds": 0.0017,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.9,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 25.5,
+      "need": 17.0,
+      "spec_feasible": false,
+      "n_eligible": 9,
+      "methods": {
+        "A_prime": {
+          "coverage": 15,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 17.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 15,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 17.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 15,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 17.0,
+          "seconds": 0.0017,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 2,
+      "theta": 0.9,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 25.5,
+      "need": 17.0,
+      "spec_feasible": false,
+      "n_eligible": 9,
+      "methods": {
+        "A_prime": {
+          "coverage": 15,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 17.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 15,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 17.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 15,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 17.0,
+          "seconds": 0.0016,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.0,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 47.0,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 78,
+      "methods": {
+        "A_prime": {
+          "coverage": 40,
+          "gap": 0.05,
+          "n_selected": 10,
+          "cost": 44.0,
+          "seconds": 0.0003,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "GQC": {
+          "coverage": 40,
+          "gap": 0.1045,
+          "n_selected": 11,
+          "cost": 47.0,
+          "seconds": 0.0021,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "QG": {
+          "coverage": 40,
+          "gap": 0.1045,
+          "n_selected": 11,
+          "cost": 47.0,
+          "seconds": 0.0074,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 33,
+          "gap": 0.2389,
+          "n_selected": 9,
+          "cost": 47.0,
+          "seconds": 0.0022,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.0,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 47.0,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 78,
+      "methods": {
+        "A_prime": {
+          "coverage": 40,
+          "gap": 0.05,
+          "n_selected": 10,
+          "cost": 44.0,
+          "seconds": 0.0003,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "GQC": {
+          "coverage": 40,
+          "gap": 0.1045,
+          "n_selected": 11,
+          "cost": 47.0,
+          "seconds": 0.0022,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "QG": {
+          "coverage": 40,
+          "gap": 0.1045,
+          "n_selected": 11,
+          "cost": 47.0,
+          "seconds": 0.0098,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 33,
+          "gap": 0.2389,
+          "n_selected": 9,
+          "cost": 47.0,
+          "seconds": 0.0022,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.0,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 47.0,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 78,
+      "methods": {
+        "A_prime": {
+          "coverage": 40,
+          "gap": 0.05,
+          "n_selected": 10,
+          "cost": 44.0,
+          "seconds": 0.0003,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "GQC": {
+          "coverage": 38,
+          "gap": 0.05,
+          "n_selected": 11,
+          "cost": 47.0,
+          "seconds": 0.0033,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "QG": {
+          "coverage": 38,
+          "gap": 0.05,
+          "n_selected": 11,
+          "cost": 47.0,
+          "seconds": 0.0114,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 33,
+          "gap": 0.2389,
+          "n_selected": 9,
+          "cost": 47.0,
+          "seconds": 0.0023,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.0,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 70.5,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 78,
+      "methods": {
+        "A_prime": {
+          "coverage": 49,
+          "gap": 0.1143,
+          "n_selected": 14,
+          "cost": 68.0,
+          "seconds": 0.0004,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "GQC": {
+          "coverage": 46,
+          "gap": 0.0667,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0022,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "QG": {
+          "coverage": 46,
+          "gap": 0.0667,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0068,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 43,
+          "gap": 0.1357,
+          "n_selected": 14,
+          "cost": 70.0,
+          "seconds": 0.0021,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.0,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 70.5,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 78,
+      "methods": {
+        "A_prime": {
+          "coverage": 49,
+          "gap": 0.1143,
+          "n_selected": 14,
+          "cost": 68.0,
+          "seconds": 0.0004,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "GQC": {
+          "coverage": 46,
+          "gap": 0.0667,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0021,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "QG": {
+          "coverage": 46,
+          "gap": 0.0667,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0098,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 43,
+          "gap": 0.1357,
+          "n_selected": 14,
+          "cost": 70.0,
+          "seconds": 0.0022,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.0,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 70.5,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 78,
+      "methods": {
+        "A_prime": {
+          "coverage": 49,
+          "gap": 0.1143,
+          "n_selected": 14,
+          "cost": 68.0,
+          "seconds": 0.0004,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "GQC": {
+          "coverage": 46,
+          "gap": 0.0667,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0032,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "QG": {
+          "coverage": 46,
+          "gap": 0.0667,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0109,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 43,
+          "gap": 0.1357,
+          "n_selected": 14,
+          "cost": 70.0,
+          "seconds": 0.0022,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.45,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 47.0,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 56,
+      "methods": {
+        "A_prime": {
+          "coverage": 40,
+          "gap": 0.0667,
+          "n_selected": 10,
+          "cost": 47.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 40,
+          "gap": 0.0667,
+          "n_selected": 10,
+          "cost": 47.0,
+          "seconds": 0.0011,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 40,
+          "gap": 0.0667,
+          "n_selected": 10,
+          "cost": 47.0,
+          "seconds": 0.0032,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 35,
+          "gap": 0.2444,
+          "n_selected": 9,
+          "cost": 47.0,
+          "seconds": 0.0022,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.45,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 47.0,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 56,
+      "methods": {
+        "A_prime": {
+          "coverage": 40,
+          "gap": 0.0667,
+          "n_selected": 10,
+          "cost": 47.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 40,
+          "gap": 0.0667,
+          "n_selected": 10,
+          "cost": 47.0,
+          "seconds": 0.0014,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 40,
+          "gap": 0.0667,
+          "n_selected": 10,
+          "cost": 47.0,
+          "seconds": 0.0054,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 35,
+          "gap": 0.2444,
+          "n_selected": 9,
+          "cost": 47.0,
+          "seconds": 0.0021,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.45,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 47.0,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 56,
+      "methods": {
+        "A_prime": {
+          "coverage": 40,
+          "gap": 0.0667,
+          "n_selected": 10,
+          "cost": 47.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 35,
+          "gap": 0.0424,
+          "n_selected": 11,
+          "cost": 47.0,
+          "seconds": 0.0026,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 35,
+          "gap": 0.0424,
+          "n_selected": 11,
+          "cost": 47.0,
+          "seconds": 0.0067,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 35,
+          "gap": 0.2444,
+          "n_selected": 9,
+          "cost": 47.0,
+          "seconds": 0.0026,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.45,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 70.5,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 56,
+      "methods": {
+        "A_prime": {
+          "coverage": 45,
+          "gap": 0.0821,
+          "n_selected": 13,
+          "cost": 65.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 44,
+          "gap": 0.1333,
+          "n_selected": 12,
+          "cost": 60.0,
+          "seconds": 0.0012,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 44,
+          "gap": 0.1333,
+          "n_selected": 12,
+          "cost": 60.0,
+          "seconds": 0.0039,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 42,
+          "gap": 0.0619,
+          "n_selected": 14,
+          "cost": 66.0,
+          "seconds": 0.0022,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.45,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 70.5,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 56,
+      "methods": {
+        "A_prime": {
+          "coverage": 45,
+          "gap": 0.0821,
+          "n_selected": 13,
+          "cost": 65.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 44,
+          "gap": 0.1333,
+          "n_selected": 12,
+          "cost": 60.0,
+          "seconds": 0.0015,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 44,
+          "gap": 0.1333,
+          "n_selected": 12,
+          "cost": 60.0,
+          "seconds": 0.0049,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 42,
+          "gap": 0.0619,
+          "n_selected": 14,
+          "cost": 66.0,
+          "seconds": 0.0022,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.45,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 70.5,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 56,
+      "methods": {
+        "A_prime": {
+          "coverage": 45,
+          "gap": 0.0821,
+          "n_selected": 13,
+          "cost": 65.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 44,
+          "gap": 0.05,
+          "n_selected": 12,
+          "cost": 60.0,
+          "seconds": 0.0019,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 44,
+          "gap": 0.05,
+          "n_selected": 12,
+          "cost": 60.0,
+          "seconds": 0.0057,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 42,
+          "gap": 0.0619,
+          "n_selected": 14,
+          "cost": 66.0,
+          "seconds": 0.0022,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.9,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 33.0,
+      "need": 33.0,
+      "spec_feasible": true,
+      "n_eligible": 12,
+      "methods": {
+        "A_prime": {
+          "coverage": 26,
+          "gap": 0.0,
+          "n_selected": 7,
+          "cost": 33.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 26,
+          "gap": 0.0,
+          "n_selected": 7,
+          "cost": 33.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 26,
+          "gap": 0.0,
+          "n_selected": 7,
+          "cost": 33.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 25,
+          "gap": 0.0,
+          "n_selected": 7,
+          "cost": 33.0,
+          "seconds": 0.0017,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.9,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 33.0,
+      "need": 33.0,
+      "spec_feasible": false,
+      "n_eligible": 12,
+      "methods": {
+        "A_prime": {
+          "coverage": 26,
+          "gap": 0.0,
+          "n_selected": 7,
+          "cost": 33.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 26,
+          "gap": 0.0,
+          "n_selected": 7,
+          "cost": 33.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0002,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 25,
+          "gap": 0.0,
+          "n_selected": 7,
+          "cost": 33.0,
+          "seconds": 0.0019,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.9,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 33.0,
+      "need": 33.0,
+      "spec_feasible": false,
+      "n_eligible": 12,
+      "methods": {
+        "A_prime": {
+          "coverage": 26,
+          "gap": 0.0,
+          "n_selected": 7,
+          "cost": 33.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 26,
+          "gap": 0.0,
+          "n_selected": 7,
+          "cost": 33.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0002,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 25,
+          "gap": 0.0,
+          "n_selected": 7,
+          "cost": 33.0,
+          "seconds": 0.0018,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.9,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 49.5,
+      "need": 33.0,
+      "spec_feasible": true,
+      "n_eligible": 12,
+      "methods": {
+        "A_prime": {
+          "coverage": 26,
+          "gap": 0.0,
+          "n_selected": 7,
+          "cost": 33.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 26,
+          "gap": 0.0,
+          "n_selected": 7,
+          "cost": 33.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 26,
+          "gap": 0.0,
+          "n_selected": 7,
+          "cost": 33.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 25,
+          "gap": 0.0,
+          "n_selected": 7,
+          "cost": 33.0,
+          "seconds": 0.002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.9,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 49.5,
+      "need": 33.0,
+      "spec_feasible": false,
+      "n_eligible": 12,
+      "methods": {
+        "A_prime": {
+          "coverage": 26,
+          "gap": 0.0,
+          "n_selected": 7,
+          "cost": 33.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 26,
+          "gap": 0.0,
+          "n_selected": 7,
+          "cost": 33.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0002,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 25,
+          "gap": 0.0,
+          "n_selected": 7,
+          "cost": 33.0,
+          "seconds": 0.0017,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 3,
+      "theta": 0.9,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 49.5,
+      "need": 33.0,
+      "spec_feasible": false,
+      "n_eligible": 12,
+      "methods": {
+        "A_prime": {
+          "coverage": 26,
+          "gap": 0.0,
+          "n_selected": 7,
+          "cost": 33.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 26,
+          "gap": 0.0,
+          "n_selected": 7,
+          "cost": 33.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 25,
+          "gap": 0.0,
+          "n_selected": 7,
+          "cost": 33.0,
+          "seconds": 0.0018,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.0,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 47.0,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 73,
+      "methods": {
+        "A_prime": {
+          "coverage": 39,
+          "gap": 0.05,
+          "n_selected": 10,
+          "cost": 47.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 39,
+          "gap": 0.05,
+          "n_selected": 10,
+          "cost": 47.0,
+          "seconds": 0.002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 39,
+          "gap": 0.05,
+          "n_selected": 10,
+          "cost": 47.0,
+          "seconds": 0.0056,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 32,
+          "gap": 0.1944,
+          "n_selected": 9,
+          "cost": 46.0,
+          "seconds": 0.0026,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.0,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 47.0,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 73,
+      "methods": {
+        "A_prime": {
+          "coverage": 39,
+          "gap": 0.05,
+          "n_selected": 10,
+          "cost": 47.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 39,
+          "gap": 0.05,
+          "n_selected": 10,
+          "cost": 47.0,
+          "seconds": 0.0018,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 39,
+          "gap": 0.05,
+          "n_selected": 10,
+          "cost": 47.0,
+          "seconds": 0.0074,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 32,
+          "gap": 0.1944,
+          "n_selected": 9,
+          "cost": 46.0,
+          "seconds": 0.0021,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.0,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 47.0,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 73,
+      "methods": {
+        "A_prime": {
+          "coverage": 39,
+          "gap": 0.05,
+          "n_selected": 10,
+          "cost": 47.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 35,
+          "gap": 0.0682,
+          "n_selected": 11,
+          "cost": 47.0,
+          "seconds": 0.0027,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "QG": {
+          "coverage": 35,
+          "gap": 0.0682,
+          "n_selected": 11,
+          "cost": 47.0,
+          "seconds": 0.0095,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 32,
+          "gap": 0.1944,
+          "n_selected": 9,
+          "cost": 46.0,
+          "seconds": 0.0026,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.0,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 70.5,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 73,
+      "methods": {
+        "A_prime": {
+          "coverage": 49,
+          "gap": 0.0571,
+          "n_selected": 14,
+          "cost": 70.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 44,
+          "gap": 0.0333,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0017,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 44,
+          "gap": 0.0333,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0056,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 43,
+          "gap": 0.0462,
+          "n_selected": 13,
+          "cost": 68.0,
+          "seconds": 0.0027,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.0,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 70.5,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 73,
+      "methods": {
+        "A_prime": {
+          "coverage": 49,
+          "gap": 0.0571,
+          "n_selected": 14,
+          "cost": 70.0,
+          "seconds": 0.0004,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 44,
+          "gap": 0.0333,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 44,
+          "gap": 0.0333,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.008,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 43,
+          "gap": 0.0462,
+          "n_selected": 13,
+          "cost": 68.0,
+          "seconds": 0.0024,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.0,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 70.5,
+      "need": 47.0,
+      "spec_feasible": true,
+      "n_eligible": 73,
+      "methods": {
+        "A_prime": {
+          "coverage": 49,
+          "gap": 0.0571,
+          "n_selected": 14,
+          "cost": 70.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 44,
+          "gap": 0.0333,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0028,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 44,
+          "gap": 0.0333,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0099,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 43,
+          "gap": 0.0462,
+          "n_selected": 13,
+          "cost": 68.0,
+          "seconds": 0.0025,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.45,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 44.0,
+      "need": 44.0,
+      "spec_feasible": true,
+      "n_eligible": 47,
+      "methods": {
+        "A_prime": {
+          "coverage": 35,
+          "gap": 0.0476,
+          "n_selected": 9,
+          "cost": 41.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 35,
+          "gap": 0.0286,
+          "n_selected": 10,
+          "cost": 44.0,
+          "seconds": 0.0009,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 35,
+          "gap": 0.0286,
+          "n_selected": 10,
+          "cost": 44.0,
+          "seconds": 0.0023,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 32,
+          "gap": 0.1032,
+          "n_selected": 9,
+          "cost": 43.0,
+          "seconds": 0.0019,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.45,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 44.0,
+      "need": 44.0,
+      "spec_feasible": true,
+      "n_eligible": 47,
+      "methods": {
+        "A_prime": {
+          "coverage": 35,
+          "gap": 0.0476,
+          "n_selected": 9,
+          "cost": 41.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 35,
+          "gap": 0.0286,
+          "n_selected": 10,
+          "cost": 44.0,
+          "seconds": 0.0013,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 35,
+          "gap": 0.0286,
+          "n_selected": 10,
+          "cost": 44.0,
+          "seconds": 0.0024,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 32,
+          "gap": 0.1032,
+          "n_selected": 9,
+          "cost": 43.0,
+          "seconds": 0.0019,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.45,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 44.0,
+      "need": 44.0,
+      "spec_feasible": true,
+      "n_eligible": 47,
+      "methods": {
+        "A_prime": {
+          "coverage": 35,
+          "gap": 0.0476,
+          "n_selected": 9,
+          "cost": 41.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 32,
+          "gap": 0.0857,
+          "n_selected": 10,
+          "cost": 44.0,
+          "seconds": 0.0015,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "QG": {
+          "coverage": 32,
+          "gap": 0.0857,
+          "n_selected": 10,
+          "cost": 44.0,
+          "seconds": 0.0031,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 32,
+          "gap": 0.1032,
+          "n_selected": 9,
+          "cost": 43.0,
+          "seconds": 0.002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.45,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 66.0,
+      "need": 44.0,
+      "spec_feasible": true,
+      "n_eligible": 47,
+      "methods": {
+        "A_prime": {
+          "coverage": 40,
+          "gap": 0.0476,
+          "n_selected": 12,
+          "cost": 60.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 40,
+          "gap": 0.0476,
+          "n_selected": 12,
+          "cost": 60.0,
+          "seconds": 0.0009,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 40,
+          "gap": 0.0476,
+          "n_selected": 12,
+          "cost": 60.0,
+          "seconds": 0.0019,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 38,
+          "gap": 0.022,
+          "n_selected": 13,
+          "cost": 63.0,
+          "seconds": 0.0026,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.45,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 66.0,
+      "need": 44.0,
+      "spec_feasible": true,
+      "n_eligible": 47,
+      "methods": {
+        "A_prime": {
+          "coverage": 40,
+          "gap": 0.0476,
+          "n_selected": 12,
+          "cost": 60.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 40,
+          "gap": 0.0476,
+          "n_selected": 12,
+          "cost": 60.0,
+          "seconds": 0.0011,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 40,
+          "gap": 0.0476,
+          "n_selected": 12,
+          "cost": 60.0,
+          "seconds": 0.0026,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 38,
+          "gap": 0.022,
+          "n_selected": 13,
+          "cost": 63.0,
+          "seconds": 0.002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.45,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 66.0,
+      "need": 44.0,
+      "spec_feasible": true,
+      "n_eligible": 47,
+      "methods": {
+        "A_prime": {
+          "coverage": 40,
+          "gap": 0.0476,
+          "n_selected": 12,
+          "cost": 60.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 40,
+          "gap": 0.0476,
+          "n_selected": 12,
+          "cost": 60.0,
+          "seconds": 0.0014,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 40,
+          "gap": 0.0476,
+          "n_selected": 12,
+          "cost": 60.0,
+          "seconds": 0.0034,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 38,
+          "gap": 0.022,
+          "n_selected": 13,
+          "cost": 63.0,
+          "seconds": 0.002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.9,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 14.0,
+      "need": 14.0,
+      "spec_feasible": false,
+      "n_eligible": 5,
+      "methods": {
+        "A_prime": {
+          "coverage": 10,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 14.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 10,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 14.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 10,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 14.0,
+          "seconds": 0.0019,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.9,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 14.0,
+      "need": 14.0,
+      "spec_feasible": false,
+      "n_eligible": 5,
+      "methods": {
+        "A_prime": {
+          "coverage": 10,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 14.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 10,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 14.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 10,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 14.0,
+          "seconds": 0.0017,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.9,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 14.0,
+      "need": 14.0,
+      "spec_feasible": false,
+      "n_eligible": 5,
+      "methods": {
+        "A_prime": {
+          "coverage": 10,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 14.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 10,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 14.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 10,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 14.0,
+          "seconds": 0.0017,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.9,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 21.0,
+      "need": 14.0,
+      "spec_feasible": false,
+      "n_eligible": 5,
+      "methods": {
+        "A_prime": {
+          "coverage": 10,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 14.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 10,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 14.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 10,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 14.0,
+          "seconds": 0.0018,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.9,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 21.0,
+      "need": 14.0,
+      "spec_feasible": false,
+      "n_eligible": 5,
+      "methods": {
+        "A_prime": {
+          "coverage": 10,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 14.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 10,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 14.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 10,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 14.0,
+          "seconds": 0.0016,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 4,
+      "theta": 0.9,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 21.0,
+      "need": 14.0,
+      "spec_feasible": false,
+      "n_eligible": 5,
+      "methods": {
+        "A_prime": {
+          "coverage": 10,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 14.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 10,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 14.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 10,
+          "gap": 0.0,
+          "n_selected": 3,
+          "cost": 14.0,
+          "seconds": 0.0016,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.0,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 40.0,
+      "need": 40.0,
+      "spec_feasible": true,
+      "n_eligible": 72,
+      "methods": {
+        "A_prime": {
+          "coverage": 35,
+          "gap": 0.2297,
+          "n_selected": 11,
+          "cost": 40.0,
+          "seconds": 0.0005,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 35,
+          "gap": 0.2297,
+          "n_selected": 11,
+          "cost": 40.0,
+          "seconds": 0.0021,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 35,
+          "gap": 0.2297,
+          "n_selected": 11,
+          "cost": 40.0,
+          "seconds": 0.0058,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 30,
+          "gap": 0.0921,
+          "n_selected": 8,
+          "cost": 39.0,
+          "seconds": 0.0022,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.0,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 40.0,
+      "need": 40.0,
+      "spec_feasible": true,
+      "n_eligible": 72,
+      "methods": {
+        "A_prime": {
+          "coverage": 35,
+          "gap": 0.2297,
+          "n_selected": 11,
+          "cost": 40.0,
+          "seconds": 0.0004,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 34,
+          "gap": 0.1388,
+          "n_selected": 11,
+          "cost": 40.0,
+          "seconds": 0.0022,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 34,
+          "gap": 0.1388,
+          "n_selected": 11,
+          "cost": 40.0,
+          "seconds": 0.0092,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 30,
+          "gap": 0.0921,
+          "n_selected": 8,
+          "cost": 39.0,
+          "seconds": 0.0026,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.0,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 40.0,
+      "need": 40.0,
+      "spec_feasible": true,
+      "n_eligible": 72,
+      "methods": {
+        "A_prime": {
+          "coverage": 35,
+          "gap": 0.2297,
+          "n_selected": 11,
+          "cost": 40.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 33,
+          "gap": 0.1158,
+          "n_selected": 10,
+          "cost": 40.0,
+          "seconds": 0.0024,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 33,
+          "gap": 0.1158,
+          "n_selected": 10,
+          "cost": 40.0,
+          "seconds": 0.0084,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 30,
+          "gap": 0.0921,
+          "n_selected": 8,
+          "cost": 39.0,
+          "seconds": 0.002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.0,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 60.0,
+      "need": 40.0,
+      "spec_feasible": true,
+      "n_eligible": 72,
+      "methods": {
+        "A_prime": {
+          "coverage": 45,
+          "gap": 0.1128,
+          "n_selected": 14,
+          "cost": 58.0,
+          "seconds": 0.0005,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 40,
+          "gap": 0.1842,
+          "n_selected": 12,
+          "cost": 47.0,
+          "seconds": 0.0017,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 40,
+          "gap": 0.1842,
+          "n_selected": 12,
+          "cost": 47.0,
+          "seconds": 0.0061,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 42,
+          "gap": 0.0746,
+          "n_selected": 12,
+          "cost": 60.0,
+          "seconds": 0.002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.0,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 60.0,
+      "need": 40.0,
+      "spec_feasible": true,
+      "n_eligible": 72,
+      "methods": {
+        "A_prime": {
+          "coverage": 45,
+          "gap": 0.1128,
+          "n_selected": 14,
+          "cost": 58.0,
+          "seconds": 0.0005,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 40,
+          "gap": 0.1842,
+          "n_selected": 12,
+          "cost": 47.0,
+          "seconds": 0.0022,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 40,
+          "gap": 0.1842,
+          "n_selected": 12,
+          "cost": 47.0,
+          "seconds": 0.0109,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 42,
+          "gap": 0.0746,
+          "n_selected": 12,
+          "cost": 60.0,
+          "seconds": 0.0023,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.0,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 60.0,
+      "need": 40.0,
+      "spec_feasible": true,
+      "n_eligible": 72,
+      "methods": {
+        "A_prime": {
+          "coverage": 45,
+          "gap": 0.1128,
+          "n_selected": 14,
+          "cost": 58.0,
+          "seconds": 0.0004,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 41,
+          "gap": 0.0175,
+          "n_selected": 12,
+          "cost": 52.0,
+          "seconds": 0.0029,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 41,
+          "gap": 0.0175,
+          "n_selected": 12,
+          "cost": 52.0,
+          "seconds": 0.0096,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 42,
+          "gap": 0.0746,
+          "n_selected": 12,
+          "cost": 60.0,
+          "seconds": 0.0026,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.45,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 59.0,
+      "need": 59.0,
+      "spec_feasible": true,
+      "n_eligible": 52,
+      "methods": {
+        "A_prime": {
+          "coverage": 39,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 56.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 39,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 59.0,
+          "seconds": 0.001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 39,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 59.0,
+          "seconds": 0.0032,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 39,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 56.0,
+          "seconds": 0.0019,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.45,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 59.0,
+      "need": 59.0,
+      "spec_feasible": true,
+      "n_eligible": 52,
+      "methods": {
+        "A_prime": {
+          "coverage": 39,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 56.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 39,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 59.0,
+          "seconds": 0.0016,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 39,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 59.0,
+          "seconds": 0.0034,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 39,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 56.0,
+          "seconds": 0.0025,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.45,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 59.0,
+      "need": 59.0,
+      "spec_feasible": true,
+      "n_eligible": 52,
+      "methods": {
+        "A_prime": {
+          "coverage": 39,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 56.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 39,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 59.0,
+          "seconds": 0.0017,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 39,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 59.0,
+          "seconds": 0.0046,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 39,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 56.0,
+          "seconds": 0.0019,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.45,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 88.5,
+      "need": 59.0,
+      "spec_feasible": true,
+      "n_eligible": 52,
+      "methods": {
+        "A_prime": {
+          "coverage": 39,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 56.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 39,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 59.0,
+          "seconds": 0.001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 39,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 59.0,
+          "seconds": 0.0029,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 39,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 56.0,
+          "seconds": 0.0023,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.45,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 88.5,
+      "need": 59.0,
+      "spec_feasible": true,
+      "n_eligible": 52,
+      "methods": {
+        "A_prime": {
+          "coverage": 39,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 56.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 39,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 59.0,
+          "seconds": 0.0012,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 39,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 59.0,
+          "seconds": 0.0035,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 39,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 56.0,
+          "seconds": 0.002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.45,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 88.5,
+      "need": 59.0,
+      "spec_feasible": true,
+      "n_eligible": 52,
+      "methods": {
+        "A_prime": {
+          "coverage": 39,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 56.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 39,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 59.0,
+          "seconds": 0.0017,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 39,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 59.0,
+          "seconds": 0.0046,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 39,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 56.0,
+          "seconds": 0.0026,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.9,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 29.0,
+      "need": 29.0,
+      "spec_feasible": true,
+      "n_eligible": 21,
+      "methods": {
+        "A_prime": {
+          "coverage": 24,
+          "gap": 0.0,
+          "n_selected": 5,
+          "cost": 29.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 24,
+          "gap": 0.0,
+          "n_selected": 5,
+          "cost": 29.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 24,
+          "gap": 0.0,
+          "n_selected": 5,
+          "cost": 29.0,
+          "seconds": 0.0004,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 23,
+          "gap": 0.0,
+          "n_selected": 5,
+          "cost": 29.0,
+          "seconds": 0.0019,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.9,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 29.0,
+      "need": 29.0,
+      "spec_feasible": false,
+      "n_eligible": 21,
+      "methods": {
+        "A_prime": {
+          "coverage": 24,
+          "gap": 0.0,
+          "n_selected": 5,
+          "cost": 29.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 24,
+          "gap": 0.0,
+          "n_selected": 5,
+          "cost": 29.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0002,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 23,
+          "gap": 0.0,
+          "n_selected": 5,
+          "cost": 29.0,
+          "seconds": 0.0016,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.9,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 29.0,
+      "need": 29.0,
+      "spec_feasible": false,
+      "n_eligible": 21,
+      "methods": {
+        "A_prime": {
+          "coverage": 24,
+          "gap": 0.0,
+          "n_selected": 5,
+          "cost": 29.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 24,
+          "gap": 0.0,
+          "n_selected": 5,
+          "cost": 29.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0002,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 23,
+          "gap": 0.0,
+          "n_selected": 5,
+          "cost": 29.0,
+          "seconds": 0.0028,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.9,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 43.5,
+      "need": 29.0,
+      "spec_feasible": true,
+      "n_eligible": 21,
+      "methods": {
+        "A_prime": {
+          "coverage": 24,
+          "gap": 0.0,
+          "n_selected": 5,
+          "cost": 29.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 24,
+          "gap": 0.0,
+          "n_selected": 5,
+          "cost": 29.0,
+          "seconds": 0.0005,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 24,
+          "gap": 0.0,
+          "n_selected": 5,
+          "cost": 29.0,
+          "seconds": 0.0004,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 23,
+          "gap": 0.0,
+          "n_selected": 5,
+          "cost": 29.0,
+          "seconds": 0.0017,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.9,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 43.5,
+      "need": 29.0,
+      "spec_feasible": false,
+      "n_eligible": 21,
+      "methods": {
+        "A_prime": {
+          "coverage": 24,
+          "gap": 0.0,
+          "n_selected": 5,
+          "cost": 29.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 24,
+          "gap": 0.0,
+          "n_selected": 5,
+          "cost": 29.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0002,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 23,
+          "gap": 0.0,
+          "n_selected": 5,
+          "cost": 29.0,
+          "seconds": 0.0017,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 5,
+      "theta": 0.9,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 43.5,
+      "need": 29.0,
+      "spec_feasible": false,
+      "n_eligible": 21,
+      "methods": {
+        "A_prime": {
+          "coverage": 24,
+          "gap": 0.0,
+          "n_selected": 5,
+          "cost": 29.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 24,
+          "gap": 0.0,
+          "n_selected": 5,
+          "cost": 29.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0002,
+          "weak_ok": false,
+          "empty_cap_groups": 2
+        },
+        "LP_seed": {
+          "coverage": 23,
+          "gap": 0.0,
+          "n_selected": 5,
+          "cost": 29.0,
+          "seconds": 0.002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.0,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 45.0,
+      "need": 45.0,
+      "spec_feasible": true,
+      "n_eligible": 73,
+      "methods": {
+        "A_prime": {
+          "coverage": 41,
+          "gap": 0.1053,
+          "n_selected": 10,
+          "cost": 43.0,
+          "seconds": 0.0003,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "GQC": {
+          "coverage": 41,
+          "gap": 0.1053,
+          "n_selected": 10,
+          "cost": 43.0,
+          "seconds": 0.0019,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "QG": {
+          "coverage": 41,
+          "gap": 0.1053,
+          "n_selected": 10,
+          "cost": 43.0,
+          "seconds": 0.0043,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 36,
+          "gap": 0.0643,
+          "n_selected": 9,
+          "cost": 45.0,
+          "seconds": 0.003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.0,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 45.0,
+      "need": 45.0,
+      "spec_feasible": true,
+      "n_eligible": 73,
+      "methods": {
+        "A_prime": {
+          "coverage": 41,
+          "gap": 0.1053,
+          "n_selected": 10,
+          "cost": 43.0,
+          "seconds": 0.0003,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "GQC": {
+          "coverage": 41,
+          "gap": 0.1053,
+          "n_selected": 10,
+          "cost": 43.0,
+          "seconds": 0.0018,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "QG": {
+          "coverage": 41,
+          "gap": 0.1053,
+          "n_selected": 10,
+          "cost": 43.0,
+          "seconds": 0.0058,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 36,
+          "gap": 0.0643,
+          "n_selected": 9,
+          "cost": 45.0,
+          "seconds": 0.0023,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.0,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 45.0,
+      "need": 45.0,
+      "spec_feasible": true,
+      "n_eligible": 73,
+      "methods": {
+        "A_prime": {
+          "coverage": 41,
+          "gap": 0.1053,
+          "n_selected": 10,
+          "cost": 43.0,
+          "seconds": 0.0003,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "GQC": {
+          "coverage": 39,
+          "gap": 0.067,
+          "n_selected": 11,
+          "cost": 45.0,
+          "seconds": 0.0023,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "QG": {
+          "coverage": 39,
+          "gap": 0.067,
+          "n_selected": 11,
+          "cost": 45.0,
+          "seconds": 0.0102,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 36,
+          "gap": 0.0643,
+          "n_selected": 9,
+          "cost": 45.0,
+          "seconds": 0.0021,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.0,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 67.5,
+      "need": 45.0,
+      "spec_feasible": true,
+      "n_eligible": 73,
+      "methods": {
+        "A_prime": {
+          "coverage": 51,
+          "gap": 0.0386,
+          "n_selected": 15,
+          "cost": 67.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 47,
+          "gap": 0.1053,
+          "n_selected": 12,
+          "cost": 53.0,
+          "seconds": 0.0016,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "QG": {
+          "coverage": 47,
+          "gap": 0.1053,
+          "n_selected": 12,
+          "cost": 53.0,
+          "seconds": 0.0048,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 43,
+          "gap": 0.0283,
+          "n_selected": 13,
+          "cost": 67.0,
+          "seconds": 0.0021,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.0,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 67.5,
+      "need": 45.0,
+      "spec_feasible": true,
+      "n_eligible": 73,
+      "methods": {
+        "A_prime": {
+          "coverage": 51,
+          "gap": 0.0386,
+          "n_selected": 15,
+          "cost": 67.0,
+          "seconds": 0.0006,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 47,
+          "gap": 0.1053,
+          "n_selected": 12,
+          "cost": 53.0,
+          "seconds": 0.0019,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "QG": {
+          "coverage": 47,
+          "gap": 0.1053,
+          "n_selected": 12,
+          "cost": 53.0,
+          "seconds": 0.0082,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 43,
+          "gap": 0.0283,
+          "n_selected": 13,
+          "cost": 67.0,
+          "seconds": 0.0037,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.0,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 67.5,
+      "need": 45.0,
+      "spec_feasible": true,
+      "n_eligible": 73,
+      "methods": {
+        "A_prime": {
+          "coverage": 51,
+          "gap": 0.0386,
+          "n_selected": 15,
+          "cost": 67.0,
+          "seconds": 0.0004,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 46,
+          "gap": 0.0307,
+          "n_selected": 12,
+          "cost": 51.0,
+          "seconds": 0.0029,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 46,
+          "gap": 0.0307,
+          "n_selected": 12,
+          "cost": 51.0,
+          "seconds": 0.0117,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 43,
+          "gap": 0.0283,
+          "n_selected": 13,
+          "cost": 67.0,
+          "seconds": 0.0025,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.45,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 57.0,
+      "need": 57.0,
+      "spec_feasible": true,
+      "n_eligible": 46,
+      "methods": {
+        "A_prime": {
+          "coverage": 42,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 54.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 42,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0009,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 42,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0027,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 38,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 54.0,
+          "seconds": 0.0024,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.45,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 57.0,
+      "need": 57.0,
+      "spec_feasible": true,
+      "n_eligible": 46,
+      "methods": {
+        "A_prime": {
+          "coverage": 42,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 54.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 42,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 42,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0024,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 38,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 54.0,
+          "seconds": 0.0042,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.45,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 57.0,
+      "need": 57.0,
+      "spec_feasible": true,
+      "n_eligible": 46,
+      "methods": {
+        "A_prime": {
+          "coverage": 42,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 54.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 42,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0014,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 42,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0037,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 38,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 54.0,
+          "seconds": 0.0023,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.45,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 85.5,
+      "need": 57.0,
+      "spec_feasible": true,
+      "n_eligible": 46,
+      "methods": {
+        "A_prime": {
+          "coverage": 42,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 54.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 42,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0009,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 42,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0023,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 38,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 54.0,
+          "seconds": 0.0024,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.45,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 85.5,
+      "need": 57.0,
+      "spec_feasible": true,
+      "n_eligible": 46,
+      "methods": {
+        "A_prime": {
+          "coverage": 42,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 54.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 42,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 42,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0029,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 38,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 54.0,
+          "seconds": 0.0021,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.45,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 85.5,
+      "need": 57.0,
+      "spec_feasible": true,
+      "n_eligible": 46,
+      "methods": {
+        "A_prime": {
+          "coverage": 42,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 54.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 42,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0014,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 42,
+          "gap": 0.0,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0096,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 38,
+          "gap": 0.0758,
+          "n_selected": 11,
+          "cost": 54.0,
+          "seconds": 0.0051,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.9,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 6.0,
+      "need": 6.0,
+      "spec_feasible": false,
+      "n_eligible": 1,
+      "methods": {
+        "A_prime": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 6.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 6.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 6.0,
+          "seconds": 0.0035,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.9,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 6.0,
+      "need": 6.0,
+      "spec_feasible": false,
+      "n_eligible": 1,
+      "methods": {
+        "A_prime": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 6.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 6.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 6.0,
+          "seconds": 0.003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.9,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 6.0,
+      "need": 6.0,
+      "spec_feasible": false,
+      "n_eligible": 1,
+      "methods": {
+        "A_prime": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 6.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 6.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 6.0,
+          "seconds": 0.0034,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.9,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 9.0,
+      "need": 6.0,
+      "spec_feasible": false,
+      "n_eligible": 1,
+      "methods": {
+        "A_prime": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 6.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 6.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 6.0,
+          "seconds": 0.0021,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.9,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 9.0,
+      "need": 6.0,
+      "spec_feasible": false,
+      "n_eligible": 1,
+      "methods": {
+        "A_prime": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 6.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 6.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 6.0,
+          "seconds": 0.0029,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 6,
+      "theta": 0.9,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 9.0,
+      "need": 6.0,
+      "spec_feasible": false,
+      "n_eligible": 1,
+      "methods": {
+        "A_prime": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 6.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 6.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 6.0,
+          "seconds": 0.003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.0,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 44.0,
+      "need": 44.0,
+      "spec_feasible": true,
+      "n_eligible": 77,
+      "methods": {
+        "A_prime": {
+          "coverage": 41,
+          "gap": 0.0474,
+          "n_selected": 10,
+          "cost": 44.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 41,
+          "gap": 0.0474,
+          "n_selected": 10,
+          "cost": 44.0,
+          "seconds": 0.0022,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 41,
+          "gap": 0.0474,
+          "n_selected": 10,
+          "cost": 44.0,
+          "seconds": 0.0067,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 35,
+          "gap": 0.0702,
+          "n_selected": 9,
+          "cost": 43.0,
+          "seconds": 0.0021,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.0,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 44.0,
+      "need": 44.0,
+      "spec_feasible": true,
+      "n_eligible": 77,
+      "methods": {
+        "A_prime": {
+          "coverage": 41,
+          "gap": 0.0474,
+          "n_selected": 10,
+          "cost": 44.0,
+          "seconds": 0.0004,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 41,
+          "gap": 0.0474,
+          "n_selected": 10,
+          "cost": 44.0,
+          "seconds": 0.0027,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 41,
+          "gap": 0.0474,
+          "n_selected": 10,
+          "cost": 44.0,
+          "seconds": 0.0099,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 35,
+          "gap": 0.0702,
+          "n_selected": 9,
+          "cost": 43.0,
+          "seconds": 0.0024,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.0,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 44.0,
+      "need": 44.0,
+      "spec_feasible": true,
+      "n_eligible": 77,
+      "methods": {
+        "A_prime": {
+          "coverage": 41,
+          "gap": 0.0474,
+          "n_selected": 10,
+          "cost": 44.0,
+          "seconds": 0.0003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 38,
+          "gap": 0.0632,
+          "n_selected": 10,
+          "cost": 44.0,
+          "seconds": 0.0027,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "QG": {
+          "coverage": 38,
+          "gap": 0.0632,
+          "n_selected": 10,
+          "cost": 44.0,
+          "seconds": 0.0098,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 35,
+          "gap": 0.0702,
+          "n_selected": 9,
+          "cost": 43.0,
+          "seconds": 0.0024,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.0,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 66.0,
+      "need": 44.0,
+      "spec_feasible": true,
+      "n_eligible": 77,
+      "methods": {
+        "A_prime": {
+          "coverage": 50,
+          "gap": 0.0567,
+          "n_selected": 13,
+          "cost": 62.0,
+          "seconds": 0.0004,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 48,
+          "gap": 0.0439,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0027,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 48,
+          "gap": 0.0439,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0071,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 47,
+          "gap": 0.1336,
+          "n_selected": 13,
+          "cost": 65.0,
+          "seconds": 0.0022,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.0,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 66.0,
+      "need": 44.0,
+      "spec_feasible": true,
+      "n_eligible": 77,
+      "methods": {
+        "A_prime": {
+          "coverage": 50,
+          "gap": 0.0567,
+          "n_selected": 13,
+          "cost": 62.0,
+          "seconds": 0.0006,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 48,
+          "gap": 0.0439,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0022,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 48,
+          "gap": 0.0439,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0083,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 47,
+          "gap": 0.1336,
+          "n_selected": 13,
+          "cost": 65.0,
+          "seconds": 0.0025,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.0,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 66.0,
+      "need": 44.0,
+      "spec_feasible": true,
+      "n_eligible": 77,
+      "methods": {
+        "A_prime": {
+          "coverage": 50,
+          "gap": 0.0567,
+          "n_selected": 13,
+          "cost": 62.0,
+          "seconds": 0.0004,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 48,
+          "gap": 0.0439,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0027,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 48,
+          "gap": 0.0439,
+          "n_selected": 12,
+          "cost": 57.0,
+          "seconds": 0.0112,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 47,
+          "gap": 0.1336,
+          "n_selected": 13,
+          "cost": 65.0,
+          "seconds": 0.0024,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.45,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 44.0,
+      "need": 44.0,
+      "spec_feasible": true,
+      "n_eligible": 39,
+      "methods": {
+        "A_prime": {
+          "coverage": 36,
+          "gap": 0.0769,
+          "n_selected": 9,
+          "cost": 40.0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "GQC": {
+          "coverage": 36,
+          "gap": 0.0923,
+          "n_selected": 10,
+          "cost": 43.0,
+          "seconds": 0.0008,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "QG": {
+          "coverage": 36,
+          "gap": 0.0923,
+          "n_selected": 10,
+          "cost": 43.0,
+          "seconds": 0.0014,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 36,
+          "gap": 0.1966,
+          "n_selected": 9,
+          "cost": 44.0,
+          "seconds": 0.0021,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.45,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 44.0,
+      "need": 44.0,
+      "spec_feasible": true,
+      "n_eligible": 39,
+      "methods": {
+        "A_prime": {
+          "coverage": 36,
+          "gap": 0.0769,
+          "n_selected": 9,
+          "cost": 40.0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "GQC": {
+          "coverage": 36,
+          "gap": 0.0923,
+          "n_selected": 10,
+          "cost": 43.0,
+          "seconds": 0.0009,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "QG": {
+          "coverage": 36,
+          "gap": 0.0923,
+          "n_selected": 10,
+          "cost": 43.0,
+          "seconds": 0.0018,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 36,
+          "gap": 0.1966,
+          "n_selected": 9,
+          "cost": 44.0,
+          "seconds": 0.0021,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.45,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 44.0,
+      "need": 44.0,
+      "spec_feasible": true,
+      "n_eligible": 39,
+      "methods": {
+        "A_prime": {
+          "coverage": 36,
+          "gap": 0.0769,
+          "n_selected": 9,
+          "cost": 40.0,
+          "seconds": 0.0002,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "GQC": {
+          "coverage": 35,
+          "gap": 0.0846,
+          "n_selected": 10,
+          "cost": 44.0,
+          "seconds": 0.001,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "QG": {
+          "coverage": 35,
+          "gap": 0.0846,
+          "n_selected": 10,
+          "cost": 44.0,
+          "seconds": 0.0023,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 36,
+          "gap": 0.1966,
+          "n_selected": 9,
+          "cost": 44.0,
+          "seconds": 0.0023,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.45,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 66.0,
+      "need": 44.0,
+      "spec_feasible": true,
+      "n_eligible": 39,
+      "methods": {
+        "A_prime": {
+          "coverage": 41,
+          "gap": 0.0577,
+          "n_selected": 12,
+          "cost": 55.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 41,
+          "gap": 0.0577,
+          "n_selected": 12,
+          "cost": 55.0,
+          "seconds": 0.0007,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 41,
+          "gap": 0.0577,
+          "n_selected": 12,
+          "cost": 55.0,
+          "seconds": 0.0014,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 41,
+          "gap": 0.0,
+          "n_selected": 13,
+          "cost": 58.0,
+          "seconds": 0.0026,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.45,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 66.0,
+      "need": 44.0,
+      "spec_feasible": true,
+      "n_eligible": 39,
+      "methods": {
+        "A_prime": {
+          "coverage": 41,
+          "gap": 0.0577,
+          "n_selected": 12,
+          "cost": 55.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 41,
+          "gap": 0.0577,
+          "n_selected": 12,
+          "cost": 55.0,
+          "seconds": 0.0009,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 41,
+          "gap": 0.0577,
+          "n_selected": 12,
+          "cost": 55.0,
+          "seconds": 0.0023,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 41,
+          "gap": 0.0,
+          "n_selected": 13,
+          "cost": 58.0,
+          "seconds": 0.0019,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.45,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 66.0,
+      "need": 44.0,
+      "spec_feasible": true,
+      "n_eligible": 39,
+      "methods": {
+        "A_prime": {
+          "coverage": 41,
+          "gap": 0.0577,
+          "n_selected": 12,
+          "cost": 55.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 41,
+          "gap": 0.0577,
+          "n_selected": 12,
+          "cost": 55.0,
+          "seconds": 0.001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 41,
+          "gap": 0.0577,
+          "n_selected": 12,
+          "cost": 55.0,
+          "seconds": 0.003,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "LP_seed": {
+          "coverage": 41,
+          "gap": 0.0,
+          "n_selected": 13,
+          "cost": 58.0,
+          "seconds": 0.002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.9,
+      "kappa": 0.5,
+      "tier": 1.0,
+      "budget": 5.0,
+      "need": 5.0,
+      "spec_feasible": false,
+      "n_eligible": 3,
+      "methods": {
+        "A_prime": {
+          "coverage": 5,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 5.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 5,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 5.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 5.0,
+          "seconds": 0.0015,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.9,
+      "kappa": 0.75,
+      "tier": 1.0,
+      "budget": 5.0,
+      "need": 5.0,
+      "spec_feasible": false,
+      "n_eligible": 3,
+      "methods": {
+        "A_prime": {
+          "coverage": 5,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 5.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 5,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 5.0,
+          "seconds": 0.0002,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0004,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 5.0,
+          "seconds": 0.0017,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.9,
+      "kappa": 1.0,
+      "tier": 1.0,
+      "budget": 5.0,
+      "need": 5.0,
+      "spec_feasible": false,
+      "n_eligible": 3,
+      "methods": {
+        "A_prime": {
+          "coverage": 5,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 5.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 5,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 5.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 5.0,
+          "seconds": 0.0015,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.9,
+      "kappa": 0.5,
+      "tier": 1.5,
+      "budget": 7.5,
+      "need": 5.0,
+      "spec_feasible": false,
+      "n_eligible": 3,
+      "methods": {
+        "A_prime": {
+          "coverage": 5,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 5.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 5,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 5.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 5.0,
+          "seconds": 0.0014,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.9,
+      "kappa": 0.75,
+      "tier": 1.5,
+      "budget": 7.5,
+      "need": 5.0,
+      "spec_feasible": false,
+      "n_eligible": 3,
+      "methods": {
+        "A_prime": {
+          "coverage": 5,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 5.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 5,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 5.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 5.0,
+          "seconds": 0.0023,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    },
+    {
+      "instance": 7,
+      "theta": 0.9,
+      "kappa": 1.0,
+      "tier": 1.5,
+      "budget": 7.5,
+      "need": 5.0,
+      "spec_feasible": false,
+      "n_eligible": 3,
+      "methods": {
+        "A_prime": {
+          "coverage": 5,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 5.0,
+          "seconds": 0.0,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "GQC": {
+          "coverage": 5,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 5.0,
+          "seconds": 0.0001,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        },
+        "QG": {
+          "coverage": 0,
+          "gap": 0.0,
+          "n_selected": 0,
+          "cost": 0,
+          "seconds": 0.0001,
+          "weak_ok": false,
+          "empty_cap_groups": 1
+        },
+        "LP_seed": {
+          "coverage": 4,
+          "gap": 0.0,
+          "n_selected": 1,
+          "cost": 5.0,
+          "seconds": 0.0014,
+          "weak_ok": true,
+          "empty_cap_groups": 0
+        }
+      }
+    }
+  ],
+  "summary": [
+    {
+      "theta": 0.0,
+      "kappa": 0.5,
+      "n": 16,
+      "feasible_rate": 1.0,
+      "coverage_A_prime": 43.0625,
+      "gap_A_prime": 0.0956,
+      "weak_ok_A_prime": 0.8125,
+      "empty_A_prime": 0.1875,
+      "coverage_GQC": 41.3125,
+      "gap_GQC": 0.1117,
+      "weak_ok_GQC": 0.75,
+      "empty_GQC": 0.25,
+      "coverage_QG": 41.3125,
+      "gap_QG": 0.1117,
+      "weak_ok_QG": 0.75,
+      "empty_QG": 0.25,
+      "coverage_LP_seed": 37.5625,
+      "gap_LP_seed": 0.1186,
+      "weak_ok_LP_seed": 1.0,
+      "empty_LP_seed": 0.0
+    },
+    {
+      "theta": 0.0,
+      "kappa": 0.75,
+      "n": 16,
+      "feasible_rate": 1.0,
+      "coverage_A_prime": 43.0625,
+      "gap_A_prime": 0.0956,
+      "weak_ok_A_prime": 0.8125,
+      "empty_A_prime": 0.1875,
+      "coverage_GQC": 41.25,
+      "gap_GQC": 0.0975,
+      "weak_ok_GQC": 0.75,
+      "empty_GQC": 0.25,
+      "coverage_QG": 41.25,
+      "gap_QG": 0.0975,
+      "weak_ok_QG": 0.75,
+      "empty_QG": 0.25,
+      "coverage_LP_seed": 37.5625,
+      "gap_LP_seed": 0.1186,
+      "weak_ok_LP_seed": 1.0,
+      "empty_LP_seed": 0.0
+    },
+    {
+      "theta": 0.0,
+      "kappa": 1.0,
+      "n": 16,
+      "feasible_rate": 1.0,
+      "coverage_A_prime": 43.0625,
+      "gap_A_prime": 0.0956,
+      "weak_ok_A_prime": 0.8125,
+      "empty_A_prime": 0.1875,
+      "coverage_GQC": 39.6875,
+      "gap_GQC": 0.0585,
+      "weak_ok_GQC": 0.6875,
+      "empty_GQC": 0.3125,
+      "coverage_QG": 39.6875,
+      "gap_QG": 0.0585,
+      "weak_ok_QG": 0.6875,
+      "empty_QG": 0.3125,
+      "coverage_LP_seed": 37.5625,
+      "gap_LP_seed": 0.1186,
+      "weak_ok_LP_seed": 1.0,
+      "empty_LP_seed": 0.0
+    },
+    {
+      "theta": 0.45,
+      "kappa": 0.5,
+      "n": 16,
+      "feasible_rate": 1.0,
+      "coverage_A_prime": 39.1875,
+      "gap_A_prime": 0.103,
+      "weak_ok_A_prime": 0.875,
+      "empty_A_prime": 0.125,
+      "coverage_GQC": 39.0625,
+      "gap_GQC": 0.0732,
+      "weak_ok_GQC": 0.9375,
+      "empty_GQC": 0.0625,
+      "coverage_QG": 39.0625,
+      "gap_QG": 0.0732,
+      "weak_ok_QG": 0.9375,
+      "empty_QG": 0.0625,
+      "coverage_LP_seed": 36.1875,
+      "gap_LP_seed": 0.1241,
+      "weak_ok_LP_seed": 1.0,
+      "empty_LP_seed": 0.0
+    },
+    {
+      "theta": 0.45,
+      "kappa": 0.75,
+      "n": 16,
+      "feasible_rate": 1.0,
+      "coverage_A_prime": 39.1875,
+      "gap_A_prime": 0.103,
+      "weak_ok_A_prime": 0.875,
+      "empty_A_prime": 0.125,
+      "coverage_GQC": 38.9375,
+      "gap_GQC": 0.0628,
+      "weak_ok_GQC": 0.9375,
+      "empty_GQC": 0.0625,
+      "coverage_QG": 38.9375,
+      "gap_QG": 0.0628,
+      "weak_ok_QG": 0.9375,
+      "empty_QG": 0.0625,
+      "coverage_LP_seed": 36.1875,
+      "gap_LP_seed": 0.1241,
+      "weak_ok_LP_seed": 1.0,
+      "empty_LP_seed": 0.0
+    },
+    {
+      "theta": 0.45,
+      "kappa": 1.0,
+      "n": 16,
+      "feasible_rate": 1.0,
+      "coverage_A_prime": 39.1875,
+      "gap_A_prime": 0.103,
+      "weak_ok_A_prime": 0.875,
+      "empty_A_prime": 0.125,
+      "coverage_GQC": 37.25,
+      "gap_GQC": 0.0435,
+      "weak_ok_GQC": 0.8125,
+      "empty_GQC": 0.1875,
+      "coverage_QG": 37.25,
+      "gap_QG": 0.0435,
+      "weak_ok_QG": 0.8125,
+      "empty_QG": 0.1875,
+      "coverage_LP_seed": 36.1875,
+      "gap_LP_seed": 0.1241,
+      "weak_ok_LP_seed": 1.0,
+      "empty_LP_seed": 0.0
+    },
+    {
+      "theta": 0.9,
+      "kappa": 0.5,
+      "n": 16,
+      "feasible_rate": 0.25,
+      "coverage_A_prime": 13.625,
+      "gap_A_prime": 0.0,
+      "weak_ok_A_prime": 1.0,
+      "empty_A_prime": 0.0,
+      "coverage_GQC": 13.625,
+      "gap_GQC": 0.0,
+      "weak_ok_GQC": 1.0,
+      "empty_GQC": 0.0,
+      "coverage_QG": 6.25,
+      "gap_QG": 0.0,
+      "weak_ok_QG": 0.25,
+      "empty_QG": 1.125,
+      "coverage_LP_seed": 13.25,
+      "gap_LP_seed": 0.0,
+      "weak_ok_LP_seed": 1.0,
+      "empty_LP_seed": 0.0
+    },
+    {
+      "theta": 0.9,
+      "kappa": 0.75,
+      "n": 16,
+      "feasible_rate": 0.0,
+      "coverage_A_prime": 13.625,
+      "gap_A_prime": 0.0,
+      "weak_ok_A_prime": 1.0,
+      "empty_A_prime": 0.0,
+      "coverage_GQC": 13.625,
+      "gap_GQC": 0.0,
+      "weak_ok_GQC": 1.0,
+      "empty_GQC": 0.0,
+      "coverage_QG": 0.0,
+      "gap_QG": 0.0,
+      "weak_ok_QG": 0.0,
+      "empty_QG": 1.625,
+      "coverage_LP_seed": 13.25,
+      "gap_LP_seed": 0.0,
+      "weak_ok_LP_seed": 1.0,
+      "empty_LP_seed": 0.0
+    },
+    {
+      "theta": 0.9,
+      "kappa": 1.0,
+      "n": 16,
+      "feasible_rate": 0.0,
+      "coverage_A_prime": 13.625,
+      "gap_A_prime": 0.0,
+      "weak_ok_A_prime": 1.0,
+      "empty_A_prime": 0.0,
+      "coverage_GQC": 13.625,
+      "gap_GQC": 0.0,
+      "weak_ok_GQC": 1.0,
+      "empty_GQC": 0.0,
+      "coverage_QG": 0.0,
+      "gap_QG": 0.0,
+      "weak_ok_QG": 0.0,
+      "empty_QG": 1.625,
+      "coverage_LP_seed": 13.25,
+      "gap_LP_seed": 0.0,
+      "weak_ok_LP_seed": 1.0,
+      "empty_LP_seed": 0.0
+    }
+  ]
+}

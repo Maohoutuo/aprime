@@ -189,6 +189,37 @@ $\theta$ & $\kappa$ & 配额可行率 & 覆盖 \Aprime{} & 覆盖 GQC & 覆盖 Q
 \end{tabular}
 \end{center}
 
+\paragraph{LP 舍入种子在 Pareto 主图上的位置。} \texttt{results/pareto\_lp\_seed\_tdrive.{json,md,png}}
+在同一实例 / θ / 预算上加入 \textbf{LP\_seed}：按重叠分组（capability tier $\times$ 空间半区，
+每人 2 组）跑 LP 舍入 $\min(\Gamma,2\Delta)$，保证每个重叠组至少 1 人，再用剩余预算做贪心填充。
+$\theta\in\{0,0.45,0.9\}$，$\kappa\in\{0.5,0.75,1.0\}$，各 8 实例：
+
+\begin{center}
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+$\theta$ & $\kappa$ & 覆盖 A′ & 覆盖 GQC & 覆盖 QG & 覆盖 LP & 偏差 LP & 弱下界 LP \\
+\midrule
+0.00 & 0.50 & 43.1 & 41.3 & 41.3 & 37.6 & 0.119 & 1.00 \\
+0.00 & 1.00 & 43.1 & 39.9 & 39.9 & 37.6 & 0.119 & 1.00 \\
+0.45 & 0.50 & 39.2 & 39.1 & 39.1 & 36.2 & 0.124 & 1.00 \\
+0.45 & 1.00 & 39.2 & 37.3 & 37.3 & 36.2 & 0.124 & 1.00 \\
+0.90 & 0.50 & 14.1 & 14.1 & 6.3 & 13.3 & 0.000 & 1.00 \\
+0.90 & 1.00 & 14.1 & 14.1 & 0.0 & 13.3 & 0.000 & 1.00 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+两个要点。(i) 在低 $\theta$（预算充裕），LP\_seed 覆盖略低于 A′/GQC（弱下界约束限制了选择），
+但弱下界满足率 100%、空组 0；偏差 0.119–0.124 介于 A′ 和 GQC/QG 之间，符合弱下界口径的预期。
+(ii) 在高 $\theta=0.9$（预算紧张），QG 硬配额完全不可行（coverage 0），而 LP\_seed 仍保持弱下界 100\%
+且 coverage 13.3（接近 A′/GQC 的 14.1）。这说明**弱下界（LP）比硬配额（QG）更能容忍预算紧张**，
+但两者的下界含义不同，不能直接横向宣称谁更优。
+
+\textbf{口径提醒}：LP\_seed 的弱下界是重叠组每组 $\ge1$ 人，比 GQC/QG 的 $\kappa\cdot$人数份额宽松；
+偏差统一按 capability **划分**计算。弱下界满足率只看重叠组是否都有人，与 GQC/QG 的硬下界兑现率
+不是同一口径，只能看方向。
+
 三条主张：
 \begin{enumerate}
   \item QG 在\textbf{配额本身可行}的实例上零 floor 违约（172/240 个可行格子全部兑现，硬下界无一条被破坏），与 GQC 的软配额形成对比。\emph{注意区分口径}：配额不可行的格子里，QG 先报告“原规格不可行”，再做最小削减后求解——表中“原规格兑现率”一列正是为此而设，它等于配额可行率，说明 QG 从不把削减后的宽松下界冒充原承诺。
@@ -490,7 +521,7 @@ $\theta$ & 倍率 & 平均预算 & $\kappa=1$ 可行率 & $\kappa_{\mathrm{eff}}
 \texttt{results/k\_grid\_sweep.\{json,md\}}：$k\in\{6,12,24\}$ $\times$ 网格 small/medium/large $\times$ 3 $\theta$，每格 6 实例（关闭局部搜索以保证大网格可重复）。
 
 \begin{center}
-\begin{tabular}{lrrrrrr}
+\begin{tabular}{lrrrrrrr}
 \toprule
 网格 & $k$ & 平均合法人 & \Aprime{} 覆盖 & \Aprime{}/exact & 总耗时(s) & 诊断耗时(s) \\
 \midrule
