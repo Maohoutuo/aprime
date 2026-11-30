@@ -226,7 +226,7 @@ LLM 相关需要 `.env` 里的 `SILICONFLOW_API_KEY`；模板见 `agentsense/.en
 |---|---|---|---|
 | 1 | **帕雷托最小松弛证书** | `results/pareto_relaxation.{json,md}` + 命题 | **已完成（archive-v2）** |
 | 2 | **多资源预算下的 $\kappa_{\mathrm{eff}}$** | `results/multi_resource_kappa.{json,md}` + `results/multi_resource_kappa_scale.{json,md}` | **已完成（archive-v3 + 规模/资源维度扩展 archive-v18）** |
-| 3 | **动态增量诊断** | `results/incremental_diagnosis.{json,md}` | **已完成（archive-v4）** |
+| 3 | **动态增量诊断** | `results/incremental_diagnosis.{json,md}` + `results/incremental_diagnosis_scale.{json,md}` | **已完成（archive-v4 + 规模/序列扩展 archive-v19）** |
 | 4 | 重叠结构近似算法 | `results/overlap_approx.{json,md}` + 对数保证 + 有界重叠 HΔ 常数界 | **已完成（archive-v8）** |
 
 ### 方向 A 的边界与更难尝试（archive-v16）
@@ -266,6 +266,14 @@ LLM 相关需要 `.env` 里的 `SILICONFLOW_API_KEY`；模板见 `agentsense/.en
 * **趋势对规模不敏感**：W=24 与 W=48 两档折损曲线形状一致，结论对参与者数量不敏感。
 * **多资源 κ_eff 在资源数较多时趋于饱和**（W=24: R=8/12/16 的 κ_multi 基本不变），说明瓶颈不再是资源数本身，而是联合约束下的结构性不可行。
 * 该结论与 P107 单预算误判 11.1% 互为印证：多资源耦合瓶颈是折预算高估可行性的核心原因。
+
+**方向 C：动态增量诊断规模与序列长度扩展（archive-v19）**
+
+`results/incremental_diagnosis_scale.{json,md}`：起始规模 n0=60/120，序列长度 m_add=40/80（每步加入 1 人），θ=0.3/0.6，2 seeds，共 16 组。对比全量重算 vs 增量维护的可行性判定与 κ_eff 二分耗时及判定一致性。
+
+* **判定严格一致**：全部 16 组可行性一致率 / κ_eff 一致率 = 100%，增量口径与全量 closed_form_feasible 判定结果完全等价。
+* **加速比随规模提升**：可行性判定加速比 n0=60 时 34-41×，n0=120 时 47-59×；κ_eff 二分加速比 n0=60 时 36-88×，n0=120 时 37-90×。
+* **增量耗时对规模不敏感**：全量可行性耗时随规模增大（约 0.00027s → 0.00052s），增量耗时几乎恒定（~0.00001s），说明增量口径在更大规模下优势更明显，适合动态流式场景。
 
 ### 方向 B：对数界 (1+ln Q) 紧性（archive-v16）
 
