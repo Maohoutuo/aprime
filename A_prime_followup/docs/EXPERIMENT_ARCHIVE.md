@@ -80,6 +80,7 @@ git checkout -b exp/theory-v2 archive-v1
 | **重叠近似（合成）** | `run_overlap_approx.py` | `A/results/overlap_approx.{json,md}` | **1250 实例，n=10–20，g=3–6** | **正面但非常数**：贪心对可行实例失败 0 次；经验比均值 1.043、最大 1.667（相对 MILP 精确 OPT）；对数保证 `1+ln Q`，不是常数；max-group 下界最差 5.0，偏松 |
 | **重叠固定预算边界（合成）** | `run_overlap_budget_boundary.py` | `A/results/overlap_budget_boundary.{json,md}` | **3 组配置，合计 950 实例** | **关键边界**：预算设为 exact OPT 时贪心假阴性率 17.7%/36.0%/43.5%；对数界违反 0；贪心不是预算内可行性完备判定器 |
 | **端到端固定预算：贪心 vs LP 舍入** | `run_overlap_endtoend.py` | `A/results/overlap_endtoend.{json,md}` | **合成 300 例（n=14, Q=5, p=0.5）+ T-Drive 15 例** | **合成**：贪心假阴性率 25.67%、LP 舍入 9.33%；成本/OPT 均值贪心 1.07 vs LP 舍入 1.08。**预算紧时 LP 舍入假阴性显著更低，但未归零，仍不能替代 MILP**。真实 T-Drive 例四法均达 OPT，无区分度 |
+| **公平—覆盖—可行取舍（重叠分组）** | `run_fairness_lp_rounding.py` | `A/results/fairness_lp_rounding.{json,md}` | **T-Drive 60 人，θ=0.3/0.6，各 8 实例** | **LP 舍入 + 贪心填充**：覆盖 25.1（纯贪心 28.6）、弱下界满足率 100%、空组 0、gqc_gap 0.124（纯贪心 0.182）；纯 LP 弱覆盖覆盖仅 8.1，硬配额空组 0.75。结论：LP 做种子再贪心填充，可在不牺牲覆盖的前提下提升公平性 |
 | **重叠近似（真实轨迹）** | `run_overlap_real.py` | `A/results/overlap_real.{json,md}` | **T-Drive 10 格（θ=0.3/0.6，各 5）** | 假阴性率 0.0；greedy/OPT 均值 1.0；真实轨迹但偏好合成，capability×空间半区重叠标签 |
 | **对数界紧性搜索** | `run_overlap_tightness_search.py` | `A/results/overlap_tightness_search.{json,md}` | **6 个 Q，各 1000 搜索实例** | **未找到紧例**：ratio 1.50–1.67，未随 Q 增长；不构成更强上界或紧性结论 |
 | **有界重叠 HΔ 常数近似** | `run_overlap_bounded_delta.py` | `A/results/overlap_bounded_delta_{singleton,nosingleton}.md` | **Δ=1–8，各 200 实例，Q=12** | **受限常数界**：每位参与者≤Δ 个群体、每组下界 1 时贪心不超 HΔ·OPT，HΔ 违反 0；LP 阈值 τ=1/Δ 实际出现漏覆盖（Δ=3 时 1/200），不保证可行性恢复 |
@@ -227,7 +228,7 @@ LLM 相关需要 `.env` 里的 `SILICONFLOW_API_KEY`；模板见 `agentsense/.en
 | 3 | **动态增量诊断** | `results/incremental_diagnosis.{json,md}` | **已完成（archive-v4）** |
 | 4 | 重叠结构近似算法 | `results/overlap_approx.{json,md}` + 对数保证 + 有界重叠 HΔ 常数界 | **已完成（archive-v8）** |
 
-### 方向 A 的边界与更难尝试（archive-v12）
+### 方向 A 的边界与更难尝试（archive-v14）
 
 `results/overlap_approx.{json,md}` 中的基础结论仍有效：`f(S)=Σ_g min(L_g,|S∩g|)` 单调子模，标准贪心给出 `(1+ln Q)·OPT` 对数界；它不自动提供固定预算下的完备判定。
 

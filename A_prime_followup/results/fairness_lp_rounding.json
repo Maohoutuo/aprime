@@ -1,0 +1,1070 @@
+{
+  "provenance": {
+    "kind": "fairness vs coverage vs weak-feasibility under overlapping groups",
+    "participants": "real T-Drive trajectories, synthetic preference scores",
+    "restriction": "overlap = capability tier x spatial half (2 groups/person), weak lower bound L_g=1 per group, single budget",
+    "note": "Compares pure coverage greedy, LP rounding (min(Gamma,2Delta), covers every group), and hard person-share quota greedy under the same budget. gqc_gap/exclusion_gap use the capability partition."
+  },
+  "config": {
+    "thetas": [
+      0.3,
+      0.6
+    ],
+    "instances": 8,
+    "k": 12,
+    "target_k": 8,
+    "budget_mult": 1.2
+  },
+  "summary": {
+    "none": {
+      "coverage": 28.625,
+      "cost_ratio": 0.9512,
+      "gqc_gap": 0.1823,
+      "cfi_gap": 0.1556,
+      "exclusion_gap": -0.0447,
+      "jain_feasible": 0.1146,
+      "empty_cap_groups": 0.625,
+      "weak_ok_rate": 0.4375
+    },
+    "lp_best": {
+      "coverage": 8.125,
+      "cost_ratio": 0.3027,
+      "gqc_gap": 0.3414,
+      "cfi_gap": 0.3284,
+      "exclusion_gap": -0.1046,
+      "jain_feasible": 0.0542,
+      "empty_cap_groups": 0,
+      "weak_ok_rate": 1.0
+    },
+    "lp_best_fill": {
+      "coverage": 25.0625,
+      "cost_ratio": 0.9585,
+      "gqc_gap": 0.1236,
+      "cfi_gap": 0.1635,
+      "exclusion_gap": -0.0332,
+      "jain_feasible": 0.1064,
+      "empty_cap_groups": 0,
+      "weak_ok_rate": 1.0
+    },
+    "person_share_hard": {
+      "coverage": 28.0625,
+      "cost_ratio": 0.9416,
+      "gqc_gap": 0.1181,
+      "cfi_gap": 0.1696,
+      "exclusion_gap": 0.0012,
+      "jain_feasible": 0.1057,
+      "empty_cap_groups": 0.75,
+      "weak_ok_rate": 0.375
+    }
+  },
+  "rows": [
+    {
+      "theta": 0.3,
+      "instance": 0,
+      "budget": 21.6,
+      "weak_opt": 9.0,
+      "person_need": 18.0,
+      "n_groups_overlap": 4,
+      "greedy_cells": null,
+      "arms": {
+        "none": {
+          "n_selected": 4,
+          "cost": 19.0,
+          "cost_ratio": 0.8796,
+          "coverage": 19,
+          "weak_ok": false,
+          "empty_cap_groups": 1,
+          "gqc_gap": 0.15,
+          "cfi_gap": 0.2454,
+          "exclusion_gap": 0.0667,
+          "jain_feasible": 0.0658,
+          "over_budget": false
+        },
+        "person_share_hard": {
+          "n_selected": 3,
+          "cost": 19.0,
+          "cost_ratio": 0.8796,
+          "coverage": 19,
+          "weak_ok": false,
+          "empty_cap_groups": 2,
+          "gqc_gap": 0.2667,
+          "cfi_gap": 0.3151,
+          "exclusion_gap": 0.1,
+          "jain_feasible": 0.0478,
+          "over_budget": false
+        },
+        "lp_best": {
+          "n_selected": 3,
+          "cost": 9.0,
+          "cost_ratio": 0.4167,
+          "coverage": 8,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.4,
+          "cfi_gap": 0.3288,
+          "exclusion_gap": -0.1,
+          "jain_feasible": 0.05,
+          "over_budget": false
+        },
+        "lp_best_fill": {
+          "n_selected": 5,
+          "cost": 20.0,
+          "cost_ratio": 0.9259,
+          "coverage": 18,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.3333,
+          "cfi_gap": 0.1954,
+          "exclusion_gap": -0.1,
+          "jain_feasible": 0.0832,
+          "over_budget": false
+        }
+      }
+    },
+    {
+      "theta": 0.3,
+      "instance": 1,
+      "budget": 28.8,
+      "weak_opt": 9.0,
+      "person_need": 24.0,
+      "n_groups_overlap": 4,
+      "greedy_cells": null,
+      "arms": {
+        "none": {
+          "n_selected": 7,
+          "cost": 28.0,
+          "cost_ratio": 0.9722,
+          "coverage": 28,
+          "weak_ok": false,
+          "empty_cap_groups": 1,
+          "gqc_gap": 0.2044,
+          "cfi_gap": 0.1342,
+          "exclusion_gap": -0.0345,
+          "jain_feasible": 0.1164,
+          "over_budget": false
+        },
+        "person_share_hard": {
+          "n_selected": 6,
+          "cost": 26.0,
+          "cost_ratio": 0.9028,
+          "coverage": 26,
+          "weak_ok": false,
+          "empty_cap_groups": 1,
+          "gqc_gap": 0.092,
+          "cfi_gap": 0.158,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.1001,
+          "over_budget": false
+        },
+        "lp_best": {
+          "n_selected": 3,
+          "cost": 9.0,
+          "cost_ratio": 0.3125,
+          "coverage": 9,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.408,
+          "cfi_gap": 0.329,
+          "exclusion_gap": -0.1034,
+          "jain_feasible": 0.0517,
+          "over_budget": false
+        },
+        "lp_best_fill": {
+          "n_selected": 6,
+          "cost": 28.0,
+          "cost_ratio": 0.9722,
+          "coverage": 25,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.1322,
+          "cfi_gap": 0.1623,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.092,
+          "over_budget": false
+        }
+      }
+    },
+    {
+      "theta": 0.3,
+      "instance": 2,
+      "budget": 28.8,
+      "weak_opt": 9.0,
+      "person_need": 24.0,
+      "n_groups_overlap": 4,
+      "greedy_cells": null,
+      "arms": {
+        "none": {
+          "n_selected": 6,
+          "cost": 27.0,
+          "cost_ratio": 0.9375,
+          "coverage": 27,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.1207,
+          "cfi_gap": 0.162,
+          "exclusion_gap": -0.069,
+          "jain_feasible": 0.0992,
+          "over_budget": false
+        },
+        "person_share_hard": {
+          "n_selected": 6,
+          "cost": 27.0,
+          "cost_ratio": 0.9375,
+          "coverage": 25,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.0575,
+          "cfi_gap": 0.162,
+          "exclusion_gap": -0.1379,
+          "jain_feasible": 0.0998,
+          "over_budget": false
+        },
+        "lp_best": {
+          "n_selected": 3,
+          "cost": 9.0,
+          "cost_ratio": 0.3125,
+          "coverage": 9,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.2874,
+          "cfi_gap": 0.3287,
+          "exclusion_gap": -0.1034,
+          "jain_feasible": 0.0517,
+          "over_budget": false
+        },
+        "lp_best_fill": {
+          "n_selected": 6,
+          "cost": 28.0,
+          "cost_ratio": 0.9722,
+          "coverage": 22,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.1207,
+          "cfi_gap": 0.162,
+          "exclusion_gap": -0.069,
+          "jain_feasible": 0.1027,
+          "over_budget": false
+        }
+      }
+    },
+    {
+      "theta": 0.3,
+      "instance": 3,
+      "budget": 34.8,
+      "weak_opt": 9.0,
+      "person_need": 29.0,
+      "n_groups_overlap": 4,
+      "greedy_cells": null,
+      "arms": {
+        "none": {
+          "n_selected": 7,
+          "cost": 33.0,
+          "cost_ratio": 0.9483,
+          "coverage": 32,
+          "weak_ok": false,
+          "empty_cap_groups": 1,
+          "gqc_gap": 0.1333,
+          "cfi_gap": 0.1387,
+          "exclusion_gap": -0.1667,
+          "jain_feasible": 0.1154,
+          "over_budget": false
+        },
+        "person_share_hard": {
+          "n_selected": 7,
+          "cost": 33.0,
+          "cost_ratio": 0.9483,
+          "coverage": 32,
+          "weak_ok": false,
+          "empty_cap_groups": 1,
+          "gqc_gap": 0.0833,
+          "cfi_gap": 0.1346,
+          "exclusion_gap": -0.1667,
+          "jain_feasible": 0.1156,
+          "over_budget": false
+        },
+        "lp_best": {
+          "n_selected": 3,
+          "cost": 9.0,
+          "cost_ratio": 0.2586,
+          "coverage": 8,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.45,
+          "cfi_gap": 0.3292,
+          "exclusion_gap": -0.1,
+          "jain_feasible": 0.05,
+          "over_budget": false
+        },
+        "lp_best_fill": {
+          "n_selected": 6,
+          "cost": 33.0,
+          "cost_ratio": 0.9483,
+          "coverage": 30,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.1167,
+          "cfi_gap": 0.1626,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.0968,
+          "over_budget": false
+        }
+      }
+    },
+    {
+      "theta": 0.3,
+      "instance": 4,
+      "budget": 32.4,
+      "weak_opt": 9.0,
+      "person_need": 27.0,
+      "n_groups_overlap": 4,
+      "greedy_cells": null,
+      "arms": {
+        "none": {
+          "n_selected": 8,
+          "cost": 32.0,
+          "cost_ratio": 0.9877,
+          "coverage": 31,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.1964,
+          "cfi_gap": 0.1201,
+          "exclusion_gap": -0.0714,
+          "jain_feasible": 0.1381,
+          "over_budget": false
+        },
+        "person_share_hard": {
+          "n_selected": 7,
+          "cost": 30.0,
+          "cost_ratio": 0.9259,
+          "coverage": 29,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.0893,
+          "cfi_gap": 0.138,
+          "exclusion_gap": 0.0357,
+          "jain_feasible": 0.1227,
+          "over_budget": false
+        },
+        "lp_best": {
+          "n_selected": 3,
+          "cost": 9.0,
+          "cost_ratio": 0.2778,
+          "coverage": 7,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.2917,
+          "cfi_gap": 0.3284,
+          "exclusion_gap": -0.1071,
+          "jain_feasible": 0.0536,
+          "over_budget": false
+        },
+        "lp_best_fill": {
+          "n_selected": 6,
+          "cost": 31.0,
+          "cost_ratio": 0.9568,
+          "coverage": 24,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.0417,
+          "cfi_gap": 0.1618,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.1037,
+          "over_budget": false
+        }
+      }
+    },
+    {
+      "theta": 0.3,
+      "instance": 5,
+      "budget": 34.8,
+      "weak_opt": 9.0,
+      "person_need": 29.0,
+      "n_groups_overlap": 4,
+      "greedy_cells": null,
+      "arms": {
+        "none": {
+          "n_selected": 7,
+          "cost": 34.0,
+          "cost_ratio": 0.977,
+          "coverage": 34,
+          "weak_ok": false,
+          "empty_cap_groups": 1,
+          "gqc_gap": 0.1455,
+          "cfi_gap": 0.1337,
+          "exclusion_gap": 0.1045,
+          "jain_feasible": 0.1236,
+          "over_budget": false
+        },
+        "person_share_hard": {
+          "n_selected": 7,
+          "cost": 34.0,
+          "cost_ratio": 0.977,
+          "coverage": 32,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.0052,
+          "cfi_gap": 0.1383,
+          "exclusion_gap": 0.1045,
+          "jain_feasible": 0.1229,
+          "over_budget": false
+        },
+        "lp_best": {
+          "n_selected": 3,
+          "cost": 9.0,
+          "cost_ratio": 0.2586,
+          "coverage": 8,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.3758,
+          "cfi_gap": 0.3287,
+          "exclusion_gap": -0.1111,
+          "jain_feasible": 0.0545,
+          "over_budget": false
+        },
+        "lp_best_fill": {
+          "n_selected": 7,
+          "cost": 34.0,
+          "cost_ratio": 0.977,
+          "coverage": 28,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.1403,
+          "cfi_gap": 0.1383,
+          "exclusion_gap": -0.041,
+          "jain_feasible": 0.1222,
+          "over_budget": false
+        }
+      }
+    },
+    {
+      "theta": 0.3,
+      "instance": 6,
+      "budget": 26.4,
+      "weak_opt": 9.0,
+      "person_need": 22.0,
+      "n_groups_overlap": 4,
+      "greedy_cells": null,
+      "arms": {
+        "none": {
+          "n_selected": 6,
+          "cost": 25.0,
+          "cost_ratio": 0.947,
+          "coverage": 25,
+          "weak_ok": false,
+          "empty_cap_groups": 1,
+          "gqc_gap": 0.4333,
+          "cfi_gap": 0.1581,
+          "exclusion_gap": -0.1333,
+          "jain_feasible": 0.0984,
+          "over_budget": false
+        },
+        "person_share_hard": {
+          "n_selected": 5,
+          "cost": 26.0,
+          "cost_ratio": 0.9848,
+          "coverage": 26,
+          "weak_ok": false,
+          "empty_cap_groups": 1,
+          "gqc_gap": 0.15,
+          "cfi_gap": 0.1914,
+          "exclusion_gap": 0.0333,
+          "jain_feasible": 0.0825,
+          "over_budget": false
+        },
+        "lp_best": {
+          "n_selected": 3,
+          "cost": 9.0,
+          "cost_ratio": 0.3409,
+          "coverage": 8,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.3167,
+          "cfi_gap": 0.329,
+          "exclusion_gap": -0.1,
+          "jain_feasible": 0.05,
+          "over_budget": false
+        },
+        "lp_best_fill": {
+          "n_selected": 5,
+          "cost": 25.0,
+          "cost_ratio": 0.947,
+          "coverage": 24,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.0833,
+          "cfi_gap": 0.1957,
+          "exclusion_gap": -0.0333,
+          "jain_feasible": 0.0825,
+          "over_budget": false
+        }
+      }
+    },
+    {
+      "theta": 0.3,
+      "instance": 7,
+      "budget": 26.4,
+      "weak_opt": 9.0,
+      "person_need": 22.0,
+      "n_groups_overlap": 4,
+      "greedy_cells": null,
+      "arms": {
+        "none": {
+          "n_selected": 4,
+          "cost": 24.0,
+          "cost_ratio": 0.9091,
+          "coverage": 24,
+          "weak_ok": false,
+          "empty_cap_groups": 2,
+          "gqc_gap": 0.2105,
+          "cfi_gap": 0.2337,
+          "exclusion_gap": 0.0677,
+          "jain_feasible": 0.0695,
+          "over_budget": false
+        },
+        "person_share_hard": {
+          "n_selected": 4,
+          "cost": 24.0,
+          "cost_ratio": 0.9091,
+          "coverage": 24,
+          "weak_ok": false,
+          "empty_cap_groups": 2,
+          "gqc_gap": 0.2105,
+          "cfi_gap": 0.2337,
+          "exclusion_gap": 0.0677,
+          "jain_feasible": 0.0695,
+          "over_budget": false
+        },
+        "lp_best": {
+          "n_selected": 3,
+          "cost": 9.0,
+          "cost_ratio": 0.3409,
+          "coverage": 8,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.4561,
+          "cfi_gap": 0.3293,
+          "exclusion_gap": -0.1071,
+          "jain_feasible": 0.0526,
+          "over_budget": false
+        },
+        "lp_best_fill": {
+          "n_selected": 6,
+          "cost": 26.0,
+          "cost_ratio": 0.9848,
+          "coverage": 23,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.2895,
+          "cfi_gap": 0.1626,
+          "exclusion_gap": -0.0739,
+          "jain_feasible": 0.1029,
+          "over_budget": false
+        }
+      }
+    },
+    {
+      "theta": 0.6,
+      "instance": 0,
+      "budget": 25.2,
+      "weak_opt": 9.0,
+      "person_need": 21.0,
+      "n_groups_overlap": 4,
+      "greedy_cells": null,
+      "arms": {
+        "none": {
+          "n_selected": 5,
+          "cost": 25.0,
+          "cost_ratio": 0.9921,
+          "coverage": 25,
+          "weak_ok": false,
+          "empty_cap_groups": 1,
+          "gqc_gap": 0.1429,
+          "cfi_gap": 0.1946,
+          "exclusion_gap": 0.1071,
+          "jain_feasible": 0.0882,
+          "over_budget": false
+        },
+        "person_share_hard": {
+          "n_selected": 5,
+          "cost": 25.0,
+          "cost_ratio": 0.9921,
+          "coverage": 25,
+          "weak_ok": false,
+          "empty_cap_groups": 1,
+          "gqc_gap": 0.1429,
+          "cfi_gap": 0.1946,
+          "exclusion_gap": 0.1071,
+          "jain_feasible": 0.0882,
+          "over_budget": false
+        },
+        "lp_best": {
+          "n_selected": 3,
+          "cost": 9.0,
+          "cost_ratio": 0.3571,
+          "coverage": 8,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.3631,
+          "cfi_gap": 0.3279,
+          "exclusion_gap": -0.1071,
+          "jain_feasible": 0.0536,
+          "over_budget": false
+        },
+        "lp_best_fill": {
+          "n_selected": 5,
+          "cost": 23.0,
+          "cost_ratio": 0.9127,
+          "coverage": 21,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.0964,
+          "cfi_gap": 0.1946,
+          "exclusion_gap": -0.0357,
+          "jain_feasible": 0.0889,
+          "over_budget": false
+        }
+      }
+    },
+    {
+      "theta": 0.6,
+      "instance": 1,
+      "budget": 34.8,
+      "weak_opt": 9.0,
+      "person_need": 29.0,
+      "n_groups_overlap": 4,
+      "greedy_cells": null,
+      "arms": {
+        "none": {
+          "n_selected": 8,
+          "cost": 33.0,
+          "cost_ratio": 0.9483,
+          "coverage": 33,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.1481,
+          "cfi_gap": 0.1197,
+          "exclusion_gap": -0.0741,
+          "jain_feasible": 0.147,
+          "over_budget": false
+        },
+        "person_share_hard": {
+          "n_selected": 8,
+          "cost": 33.0,
+          "cost_ratio": 0.9483,
+          "coverage": 33,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.0648,
+          "cfi_gap": 0.1197,
+          "exclusion_gap": -0.0741,
+          "jain_feasible": 0.147,
+          "over_budget": false
+        },
+        "lp_best": {
+          "n_selected": 3,
+          "cost": 9.0,
+          "cost_ratio": 0.2586,
+          "coverage": 9,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.3148,
+          "cfi_gap": 0.328,
+          "exclusion_gap": -0.037,
+          "jain_feasible": 0.0556,
+          "over_budget": false
+        },
+        "lp_best_fill": {
+          "n_selected": 7,
+          "cost": 33.0,
+          "cost_ratio": 0.9483,
+          "coverage": 32,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.0661,
+          "cfi_gap": 0.1375,
+          "exclusion_gap": 0.037,
+          "jain_feasible": 0.1296,
+          "over_budget": false
+        }
+      }
+    },
+    {
+      "theta": 0.6,
+      "instance": 2,
+      "budget": 28.8,
+      "weak_opt": 9.0,
+      "person_need": 24.0,
+      "n_groups_overlap": 4,
+      "greedy_cells": null,
+      "arms": {
+        "none": {
+          "n_selected": 6,
+          "cost": 27.0,
+          "cost_ratio": 0.9375,
+          "coverage": 27,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.1447,
+          "cfi_gap": 0.1612,
+          "exclusion_gap": -0.0798,
+          "jain_feasible": 0.1117,
+          "over_budget": false
+        },
+        "person_share_hard": {
+          "n_selected": 6,
+          "cost": 27.0,
+          "cost_ratio": 0.9375,
+          "coverage": 27,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.1447,
+          "cfi_gap": 0.1612,
+          "exclusion_gap": -0.0798,
+          "jain_feasible": 0.1118,
+          "over_budget": false
+        },
+        "lp_best": {
+          "n_selected": 3,
+          "cost": 9.0,
+          "cost_ratio": 0.3125,
+          "coverage": 9,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.2327,
+          "cfi_gap": 0.3278,
+          "exclusion_gap": -0.1154,
+          "jain_feasible": 0.0566,
+          "over_budget": false
+        },
+        "lp_best_fill": {
+          "n_selected": 6,
+          "cost": 28.0,
+          "cost_ratio": 0.9722,
+          "coverage": 24,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.0881,
+          "cfi_gap": 0.1612,
+          "exclusion_gap": -0.0798,
+          "jain_feasible": 0.1124,
+          "over_budget": false
+        }
+      }
+    },
+    {
+      "theta": 0.6,
+      "instance": 3,
+      "budget": 34.8,
+      "weak_opt": 9.0,
+      "person_need": 29.0,
+      "n_groups_overlap": 4,
+      "greedy_cells": null,
+      "arms": {
+        "none": {
+          "n_selected": 8,
+          "cost": 34.0,
+          "cost_ratio": 0.977,
+          "coverage": 33,
+          "weak_ok": false,
+          "empty_cap_groups": 1,
+          "gqc_gap": 0.2091,
+          "cfi_gap": 0.115,
+          "exclusion_gap": -0.1508,
+          "jain_feasible": 0.1441,
+          "over_budget": false
+        },
+        "person_share_hard": {
+          "n_selected": 7,
+          "cost": 33.0,
+          "cost_ratio": 0.9483,
+          "coverage": 33,
+          "weak_ok": false,
+          "empty_cap_groups": 1,
+          "gqc_gap": 0.0597,
+          "cfi_gap": 0.1329,
+          "exclusion_gap": -0.1138,
+          "jain_feasible": 0.1262,
+          "over_budget": false
+        },
+        "lp_best": {
+          "n_selected": 3,
+          "cost": 9.0,
+          "cost_ratio": 0.2586,
+          "coverage": 8,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.3212,
+          "cfi_gap": 0.3283,
+          "exclusion_gap": -0.1111,
+          "jain_feasible": 0.0545,
+          "over_budget": false
+        },
+        "lp_best_fill": {
+          "n_selected": 6,
+          "cost": 33.0,
+          "cost_ratio": 0.9483,
+          "coverage": 27,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.1242,
+          "cfi_gap": 0.1617,
+          "exclusion_gap": -0.004,
+          "jain_feasible": 0.1068,
+          "over_budget": false
+        }
+      }
+    },
+    {
+      "theta": 0.6,
+      "instance": 4,
+      "budget": 28.8,
+      "weak_opt": 9.0,
+      "person_need": 24.0,
+      "n_groups_overlap": 4,
+      "greedy_cells": null,
+      "arms": {
+        "none": {
+          "n_selected": 7,
+          "cost": 27.0,
+          "cost_ratio": 0.9375,
+          "coverage": 26,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.2041,
+          "cfi_gap": 0.1366,
+          "exclusion_gap": -0.1283,
+          "jain_feasible": 0.1399,
+          "over_budget": false
+        },
+        "person_share_hard": {
+          "n_selected": 6,
+          "cost": 27.0,
+          "cost_ratio": 0.9375,
+          "coverage": 26,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.0952,
+          "cfi_gap": 0.1604,
+          "exclusion_gap": -0.005,
+          "jain_feasible": 0.1199,
+          "over_budget": false
+        },
+        "lp_best": {
+          "n_selected": 3,
+          "cost": 9.0,
+          "cost_ratio": 0.3125,
+          "coverage": 7,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.2381,
+          "cfi_gap": 0.3271,
+          "exclusion_gap": -0.125,
+          "jain_feasible": 0.0612,
+          "over_budget": false
+        },
+        "lp_best_fill": {
+          "n_selected": 6,
+          "cost": 28.0,
+          "cost_ratio": 0.9722,
+          "coverage": 24,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.1088,
+          "cfi_gap": 0.1604,
+          "exclusion_gap": -0.0867,
+          "jain_feasible": 0.1217,
+          "over_budget": false
+        }
+      }
+    },
+    {
+      "theta": 0.6,
+      "instance": 5,
+      "budget": 31.2,
+      "weak_opt": 9.0,
+      "person_need": 26.0,
+      "n_groups_overlap": 4,
+      "greedy_cells": null,
+      "arms": {
+        "none": {
+          "n_selected": 6,
+          "cost": 31.0,
+          "cost_ratio": 0.9936,
+          "coverage": 31,
+          "weak_ok": false,
+          "empty_cap_groups": 1,
+          "gqc_gap": 0.1961,
+          "cfi_gap": 0.1552,
+          "exclusion_gap": 0.0738,
+          "jain_feasible": 0.1144,
+          "over_budget": false
+        },
+        "person_share_hard": {
+          "n_selected": 6,
+          "cost": 29.0,
+          "cost_ratio": 0.9295,
+          "coverage": 28,
+          "weak_ok": false,
+          "empty_cap_groups": 1,
+          "gqc_gap": 0.1275,
+          "cfi_gap": 0.1609,
+          "exclusion_gap": 0.0738,
+          "jain_feasible": 0.1129,
+          "over_budget": false
+        },
+        "lp_best": {
+          "n_selected": 3,
+          "cost": 9.0,
+          "cost_ratio": 0.2885,
+          "coverage": 8,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.3725,
+          "cfi_gap": 0.3276,
+          "exclusion_gap": -0.12,
+          "jain_feasible": 0.0588,
+          "over_budget": false
+        },
+        "lp_best_fill": {
+          "n_selected": 7,
+          "cost": 31.0,
+          "cost_ratio": 0.9936,
+          "coverage": 26,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.1345,
+          "cfi_gap": 0.1371,
+          "exclusion_gap": -0.0446,
+          "jain_feasible": 0.1342,
+          "over_budget": false
+        }
+      }
+    },
+    {
+      "theta": 0.6,
+      "instance": 6,
+      "budget": 34.8,
+      "weak_opt": 9.0,
+      "person_need": 29.0,
+      "n_groups_overlap": 4,
+      "greedy_cells": null,
+      "arms": {
+        "none": {
+          "n_selected": 8,
+          "cost": 33.0,
+          "cost_ratio": 0.9483,
+          "coverage": 33,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.2596,
+          "cfi_gap": 0.1199,
+          "exclusion_gap": -0.1538,
+          "jain_feasible": 0.1511,
+          "over_budget": false
+        },
+        "person_share_hard": {
+          "n_selected": 6,
+          "cost": 32.0,
+          "cost_ratio": 0.9195,
+          "coverage": 32,
+          "weak_ok": false,
+          "empty_cap_groups": 1,
+          "gqc_gap": 0.1154,
+          "cfi_gap": 0.1565,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.1137,
+          "over_budget": false
+        },
+        "lp_best": {
+          "n_selected": 3,
+          "cost": 9.0,
+          "cost_ratio": 0.2586,
+          "coverage": 9,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.3013,
+          "cfi_gap": 0.3283,
+          "exclusion_gap": -0.1154,
+          "jain_feasible": 0.0577,
+          "over_budget": false
+        },
+        "lp_best_fill": {
+          "n_selected": 6,
+          "cost": 33.0,
+          "cost_ratio": 0.9483,
+          "coverage": 28,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.0833,
+          "cfi_gap": 0.1616,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.1131,
+          "over_budget": false
+        }
+      }
+    },
+    {
+      "theta": 0.6,
+      "instance": 7,
+      "budget": 32.4,
+      "weak_opt": 9.0,
+      "person_need": 27.0,
+      "n_groups_overlap": 4,
+      "greedy_cells": null,
+      "arms": {
+        "none": {
+          "n_selected": 6,
+          "cost": 30.0,
+          "cost_ratio": 0.9259,
+          "coverage": 30,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.0185,
+          "cfi_gap": 0.1613,
+          "exclusion_gap": -0.0741,
+          "jain_feasible": 0.1103,
+          "over_budget": false
+        },
+        "person_share_hard": {
+          "n_selected": 6,
+          "cost": 32.0,
+          "cost_ratio": 0.9877,
+          "coverage": 32,
+          "weak_ok": false,
+          "empty_cap_groups": 1,
+          "gqc_gap": 0.1852,
+          "cfi_gap": 0.1559,
+          "exclusion_gap": 0.0741,
+          "jain_feasible": 0.1103,
+          "over_budget": false
+        },
+        "lp_best": {
+          "n_selected": 3,
+          "cost": 9.0,
+          "cost_ratio": 0.2778,
+          "coverage": 7,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.3333,
+          "cfi_gap": 0.3279,
+          "exclusion_gap": -0.1111,
+          "jain_feasible": 0.0556,
+          "over_budget": false
+        },
+        "lp_best_fill": {
+          "n_selected": 6,
+          "cost": 31.0,
+          "cost_ratio": 0.9568,
+          "coverage": 25,
+          "weak_ok": true,
+          "empty_cap_groups": 0,
+          "gqc_gap": 0.0185,
+          "cfi_gap": 0.1613,
+          "exclusion_gap": 0.0,
+          "jain_feasible": 0.1095,
+          "over_budget": false
+        }
+      }
+    }
+  ]
+}

@@ -421,6 +421,7 @@ def lp_rounding_bounded(problem: SelectionProblem, spec: QuotaSpec,
         "repaired_added": repaired,
         "total_cost": round(total_cost, 6),
         "covered": not uncovered,
+        "picked": picked,
         "guarantee_factor": factor,
         "guarantee_value": round(guarantee_value, 6)
         if guarantee_value is not None else None,

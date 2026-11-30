@@ -127,6 +127,26 @@ $\Delta$ & 频率：未覆盖 & 频率：保证违反 & 频率：比值均值 & 
 
 在预算恰为 $\mathrm{OPT}$ 时，贪心有 25.67\% 的实例成本高于预算而被误判为不可行，LP 舍入降到 9.33\%；两者成本均值几乎相同（1.07 对 1.08），说明假阴性差距并非以成本为代价。因此固定预算下若必须用近似方法做可行性筛查，LP 舍入比贪心更少误报。但这仍不是完备判定：LP 舍入假阴性未归零，最终可行性结论必须由 exact/MILP 后端给出。
 
+\paragraph{重叠分组下的公平—覆盖—可行取舍。} \texttt{results/fairness\_lp\_rounding.md} 在真实 T-Drive 轨迹上构造重叠分组（capability tier $\times$ 空间半区，每人 2 组），弱下界每组 $L_g=1$，把预算统一标定为 $\max(\text{弱下界最小成本},\text{硬配额所需成本})\times1.2$。四种策略结果（$\theta\in\{0.3,0.6\}$，各 8 实例）：
+
+\begin{center}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+策略 & 覆盖 & 成本/预算 & 弱下界满足率 & capability 空组 & \texttt{gqc\_gap}$\downarrow$ \\
+\midrule
+纯覆盖贪心（none） & 28.6 & 0.95 & 0.44 & 0.63 & 0.182 \\
+仅 LP 舍入（弱下界） & 8.1 & 0.30 & \textbf{1.00} & \textbf{0} & 0.341 \\
+LP 舍入 + 贪心填充 & 25.1 & 0.96 & \textbf{1.00} & \textbf{0} & \textbf{0.124} \\
+划分硬配额贪心 & 28.1 & 0.94 & 0.38 & 0.75 & 0.118 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+三个要点。(i) 仅做最小成本弱覆盖的 LP 舍入，覆盖率跌到 8.1，说明“保证每组有人”本身不保证效率；但它把空组压到 0、成本仅占预算 30\%。(ii) \textbf{以 LP 舍入为种子、再用剩余预算做贪心填充}，覆盖回升到 25.1（接近纯贪心的 28.6），弱下界满足率仍为 1、空组仍为 0，而名额偏差从 0.182 降到 \textbf{0.124}——即在不牺牲覆盖的前提下改善了公平性。(iii) 划分硬配额的 \texttt{gqc\_gap} 更低（0.118），但弱下界满足率仅 0.38、空组 0.75：它只约束 capability 组，重叠结构中的 region 组全空。这说明硬配额与弱覆盖是两种不同约束，互相不能替代。
+
+\textbf{口径提醒}：\texttt{gqc\_gap}/\texttt{exclusion\_gap} 按 capability \textbf{划分}计算，与重叠弱下界口径不同，只能看方向，不能当作命题~\ref{prop:lp-rounding} 的推论；偏好为合成模型，不能解释为真实用户偏好调查。
+
 \subsection{GQC 四象限与配额压缩}
 
 \texttt{results/gqc\_diagnosis.{json,md}}，200 个合成实例（5–12 人，`steps`/`count` 口径，$\theta\in\{0,0.2,0.4,0.6\}$）。表见 §4.7 四象限统计与 $\kappa_{\mathrm{eff}}$ 桶。
