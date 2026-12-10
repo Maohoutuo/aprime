@@ -1176,6 +1176,16 @@ py -3.14 experiments/plot_fig3.py
 
 **主实验与辅助数据文件的对应。** 第6章所有表引用的主实验数据全部来自 `results/fairness_tradeoff_tdrive_small_b140_n30.json`（步数预算 B=140，30 种子，small 网格 N=40/K=8，共 4800 行；SHA-256 `a92c414fafeb8613ce6db38295fe5a012e40b5bc2b30a6cc6330e328b5f3d3d9`，与 `results/pss_dispersion_tdrive_small_b140_n30.json` 的 `source_sha256` 严格一致，可直接核验）。目录中还存在 `b80_n8`、`b120_n8`、`b80_s2` 等辅助/小样本文件，它们分别对应预算扫描、严格基线等不同口径；**这些文件的 N/k/预算与第6章主设置（N=40，k=8，B=140，30 种子）不一致，不可将其作为“主实验数据”引用，尤其不可把只 3–8 种子的小样本文件误读为表 8–表 16 的主结果。** 引用主结果时应以 `results/fairness_tradeoff_tdrive_small_b140_n30.json` 为准；引用辅助/消融结果时应按实际文件名说明口径，避免口径混淆。
 
+**图形文件与正文编号对应。** 正文按引用顺序编号（图1–图6），而图形文件按绘图脚本的生成顺序命名，二者不同，插入或核对时极易贴错。对应关系如下（全部由 `experiments/plot_extra_figs.py` 生成）：
+- 图1 ↔ `figures/fig6_budget_scan.png`（步数预算扫描：覆盖代价 / 配额偏差改善）
+- 图2 ↔ `figures/fig10_slack.png`（配额松弛量对覆盖代价 / 配额偏差的影响）
+- 图3 ↔ `figures/fig11_cfi.png`（三种方法在能力比例偏差 `cfi_gap` 上的对照）
+- 图4 ↔ `figures/fig4_llm_generators.png`（六种候选生成器的命中率 / A′/OPT）
+- 图5 ↔ `figures/fig12_phi.png`（偏好同质性 φ 对覆盖与可行率的影响）
+- 图6 ↔ `figures/fig8_bound_tightness.png`（基数实例贪心/OPT 比值分布）
+
+文件名与正文编号不一致源于绘图脚本的历史生成顺序；引用、插入或核对时一律以本对应表为准。目录中另有 `fig5_pollution.png`、`fig7_fairness_methods.png`、`fig9_ratio_vs_theta.png` 等由同一脚本生成、但本文正文未作为编号插图引用的图形，不应与上述六张正文图混淆。
+
 # 参考文献
 
 [1] GANTI R K, YE F, LEI H. Mobile crowdsensing: Current state and future challenges[J]. IEEE Communications Magazine, 2011, 49(11): 32-39.
