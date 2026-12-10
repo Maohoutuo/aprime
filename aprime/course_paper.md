@@ -20,7 +20,7 @@
 
 This paper studies a route-level selection problem in which each participant may contribute at most one route, every selected route must meet that participant's satisfaction threshold, and the sum of route step costs must remain within a global budget. The threshold is treated as a hard eligibility condition rather than a soft reward. The paper analyzes how threshold filtering changes the feasible domain while leaving the coverage function unchanged. It gives a one-half guarantee for the cardinality-budget version under the stated greedy rule, while evaluating the practical intersecting-constraint implementation empirically against integer linear programming rather than assigning it an unsupported general approximation ratio.
 
-The paper also examines two distinct quota objectives. Capability-proportional allocation and population-proportional allocation need not agree when groups have different average numbers of eligible routes. GQC implements population-share quotas with catch-up checks and cost reservation; its quota status and coverage trade-off are measured under the specified grouping and budget settings. Candidate generation is evaluated separately from final selection. Synthetic candidates calibrated using T-Drive statistics support the main mechanism experiments, while GeoLife trajectories and structured language-model menus provide supplementary checks with different sample-selection and task limitations. The reported results therefore characterize these experimental protocols, not a general deployment population. Real participant preference surveys, multi-city validation, strategic reporting, and broader adversarial tests remain open evaluation needs. The work's contribution is to make eligibility, quota definitions, and budget assumptions explicit so that theoretical guarantees and empirical observations can be interpreted under their proper conditions.
+The paper also examines two distinct quota objectives. Capability-proportional allocation and population-proportional allocation need not agree when groups have different average numbers of eligible routes. GQC implements population-share quotas with catch-up checks and cost reservation; its quota status and coverage trade-off are measured under the specified grouping and budget settings. Candidate generation is evaluated separately from final selection. Synthetic candidates calibrated using T-Drive statistics support the main mechanism experiments, while structured synthetic candidate menus provide supplementary checks with different sample-selection and task limitations. The reported results therefore characterize these experimental protocols, not a general deployment population. Real participant preference surveys, multi-city validation, strategic reporting, and broader adversarial tests remain open evaluation needs. The work's contribution is to make eligibility, quota definitions, and budget assumptions explicit so that theoretical guarantees and empirical observations can be interpreted under their proper conditions.
 
 # 1 引言
 
@@ -581,7 +581,7 @@ A′ 的局部搜索仅接受可行且严格提升覆盖的移动，因此最终
 
 ## 6.2 数据与实验设置
 
-主实验使用合成参与者，由 T-Drive 轨迹统计量标定（实验脚本 experiments/run_fairness_tradeoff.py，结果文件 fairness_tradeoff_tdrive_small_b140_n30.json）。实验设置为 40 名参与者、每人最多 8 条候选路线、small 网格（8×8）和 140 步预算，扫描 θ=0.0,0.1,…,0.9 以及偏好同质性 φ∈{0,0.95}，每个配置运行 30 个随机种子；medium 网格（16×16）用 210 步预算做尺度对照，仅作尺度参考，本文不单独列出其完整逐 θ 表，只在 6.5 节报告相对 small 的配对差值与方向一致性。所有方法在同一实例和同一随机种子上配对；小实例另用整数线性规划求 OPT。表7 汇总实验参数。GeoLife 真实轨迹实验仅在 6.6 节单独报告，不与主实验合并统计。
+主实验使用合成参与者，由 T-Drive 轨迹统计量标定（实验脚本 experiments/run_fairness_tradeoff.py，结果文件 fairness_tradeoff_tdrive_small_b140_n30.json）。实验设置为 40 名参与者、每人最多 8 条候选路线、small 网格（8×8）和 140 步预算，扫描 θ=0.0,0.1,…,0.9 以及偏好同质性 φ∈{0,0.95}，每个配置运行 30 个随机种子；medium 网格（16×16）用 210 步预算做尺度对照，仅作尺度参考，本文不单独列出其完整逐 θ 表，只在 6.5 节报告相对 small 的配对差值与方向一致性。所有方法在同一实例和同一随机种子上配对；小实例另用整数线性规划求 OPT。表7 汇总实验参数。
 
 **主实验实际调用的 GQC 配置。** 为不让实现中未使用的分支混入对本文算法的描述，此处明确主实验唯一使用的配置：`GQCParams(kappa=1.0, slack=0)`、分组方案 `scheme="value"`（tight/two/ample 三桶）、`min_rep=0` 与 `mrg_cap=2.0`（即关闭最小代表兜底）、`target_k=None`（自然规模由纯贪心估计）、`with_ls=True`（执行同组局部搜索）。`min_rep`、`mrg_cap`、`target_k` 三项在主实验、消融、严格基线中均未赋值，属实现保留但本文未使用的可选分支；第 4 节与附录伪代码只描述上述实际采用路径，其余路径不参与本文任何数值结果。
 
@@ -1071,7 +1071,7 @@ ILP 是否达到最优：主实验 θ=0.6 切片的 30 个实例全部返回 `Op
 
 **偏好同质性 φ 的生成方法。** 对每位参与者的偏好向量做凸组合 `pref_u(φ) = (1−φ)·pref_u + φ·anchor`，其中 anchor 为“生态偏好”原型的偏好向量加 ±0.1 抖动后归一化，结果再归一化。φ=0 为原始异质画像，φ=0.95 为近似同质。
 
-**T-Drive 与 GeoLife 预处理。** T-Drive 原始出租车轨迹按经纬度边界框离散到栅格，按 15 min 切分为时槽；连续运行段须含至少 3 个有效点才被切出为出行段；时间窗长度取 `W = ceil(d_trip·(1+θ_traj)) + 1`（`d_trip` 为实测行程时长，`θ_traj` 为申报弹性，与调度阈值 θ 无关）。GeoLife 使用同一套归一化与切分口径，但其行程段短、可达格少，因此需要过滤。
+**T-Drive 轨迹预处理。** T-Drive 原始出租车轨迹按经纬度边界框离散到栅格，按 15 min 切分为时槽；连续运行段须含至少 3 个有效点才被切出为出行段；时间窗长度取 `W = ceil(d_trip·(1+θ_traj)) + 1`（`d_trip` 为实测行程时长，`θ_traj` 为申报弹性，与调度阈值 θ 无关）。
 
 **缺失数据处理。** 无法映射到栅格的轨迹点（落在边界框外或解析失败）直接丢弃；连续段不足 3 点的丢弃；计算出的时间窗超过时间跨度的丢弃；候选池过小的参与者整体过滤（见下）。
 
@@ -1079,7 +1079,7 @@ ILP 是否达到最优：主实验 θ=0.6 切片的 30 个实例全部返回 `Op
 
 ## 10.5 数据可得性与一键复现
 
-**数据来源与下载。** 轨迹数据为 Microsoft Research 的 T-Drive 出租车轨迹样本与 GeoLife 1.3 GPS 轨迹，均可从其项目主页公开下载（检索名分别为 “T-Drive trajectory data sample” 与 “GeoLife GPS Trajectories”；若镜像失效，可按数据集名检索当前下载入口）。两份数据均受原始许可约束，不可随本文再分发，因此正文不附带原始数据。
+**数据来源与下载。** 轨迹数据为 Microsoft Research 的 T-Drive 出租车轨迹样本，可从其项目主页公开下载（检索名 “T-Drive trajectory data sample”；若镜像失效，可按数据集名检索当前下载入口）。该数据受原始许可约束，不可随本文再分发，因此正文不附带原始数据。
 
 **预处理与生成脚本。** 轨迹加载、栅格离散与切分见 `agentsense/agentsense/data/instances.py`（`load_tdrive_traces`、`tdrive_workers` 等）；密度加压实例封装见 `aprime/aprime/dense.py`；候选池生成见 `aprime/aprime/candidates.py`；合成偏好画像生成见 `experiments/gen_pref_population.py`。
 
